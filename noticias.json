@@ -1,6 +1,49 @@
 {
-  "generated_at": "2026-12-05T08:17:07.443136+00:00",
+  "generated_at": "2026-12-05T17:26:10.736380+00:00",
   "items": [
+    {
+      "id": "8a7c43dd2364",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "STF tem cinco votos para validar Lei da Dosimetria, que beneficia Jair Bolsonaro",
+      "link": "https://www.estadao.com.br/politica/moraes-vota-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro/",
+      "summary": "",
+      "tags": [
+        "STF",
+        "Bolsonaro",
+        "Jair Bolsonaro"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 94,
+      "publishedRaw": "Fri, 04 Dec 2026 14:18:01 +0000"
+    },
+    {
+      "id": "15db8b0173a4",
+      "source": "BBC Brasil",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
+      "tags": [
+        "STF",
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 91,
+      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
+    },
     {
       "id": "ab70f2c41512",
       "source": "G1 - Política",
@@ -15,9 +58,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -39,8 +80,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
@@ -48,50 +87,6 @@
       ],
       "score": 90,
       "publishedRaw": "Sat, 05 Dec 2026 01:07:27 +0000"
-    },
-    {
-      "id": "25c38cc67361",
-      "source": "BBC Brasil",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Mulheres são tratadas como 'segunda divisão' no debate sobre indicações de Lula ao STF, diz advogada Dora Cavalcanti",
-      "link": "https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss",
-      "summary": "Em entrevista à BBC News Brasil, criminalista que atua no caso Master critica 'relatoria temporária' de Fachin",
-      "tags": [
-        "STF",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 90,
-      "publishedRaw": "Thu, 03 Dec 2026 17:04:41 GMT"
-    },
-    {
-      "id": "481939635fff",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/definicao-de-nova-pena-a-bolsonaro-dependera-do-stf-apos-julgamento-da-lei-da-dosimetria.shtml",
-      "summary": "Se validada pelo STF (Supremo Tribunal Federal), a Lei da Dosimetria reduzirá a pena de 27 anos e 3 meses imposta ao ex-presidente Jair Bolsonaro pela trama golpista, mas o tamanho desse abatimento ainda é incerto.\nLeia mais (12/04/2026 - 23h00)",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Política"
-      ],
-      "score": 87,
-      "publishedRaw": "04 Dec 2026 23:00:00 -0300"
     },
     {
       "id": "cd960e54e9e5",
@@ -107,8 +102,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
@@ -116,50 +109,6 @@
       ],
       "score": 87,
       "publishedRaw": "Fri, 04 Dec 2026 14:58:45 +0000"
-    },
-    {
-      "id": "15db8b0173a4",
-      "source": "BBC Brasil",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política"
-      ],
-      "score": 87,
-      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
-    },
-    {
-      "id": "5b0155104cd0",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Por unanimidade, TSE aprova contas da chapa de Lula e Alckmin",
-      "link": "https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin/",
-      "summary": "A aprovação das contas se deu sem ressalvas; a Corte Eleitoral também aprovou a totalização de votos das eleições de 2026",
-      "tags": [
-        "TSE",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 87,
-      "publishedRaw": "Sat, 05 Dec 2026 01:59:39 +0000"
     },
     {
       "id": "eebfd4219eaa",
@@ -174,9 +123,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -197,9 +144,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -220,9 +165,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -243,9 +186,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -266,9 +207,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -289,9 +228,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -312,9 +249,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -335,9 +270,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -358,9 +291,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -381,9 +312,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -404,9 +333,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -415,50 +342,46 @@
       "publishedRaw": "Fri, 04 Dec 2026 15:11:03 -0000"
     },
     {
-      "id": "43e3e324f8d4",
-      "source": "Folha de São Paulo",
+      "id": "29e0175e214c",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula ameaça romper regra do Mercosul para fazer acordo com a China",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
-      "summary": "Em tom irritado, Lula bateu na mesa nesta sexta-feira (4) em Montevidéu e anunciou que o Brasil vai começar a negociar acordos comerciais sem os sócios do Mercosul. A ameaça mirava a Argentina de Javier Milei, que mandou ao Senado o acordo assinado com os Estados Unidos em fevereiro, e o Uruguai, que tenta entrar no acordo transpacífico conhecido como CPTPP. Ato contínuo, disse que o Brasil quer \"dialogar\" com a China, e é sobre essa relação que o anúncio tem as consequências mais sérias.\nLeia mais (12/04/2026 - 23h00)",
+      "title": "José Dirceu diz a sindicalistas que Trabuco na Fazenda foi ‘solução sábia’ de Lula",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/jose-dirceu-reune-centrais-sindicais-avalia-escolha-de-trabuco-e-pede-pressao-por-queda-dos-juros/",
+      "summary": "",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "04 Dec 2026 23:00:00 -0300"
+      "publishedRaw": "Sat, 05 Dec 2026 08:30:00 +0000"
     },
     {
-      "id": "514392a018bd",
-      "source": "CNN Brasil",
+      "id": "d08e16010606",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Declaração de Lula pode ser mudança de visão sobre Mercosul, diz professora",
-      "link": "https://www.cnnbrasil.com.br/internacional/declaracao-de-lula-pode-ser-mudanca-de-visao-sobre-mercosul-diz-professora/",
-      "summary": "Em entrevista ao WW, Denilde Holzhacker, professora de Relações Internacionais da ESPM, afirmou que o Brasil pode estar mudando o seu entendimento sobre o papel do bloco econômico para o país",
+      "title": "Lula mantém Messias à frente da AGU até eleição de novo presidente do Senado",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-mantem-messias-a-frente-da-agu-ate-eleicao-de-novo-presidente-do-senado/",
+      "summary": "",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 07:15:13 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 08:30:00 +0000"
     },
     {
       "id": "7b00ccf8d841",
@@ -473,8 +396,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
@@ -484,73 +405,88 @@
       "publishedRaw": "Sat, 05 Dec 2026 01:10:45 +0000"
     },
     {
-      "id": "c490a442c826",
+      "id": "947788a90983",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula se reúne com presidente da Bolívia e discute acesso ao Pacífico",
-      "link": "https://www.poder360.com.br/poder-governo/lula-se-reune-com-presidente-da-bolivia-e-discute-acesso-ao-pacifico/",
-      "summary": "Brasil e Bolívia querem abrir rotas para escoamento de produção; melhoria da infraestrutura hidroviária também esteve em pauta com Rodrigo Paz",
+      "title": "Entidades judaicas criticam show de Roger Waters na posse de Lula",
+      "link": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/",
+      "summary": "Conib e Judias e Judeus pela Democracia questionam escolha; apresentação está marcada para 5 de janeiro de 2027",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 02:41:53 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 16:58:19 +0000"
     },
     {
-      "id": "0bad60d37845",
+      "id": "32be01aac314",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "No Uruguai, Lula e Orsi discutem nova ponte na fronteira",
-      "link": "https://www.poder360.com.br/poder-governo/no-uruguai-lula-e-orsi-discutem-nova-ponte-na-fronteira/",
-      "summary": "Líderes planejam construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao país vizinho",
+      "title": "Favorita na Secom, Gleisi pode dar novo perfil à comunicação de Lula",
+      "link": "https://www.poder360.com.br/poder-governo/favorita-na-secom-gleisi-pode-dar-novo-perfil-a-comunicacao-de-lula/",
+      "summary": "Presidente busca um político no posto; ex-dirigente do PT tem apoio de Sidônio e é cotada para assumir em fevereiro",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 02:15:50 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 16:08:42 +0000"
     },
     {
-      "id": "f8d5a2b1a323",
+      "id": "a8d8c6f49015",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Mercosul evita mencionar divergência entre Lula e Milei sobre acordos",
-      "link": "https://www.poder360.com.br/poder-internacional/mercosul-evita-mencionar-divergencia-entre-lula-e-milei-sobre-acordos/",
-      "summary": "Documento divulgado ao fim da cúpula não menciona a possibilidade de acordos comerciais negociados fora do bloco",
+      "title": "Movimento critica Lula por fala sobre mulher negra no Supremo",
+      "link": "https://www.poder360.com.br/poder-governo/movimento-critica-lula-por-fala-sobre-mulher-negra-no-supremo/",
+      "summary": "Em nota no Instagram, organização cobra urgência e apresenta juristas para a vaga deixada por Luís Roberto Barroso",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 00:41:46 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 16:04:46 +0000"
+    },
+    {
+      "id": "e424e0ff0baa",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Lula encaminha núcleo do Planalto, mas enfrenta disputa por Secom e SRI",
+      "link": "https://www.poder360.com.br/poder-governo/lula-encaminha-nucleo-do-planalto-mas-enfrenta-disputa-por-secom-e-sri/",
+      "summary": "Anúncio de Camilo na Casa Civil espera acomodação de aliados; Gleisi é favorita na Secretaria de Comunicação e PT resiste a ceder a SRI",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "G1 - Economia",
+        "G1 - Mundo",
+        "G1 - Política"
+      ],
+      "score": 85,
+      "publishedRaw": "Sat, 05 Dec 2026 15:32:47 +0000"
     },
     {
       "id": "84745b829ca5",
@@ -566,9 +502,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
@@ -589,30 +523,30 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 84,
       "publishedRaw": "Sat, 05 Dec 2026 00:06:30 +0000"
     },
     {
-      "id": "553b3b1022dc",
-      "source": "Estadão",
+      "id": "434ee40952ca",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Bastidores: Investigação sobre ministros do STF no caso Master fica para 2027; se ocorrer",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-investigacao-sobre-ministros-do-stf-no-caso-master-fica-para-2027-se-ocorrer/",
-      "summary": "",
+      "title": "STF tem 2 X 0 para rejeitar ação do PSD que pede 2º turno no Rio",
+      "link": "https://www.poder360.com.br/poder-justica/stf-acao-do-psd-que-pede-2o-turno-no-rio/",
+      "summary": "Partido de Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno; análise segue até 15 de dezembro",
       "tags": [
         "STF"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
+        "Estadão",
         "G1 - Política"
       ],
       "score": 84,
-      "publishedRaw": "Fri, 04 Dec 2026 18:15:00 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 16:19:31 +0000"
     },
     {
       "id": "26ac25585383",
@@ -627,9 +561,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
@@ -650,9 +582,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
@@ -673,9 +603,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
@@ -696,9 +624,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política",
         "Poder360"
@@ -719,9 +645,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política",
         "Poder360"
@@ -730,50 +654,25 @@
       "publishedRaw": "Fri, 04 Dec 2026 22:18:27 -0000"
     },
     {
-      "id": "5edba0a0c442",
-      "source": "G1 - Mundo",
+      "id": "68cc5a42716f",
+      "source": "BBC Brasil",
       "tipo": "mainstream",
       "category": "Internacional",
-      "title": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
-      "summary": "Javier Milei fala em cúpula do Mercosul\nREUTERS\nA Argentina assumiu nesta sexta-feira (4) a presidência rotativa do Mercosul, até então exercida pelo Uruguai. Na cerimônia de transmissão do cargo, em Montevidéu, o presidente Javier Milei fez um discurso em forte contraste com o do presidente brasileiro, Luiz Inácio Lula da Silva.\nEm sua fala, Milei defendeu que os integrantes do bloco tenham \"mais liberdade para negociar com o mundo\". \nPouco antes, durante a cúpula de líderes, Lula havia criticado a conduta dos países vizinhos que travavam acordos por conta própria, sem levar o bloco em consideração (leia mais sobre o discurso de Lula abaixo).\n\"Contem comigo para buscar acordos, inclusive nos pontos em que hoje discordamos. As regras injustas têm o costume de durar mais do que os presidentes que as herdam\", afirmou Milei no discurso.\n\"Quando atuar em conjunto nos permitir conseguir melhores condições, a Argentina será a primeira a impulsionar essa iniciativa. Se um sócio quiser abrir um mercado e os demais preferirem esperar, aquele que estiver pronto avança. Como todos nós já fizemos em algum momento no passado\", acrescentou.\nMilei também defendeu \"tornar realidade a zona de livre comércio\". Segundo ele, a Argentina já eliminou restrições, simplificou procedimentos e reduziu custos. \"Hoje, as empresas dos nossos sócios operam em nosso mercado com menos entraves. O justo é que os argentinos encontrem a mesma abertura nos demais países, e vamos reivindicá-la\".\nPor fim, o argentino falou que vai priorizar o combate ao crime organizado transnacional.\n\"Uma rede que trafica drogas, armas ou pessoas pode lavar em um país o dinheiro que ganhou em outro e aliciar vítimas de um lado da fronteira para explorá-las do outro. Para chegar àqueles que comandam essas redes, nossas forças de segurança precisam atuar em conjunto\", disse Milei.\nO discurso de Lula\nBatendo na mesa, presidente brasileiro sai de script e pede união do bloco\nLula fez um duro discurso nesta sexta-feira (4) na reunião de líderes do Mercosul. Sem citar Argentina e Uruguai, o petista criticou a conduta dos países vizinhos, ameaçou propor a revisão de regras do bloco e disse que, diante da postura dos membros, o Brasil passará a negociar individualmente com outros países.\nEle disse, por exemplo, que o Brasil tem interesse em negociações individuais com países, como Canadá, Japão, Vietnã, Coreia do Sul e China.\nEle disse, por exemplo, que o Brasil tem interesse em negociações individuais com países, como Canadá, Japão, Vietnã, Coreia do Sul e China.\nLula afirmou que \"entristece o Brasil\" que alguns países estejam abrindo mão da união aduaneira estabelecida pelo grupo.\nBatendo na mesa, Lula afirmou que \"não tem nada mais falso, mais mentiroso, do que a falsa ideia de que cada país vai resolver seus problemas individualmente\", disse. \"Nós sabemos que não tem ninguém, não tem Obama, nem Clinton, nem Trump, nem Xi Jinping, ninguém para ajudar os países da América do Sul. [...] Separados, vamos continuar fracos como sempre fomos\", declarou.\nAs fortes declarações ocorrem em meio a divergências sobre as regras comerciais do Mercosul. Antes de Lula, os presidentes da Argentina, Javier Milei, e do Uruguai, Yamandú Orsi, defenderam maior liberdade para que os países integrantes negociem acordos comerciais individualmente, o que foi criticado por Lula.\n\"Uma linha vermelha está sendo cruzada. Não podemos reivindicar as vantagens de integrar um bloco e, ao mesmo tempo, agir como se não fizéssemos parte dele. Não é aceitável que um sócio do Mercosul barganhe separadamente com terceiros, acenando com a perspectiva de acesso ao mercado brasileiro, sem que nós estejamos na mesa. Ser conivente com isso é sacrificar os interesses dos produtores brasileiros\", disse Lula. \n\"Toda a ação gera uma reação. O Brasil fez, sem sucesso, reiterados apelos aos sócios. Agora, não nos resta alternativa a não ser negociar individualmente com outros parceiros. Trata-se de uma questão de reciprocidade. Decidimos prosseguir sozinhos nas negociações com terceiros países\" acrescentou o petista. \nNa sequência, Lula afirmou que manterá as portas abertas para que outros membros do Mercosul se somem ao Brasil nas negociações futuramente. Mas disse que pode propor a revisão das regras do bloco e aumentar o controle alfandegário nas fronteiras brasileiras se a postura dos países vizinhos não mudar. \n\"As portas para que outros membros do Mercosul se somem no futuro permanecerão abertas. Caso, no entanto, os sócios decidam dar seguimento às tratativas unilaterais, não teremos escolha, seremos levados a propor as revisões das regras de origem do bloco e aumentar o controle alfandegário em nossas fronteiras. Também seremos obrigados a avaliar se linhas tarifárias que foram objeto de acordos individuais com terceiros serão mantidas na Tarifa Externa Comum\", disse.\n🔎A Tarifa Externa Comum é a alíquota única de imposto de importação cobrada por todos os países do Mercosul sobre produtos de fora do bloco, garantindo o funcionamento da união aduaneira. \nA união aduaneira prevê que os países do Mercosul adotem regras comerciais comuns, incluindo tarifas sobre produtos importados de fora do bloco. O Brasil avalia que negociações individuais podem enfraquecer o poder de negociação conjunto dos países.\nLula critica países que querem flexibilizar regras do Mercosul: 'Entristece o Brasil'",
+      "title": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
+      "link": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Proposta de Lula abre debate sobre como organizar políticas para a população idosa sem comprometer a Política Nacional de Cuidados. Especialistas apontam desafios de orçamento e coordenação.",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
+        "G1 - Mundo",
         "G1 - Política",
         "Poder360"
       ],
       "score": 82,
-      "publishedRaw": "Fri, 04 Dec 2026 19:11:53 -0000"
-    },
-    {
-      "id": "a8ec6be1058d",
-      "source": "G1 - Mundo",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
-      "summary": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula\nO presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que \"difamar a carne exportada pelo Mercosul só serve para mascarar a baixa competitividade do setor agrícola europeu\". \nA declaração foi feita durante discurso na 69ª Cúpula de Chefes de Estado do Mercosul, em Montevidéu, no Uruguai, em meio a divergências comerciais entre os países do bloco sul-americano e a União Europeia.\n🗒️ Tem alguma sugestão de reportagem? Envie para o g1\nNo discurso (leia a íntegra), Lula também afirmou que a União Europeia impõe restrições injustificadas a produtos do Mercosul, como carne, frango, mel, aço e açúcar. \n➡️ Segundo o presidente, as medidas unilaterais dos europeus podem esvaziar as vantagens obtidas nas negociações comerciais entre os dois blocos.\n\"Além das salvaguardas agrícolas, da Lei Antidesmatamento e do Mecanismo de Ajuste de Carbono, a Europa está impondo restrições injustificadas a produtos como a carne, o frango, o mel, o aço e o açúcar\", afirmou.\nLei antidesmatamento da União Europeia: proíbe a entrada no mercado europeu de produtos ligados ao desmatamento. A regra vale para commodities como carne bovina, soja, café e madeira. Exportadores precisam comprovar que a produção não causou desmatamento após dezembro de 2020.\nMecanismo de Ajuste de Carbono na Fronteira (CBAM): faz com que produtos importados pela União Europeia, como aço, alumínio e fertilizantes, tenham um custo adicional conforme o carbono emitido em sua fabricação. Na prática, quanto maior a emissão de poluentes na produção, maior o valor pago pelo importador. A medida busca igualar as condições de competição com os fabricantes europeus, que já pagam pelo carbono que emitem.\nO presidente também disse que as barreiras são incompatíveis com o sentido estratégico do acordo comercial entre Mercosul e União Europeia, cuja negociação se arrastou por décadas.\nO francês Emmanuel Macron é frequentemente descrito como interlocutor mais próximo de Lula na Europa, mas ele deixará o poder no ano que vem.\nEPA via BBC\nDeclaração de Macron ampliou tensão entre Brasil e União Europeia\nA discussão ganhou após o presidente da França, Emmanuel Macron, chamar a carne brasileira de \"dopada\" durante uma reunião com representantes do setor agrícola francês. \nNa ocasião, o francês comemorou a suspensão das importações de produtos de origem animal do Brasil pela União Europeia e afirmou que a medida confirmava as preocupações que seu governo já manifestava sobre a produção do Mercosul.\nA restrição europeia está em vigor desde 3 de setembro e envolve exigências relacionadas ao uso de antimicrobianos na pecuária brasileira. \n🔍 Antimicrobianos são medicamentos usados para combater microrganismos, como bactérias, vírus e fungos. Na pecuária, incluem antibióticos utilizados para tratar infecções nos animais. O uso de algumas dessas substâncias é restrito pela União Europeia.\nO Brasil é o único país do Mercosul atingido pela medida, que afeta as exportações de produtos de origem animal, como carne de frango e mel. Argentina, Paraguai e Uruguai continuam autorizados a vender esses produtos ao mercado europeu.\nUE oficializa veto à carne do Brasil a partir de setembro\nBrasil manifestou preocupação em reunião comercial\nA manifestação de Lula ocorre também em meio a discussões sobre a implementação do acordo comercial entre Mercosul e União Europeia. \n➡️ Na quinta-feira (3), foi realizada em Montevidéu a primeira reunião do Conselho de Comércio do Acordo Provisório de Comércio entre os dois blocos.\nEm nota conjunta divulgada nesta sexta-feira (4), os ministérios das Relações Exteriores, do Desenvolvimento, Indústria, Comércio e Serviços e da Agricultura informaram que o Brasil expressou à União Europeia \"profunda preocupação\" com medidas europeias restritivas ao comércio, especialmente aquelas que afetam as exportações brasileiras de produtos agrícolas e siderúrgicos.\nO governo informou que, nos primeiros seis meses de vigência do acordo, as exportações e importações entre Brasil e União Europeia somaram US$ 60 bilhões, alta de 16,2% em relação aos US$ 51,6 bilhões registrados no mesmo período do ano anterior, segundo dados do ComexStat, do MDIC.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 04 Dec 2026 18:57:38 -0000"
+      "publishedRaw": "Sat, 05 Dec 2026 10:33:02 GMT"
     },
     {
       "id": "9772784eb856",
@@ -787,9 +686,7 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
         "G1 - Política",
@@ -812,9 +709,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Mundo",
         "G1 - Política",
         "Poder360"
@@ -823,58 +718,89 @@
       "publishedRaw": "Fri, 04 Dec 2026 17:33:26 -0000"
     },
     {
-      "id": "84745b829ca5",
-      "source": "G1 - Mundo",
+      "id": "f20f71aa2d94",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
-      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-      "summary": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejudicam o bloco. Lula participou nesta sexta (4) em Montevidéu, no Uruguai, da cúpula do Mercosul. A presidência do bloco foi transferida do Uruguai para a Argentina.. O encontro do bloco acontece no auge do desgaste entre os governos brasileiro e argentino, além de impasses comerciais dentro do grupo.. Lula fez um duro discurso no qual criticou a conduta dos países vizinhos e ameaçou propor a revisão de regras do bloco. Leia na íntegra. VALDO CRUZ: Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco. Lula e Milei não interagiram durante a \"foto de família\", e a cúpula do bloco mudou a ordem de chegada dos líderes, evitando assim um encontro entre os dois.",
+      "category": "Política",
+      "title": "Roger Waters, que toca na posse, chamou Bolsonaro de 'porco fascista' e é acusado de antissemitismo",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/roger-waters-que-toca-na-posse-chamou-bolsonaro-de-porco-fascista-e-e-acusado-de-antissemitismo.shtml",
+      "summary": "Na noite de 11 de novembro de 2023, as cerca de 40 mil pessoas que aguardavam o início do show do músico inglês Roger Waters em São Paulo se depararam com esta mensagem no telão: \"Se você é um daqueles que diz: 'eu amo o Pink Floyd, mas não suporto a política do Roger', você pode muito bem se retirar para o bar agora\".\nLeia mais (12/05/2026 - 13h00)",
       "tags": [
-        "família",
-        "Lula"
+        "Bolsonaro"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "Estadão"
       ],
-      "score": 80,
-      "publishedRaw": "Fri, 04 Dec 2026 17:33:26 -0000"
+      "score": 79,
+      "publishedRaw": "05 Dec 2026 13:00:00 -0300"
     },
     {
-      "id": "c055c56a7346",
+      "id": "4fd6dd3cbb97",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Combater o ilícito sem instalar a censura prévia",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/combater-o-ilicito-sem-instalar-a-censura-previa/",
+      "title": "Michelle diz que Bolsonaro vai deixar hospital neste sábado: ‘Levar meu galego para casa’",
+      "link": "https://www.estadao.com.br/politica/michelle-diz-que-bolsonaro-vai-deixar-hospital-neste-sabado-levar-meu-galego-para-casa/",
       "summary": "",
       "tags": [
-        "censura"
+        "Bolsonaro"
       ],
-      "crossOutlets": [],
-      "score": 68,
-      "publishedRaw": "Fri, 04 Dec 2026 21:57:57 +0000"
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo"
+      ],
+      "score": 79,
+      "publishedRaw": "Sat, 05 Dec 2026 16:06:07 +0000"
     },
     {
-      "id": "d9537f51ba36",
-      "source": "Estadão",
+      "id": "1bf21de9e63c",
+      "source": "G1 - Política",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Moraes censura para nos proteger da nossa burrice",
-      "link": "https://www.estadao.com.br/politica/carlos-andreazza/moraes-censura-para-nos-proteger-da-nossa-burrice/",
-      "summary": "",
+      "title": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/ajustes-finais-atrasam-envio-da-segunda-etapa-do-ajuste-fiscal-ao-congresso-e-desagradam-o-mercado.ghtml",
+      "summary": "O governo do presidente Luiz Inácio Lula da Silva (PT) transferiu para a próxima semana o envio da segunda etapa do ajuste fiscal ao Congresso Nacional por causa de divergências de última hora e ajustes finais nos textos de uma Proposta de Emenda à Constituição (PEC) e de um projeto de lei.\nAs medidas devem ser apresentadas na segunda-feira (7) ou na terça (8), por meio dos líderes do governo na Câmara dos Deputados e no Senado Federal.\nNesta quinta-feira (3), no final da tarde, os presidentes do Senado, Davi Alcolumbre (União-AP), e da Câmara dos Deputados, Hugo Motta (Republicanos-PB), participaram de uma reunião no Ministério do Planejamento com os ministros Dario Durigan e Bruno Moretti e com o futuro ministro da Casa Civil, Camilo Santana, para fazer os últimos ajustes nos textos.\nA previsão é que as propostas sejam apresentadas ao presidente Lula após seu retorno do Uruguai, onde participa de uma reunião do Mercosul.\nSegunda etapa do ajuste fiscal prevê economia de até R$ 80 bilhões para o governo\nEntre os pontos em discussão está uma proposta do Ministério da Fazenda que pode ficar de fora da segunda etapa do ajuste fiscal. \nA medida, que desagradou Lula, previa a criação de um gatilho para limitar o crescimento das despesas com saúde e educação quando a dívida pública aumentasse acima de determinado ritmo.\nAgora, os ajustes finais serão discutidos pela atual equipe econômica com o futuro ministro da Fazenda, Luiz Carlos Trabuco, durante o fim de semana.\nNa segunda-feira (7), a previsão é que o texto final seja apresentado a Lula para, em seguida, ser enviado ao Congresso Nacional. A intenção do governo é que as medidas sejam votadas ainda neste ano.\nAlcolumbre e Hugo Motta garantem que as propostas serão aprovadas antes do recesso parlamentar.\nO Ministério da Fazenda havia proposto a criação de um mecanismo que seria acionado em caso de crescimento acelerado da dívida pública.\nNa prática, isso significaria limitar o aumento dos gastos com saúde e educação às regras do arcabouço fiscal, que estabelece um teto de 2,5% ao ano para o crescimento real das despesas, ou seja, acima da inflação.\nA medida não chegou a ser discutida previamente com Lula. Embora estivesse incluída na proposta, o presidente não gostou quando tomou conhecimento dela.\nA resistência aumentou depois que Lula foi informado de que a economia prevista seria relativamente pequena, de cerca de R$ 3 bilhões, e de que a medida poderia provocar críticas por contrariar suas promessas de campanha.\nA reação do mercado financeiro foi negativa. Nesta quinta-feira (3), diante das dúvidas sobre a conclusão do pacote de medidas, o dólar voltou a subir.\nA avaliação entre investidores é que o governo está apenas adiando uma discussão que terá de enfrentar mais cedo ou mais tarde, com um custo que pode ser elevado.\nO principal desafio é conter o crescimento das despesas obrigatórias, como aposentadorias e benefícios sociais, que avançam em ritmo superior ao do Produto Interno Bruto (PIB), indicador que mede a produção de bens e serviços do país.\nEsse descompasso dificulta o equilíbrio das contas públicas, aumenta a necessidade de endividamento do governo e contribui para manter os juros elevados.\nA segunda etapa do ajuste fiscal deve incluir cortes de emendas parlamentares, redução de despesas administrativas e medidas para aumentar a arrecadação, com potencial estimado entre R$ 70 bilhões e R$ 80 bilhões.\nPresidente da República, Luiz Inácio Lula da Silva, durante live nas redes sociais, em Brasília-DF\nRicardo Stuckert / PR",
       "tags": [
-        "censura"
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "Folha de São Paulo"
+      ],
+      "score": 68,
+      "publishedRaw": "Fri, 04 Dec 2026 14:43:26 -0000"
+    },
+    {
+      "id": "8009cfad7656",
+      "source": "G1 - Mundo",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "Canadense sobrevoa Cuba com cachorro e joga panfletos pedindo eleições livres",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/05/canadense-sobrevoa-cuba-com-cachorro-e-joga-panfletos-pedindo-eleicoes-livres-em-cuba.ghtml",
+      "summary": "Piloto canadense despeja panfletos em Havana contra regime cubano\nUm canadense sobrevoou Cuba na manhã de sexta-feira (4) com seu cachorro e jogou panfletos sobre a cidade de Havana, que reivindicavam direitos como eleições livres e liberdade de expressão.\n🗒️Tem alguma sugestão de reportagem? Envie para o g1 \nA polícia da Flórida identificou o piloto como um homem de 37 anos chamado Steven Edwin Mylrea. Segundo a polícia, ele estava com um passaporte canadense e pousou após o sobrevoo nas Florida Keys, um arquipélago no sul do estado. O cachorro se chama Mexicallo.\nCanadense sobrevoa Cuba com cachorro e joga panfletos pedindo eleições livres em Cuba.\nReprodução/Redes Sociais/steven.m.52\nO presidente de Cuba, Miguel Díaz-Canel, classificou o episódio como “uma clara provocação contrarrevolucionária” e que o \"lançamento dos panfletos faz parte de uma escalada de campanha de agressão contra Cuba\", que compromete a segurança e integridade territorial do país.\n“Denunciamos uma violação flagrante do espaço aéreo cubano sobre áreas urbanas densamente povoadas”, afirmou. \nSegundo a agência de notícias Associated Press (AP), o panfleto reivindicava \"liberdade de expressão, de religião, de imprensa, de reunião pacífica e de pensamento independente\" e dizia que o futuro de Cuba deve ser decidido pelo seu povo.\n\"Nenhum partido é dono de Cuba. Nenhum líder é dono de Cuba. Nenhuma ideologia é dona de Cuba\", dizia o texto.\nPanfletos caem de aeronave sobre Havana, capital de Cuba, em 4 de dezembro de 2026.\nReuters\nOs panfletos foram lançados sobre Havana enquanto Díaz-Canel e outros integrantes do governo participavam de uma peregrinação em homenagem a Fidel Castro, em Santiago de Cuba, no sudeste do país.\nO Serviço de Alfândega e Proteção de Fronteiras dos EUA (CBP) informou que o caso está sob investigação. Segundo o órgão, o avião decolou do Aeroporto de Summerland Key, na Flórida, e pousou no mesmo local após o sobrevoo.\nEm novembro, o piloto chegou a anunciar em sua página no Facebook que faria voos diários sobre Cuba para lançar alimentos e mensagens contra o governo do país, em uma ação que nomeou de \"Operação Meat Stick\".\nA AP procurou o Departamento de Estado dos EUA, mas não obteve resposta imediata.\nHidroavião que sobrevoou Havana, em Cuba, após pousar em Summerland Key, na Flórida (EUA), em 4 de dezembro de 2026.\nReuters\nLEIA TAMBÉM:\nEUA fazem neste sábado a 1ª execução por fuzilamento desde a Segunda Guerra\nSaiba quais países adotam método de fuzilamento pelo mundo\nTensões entre Cuba e Estados Unidos\nO episódio ocorre em meio ao aumento das tensões entre Washington e Havana. O governo do presidente americano, Donald Trump, intensificou a pressão econômica e militar sobre a ilha, governada pelo Partido Comunista, e vem mencionando repetidamente a possibilidade de uma intervenção.\nAs Forças Armadas dos Estados Unidos ampliaram os voos de vigilância nas proximidades de Cuba neste ano, de acordo com dados de rastreamento de aeronaves. Washington também endureceu as restrições ao envio de petróleo para a ilha, agravando a crise econômica e energética cubana.\nSegundo reportagens da imprensa americana, os Estados Unidos também avaliaram opções de ação militar envolvendo Cuba. Até o momento, porém, nenhuma decisão de realizar uma operação foi anunciada.\n*Com informações da Reuters e da Associated Press (AP)",
+      "tags": [
+        "eleições"
       ],
       "crossOutlets": [],
       "score": 68,
-      "publishedRaw": "Fri, 04 Dec 2026 21:00:00 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 14:12:53 -0000"
+    },
+    {
+      "id": "78ca6c78bc4f",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso aprova PL da Bíblia em meio a critica de igrejas; autor cita 'grupo gay' e zoofilia para defender proposta",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-aprova-pl-da-biblia-em-meio-a-critica-de-igrejas-autor-cita-grupo-gay-e-zoofilia-para-defender-proposta.shtml",
+      "summary": "E se, no futuro, grupos de ladrões quisessem retirar da Bíblia o mandamento \"não roubarás\", que adúlteros tentassem eliminar a proibição do adultério e que associações passassem a defender relações sexuais entre seres humanos e animais?\nLeia mais (12/05/2026 - 13h00)",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "G1 - Política"
+      ],
+      "score": 68,
+      "publishedRaw": "05 Dec 2026 13:00:00 -0300"
     },
     {
       "id": "176e4dca9d03",
@@ -890,36 +816,6 @@
       "crossOutlets": [],
       "score": 65,
       "publishedRaw": "Fri, 04 Dec 2026 22:45:48 +0000"
-    },
-    {
-      "id": "1bf21de9e63c",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/ajustes-finais-atrasam-envio-da-segunda-etapa-do-ajuste-fiscal-ao-congresso-e-desagradam-o-mercado.ghtml",
-      "summary": "O governo do presidente Luiz Inácio Lula da Silva (PT) transferiu para a próxima semana o envio da segunda etapa do ajuste fiscal ao Congresso Nacional por causa de divergências de última hora e ajustes finais nos textos de uma Proposta de Emenda à Constituição (PEC) e de um projeto de lei.\nAs medidas devem ser apresentadas na segunda-feira (7) ou na terça (8), por meio dos líderes do governo na Câmara dos Deputados e no Senado Federal.\nNesta quinta-feira (3), no final da tarde, os presidentes do Senado, Davi Alcolumbre (União-AP), e da Câmara dos Deputados, Hugo Motta (Republicanos-PB), participaram de uma reunião no Ministério do Planejamento com os ministros Dario Durigan e Bruno Moretti e com o futuro ministro da Casa Civil, Camilo Santana, para fazer os últimos ajustes nos textos.\nA previsão é que as propostas sejam apresentadas ao presidente Lula após seu retorno do Uruguai, onde participa de uma reunião do Mercosul.\nSegunda etapa do ajuste fiscal prevê economia de até R$ 80 bilhões para o governo\nEntre os pontos em discussão está uma proposta do Ministério da Fazenda que pode ficar de fora da segunda etapa do ajuste fiscal. \nA medida, que desagradou Lula, previa a criação de um gatilho para limitar o crescimento das despesas com saúde e educação quando a dívida pública aumentasse acima de determinado ritmo.\nAgora, os ajustes finais serão discutidos pela atual equipe econômica com o futuro ministro da Fazenda, Luiz Carlos Trabuco, durante o fim de semana.\nNa segunda-feira (7), a previsão é que o texto final seja apresentado a Lula para, em seguida, ser enviado ao Congresso Nacional. A intenção do governo é que as medidas sejam votadas ainda neste ano.\nAlcolumbre e Hugo Motta garantem que as propostas serão aprovadas antes do recesso parlamentar.\nO Ministério da Fazenda havia proposto a criação de um mecanismo que seria acionado em caso de crescimento acelerado da dívida pública.\nNa prática, isso significaria limitar o aumento dos gastos com saúde e educação às regras do arcabouço fiscal, que estabelece um teto de 2,5% ao ano para o crescimento real das despesas, ou seja, acima da inflação.\nA medida não chegou a ser discutida previamente com Lula. Embora estivesse incluída na proposta, o presidente não gostou quando tomou conhecimento dela.\nA resistência aumentou depois que Lula foi informado de que a economia prevista seria relativamente pequena, de cerca de R$ 3 bilhões, e de que a medida poderia provocar críticas por contrariar suas promessas de campanha.\nA reação do mercado financeiro foi negativa. Nesta quinta-feira (3), diante das dúvidas sobre a conclusão do pacote de medidas, o dólar voltou a subir.\nA avaliação entre investidores é que o governo está apenas adiando uma discussão que terá de enfrentar mais cedo ou mais tarde, com um custo que pode ser elevado.\nO principal desafio é conter o crescimento das despesas obrigatórias, como aposentadorias e benefícios sociais, que avançam em ritmo superior ao do Produto Interno Bruto (PIB), indicador que mede a produção de bens e serviços do país.\nEsse descompasso dificulta o equilíbrio das contas públicas, aumenta a necessidade de endividamento do governo e contribui para manter os juros elevados.\nA segunda etapa do ajuste fiscal deve incluir cortes de emendas parlamentares, redução de despesas administrativas e medidas para aumentar a arrecadação, com potencial estimado entre R$ 70 bilhões e R$ 80 bilhões.\nPresidente da República, Luiz Inácio Lula da Silva, durante live nas redes sociais, em Brasília-DF\nRicardo Stuckert / PR",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [],
-      "score": 64,
-      "publishedRaw": "Fri, 04 Dec 2026 14:43:26 -0000"
-    },
-    {
-      "id": "1beb39cd53b5",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "'Toda Caixa-Preta É Laranja' mostra que toda família encerra silêncios",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/toda-caixa-preta-e-laranja-mostra-que-toda-familia-encerra-silencios.shtml",
-      "summary": "Depois de estrear na ficção com \"Virgínia Mordida\", finalista do Prêmio Kindle de Literatura, a jornalista capixaba Jeovanna Vieira toma a caixa-preta como metáfora para investigar os silêncios familiares.\nLeia mais (12/04/2026 - 23h00)",
-      "tags": [
-        "família"
-      ],
-      "crossOutlets": [],
-      "score": 58,
-      "publishedRaw": "04 Dec 2026 23:00:00 -0300"
     }
   ]
 }
