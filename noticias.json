@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:25:31.065095+00:00",
+  "generated_at": "2026-12-06T04:13:41.814938+00:00",
   "items": [
     {
       "id": "8a7c43dd2364",
@@ -17,34 +17,11 @@
       "crossOutlets": [
         "BBC Brasil",
         "CNN Brasil",
-        "Folha de São Paulo",
         "G1 - Política",
         "Poder360"
       ],
-      "score": 95,
+      "score": 94,
       "publishedRaw": "Fri, 04 Dec 2026 14:18:01 +0000"
-    },
-    {
-      "id": "15db8b0173a4",
-      "source": "BBC Brasil",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 92,
-      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
     },
     {
       "id": "45f46d856f0d",
@@ -62,11 +39,31 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "Poder360"
       ],
       "score": 91,
       "publishedRaw": "Sat, 05 Dec 2026 22:59:51 -0000"
+    },
+    {
+      "id": "15db8b0173a4",
+      "source": "BBC Brasil",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
+      "tags": [
+        "STF",
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 91,
+      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
     },
     {
       "id": "ab70f2c41512",
@@ -82,7 +79,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -91,30 +87,6 @@
       ],
       "score": 90,
       "publishedRaw": "Fri, 04 Dec 2026 18:43:16 -0000"
-    },
-    {
-      "id": "ab717228d0fc",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’; movimento reage",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-nprp/",
-      "summary": "",
-      "tags": [
-        "STF",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 90,
-      "publishedRaw": "Sat, 05 Dec 2026 01:07:27 +0000"
     },
     {
       "id": "36e742f3180a",
@@ -130,7 +102,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
@@ -141,25 +112,24 @@
       "publishedRaw": "Sat, 05 Dec 2026 17:55:00 +0000"
     },
     {
-      "id": "b5c6d7df5e3d",
-      "source": "Folha de São Paulo",
+      "id": "948095898c71",
+      "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
-      "summary": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília.\nLeia mais (12/05/2026 - 20h17)",
+      "title": "Bolsonaro deverá fazer fisioterapia intensiva após alta, diz médico",
+      "link": "https://www.cnnbrasil.com.br/politica/bolsonaro-devera-fazer-fisioterapia-intensiva-apos-alta-diz-medico/",
+      "summary": "Segundo o médico Brasil Caiado, o ex-presidente fará sessões de fisioterapia quase diárias e seguirá com medicação oral; equipe estima que este tenha sido o quarto episódio de pneumonia em 15 meses",
       "tags": [
         "Bolsonaro"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "G1 - Política",
         "Poder360"
       ],
       "score": 88,
-      "publishedRaw": "05 Dec 2026 20:17:00 -0300"
+      "publishedRaw": "Sat, 05 Dec 2026 23:30:52 +0000"
     },
     {
       "id": "b0c232f37ffd",
@@ -175,12 +145,31 @@
       "crossOutlets": [
         "BBC Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Política",
         "Poder360"
       ],
       "score": 88,
       "publishedRaw": "Sat, 05 Dec 2026 22:56:05 +0000"
+    },
+    {
+      "id": "2147cfdf996f",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Bolsonaro recebe alta hospitalar após 15 dias de internação em Brasília",
+      "link": "https://www.estadao.com.br/politica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao-em-brasilia/",
+      "summary": "",
+      "tags": [
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 88,
+      "publishedRaw": "Sat, 05 Dec 2026 23:11:15 +0000"
     },
     {
       "id": "4fd6dd3cbb97",
@@ -196,12 +185,31 @@
       "crossOutlets": [
         "BBC Brasil",
         "CNN Brasil",
-        "Folha de São Paulo",
         "G1 - Política",
         "Poder360"
       ],
       "score": 88,
       "publishedRaw": "Sat, 05 Dec 2026 16:06:07 +0000"
+    },
+    {
+      "id": "29963f82e7dc",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
+      "link": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
+      "summary": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
+      "tags": [
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 88,
+      "publishedRaw": "Sat, 05 Dec 2026 23:56:47 +0000"
     },
     {
       "id": "2f843162ff71",
@@ -218,35 +226,32 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Política"
       ],
       "score": 88,
       "publishedRaw": "Sat, 05 Dec 2026 22:54:04 +0000"
     },
     {
-      "id": "301c147d1b4f",
-      "source": "Folha de São Paulo",
+      "id": "600fbb16835f",
+      "source": "G1 - Política",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "PSOL diz que segue na base de Lula e aprova congresso para 2027",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
-      "summary": "O diretório nacional do PSOL aprovou em reunião neste sábado (5) a permanência na base de apoio ao presidente Luiz Inácio Lula da Silva, além da realização de um congresso no ano que vem que leve em conta a nova realidade interna, com a saída iminente do grupo ligado ao ministro Guilherme Boulos (Secretaria Geral).\nLeia mais (12/05/2026 - 19h23)",
+      "title": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
+      "summary": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco\nO futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é um problema\", fez críticas a taxa básica de juros, então em 13,75% ao ano, e pediu \"paciência\" aos críticos da política fiscal do governo.\nTrabuco deu a declaração durante discurso na abertura da retomada das reuniões do Conselho de Desenvolvimento Econômico Social Sustentável – o Conselhão – no primeiro ano do terceiro mandato do presidente Luiz Inácio Lula da Silva (PT).\n\"A dívida social é histórica, gritante e nos apavora. O resgate dela se fará com as políticas públicas de inclusão e de redução das desigualdades, mas ela só será endereçada à dívida social com o crescimento, geração de emprego e renda. É a única forma de transformar pobres em consumidores. E quando o pobre se transforma em consumidores, muitas coisas de boa acontecem na economia do país\", defendeu Trabuco na ocasião.\nNo mesmo discurso, Trabuco elogiou o arcabouço fiscal, idealizado pelo ex-ministro da Fazenda, Fernando Haddad (PT).\n\"O novo arcabouço fiscal sinaliza o equilíbrio e estabilidade da dívida interna. A dívida externa não é problema. As reservas internacionais são um bônus. As dívidas internas estão sendo superadas\", afirmou. \nO banqueiro virou membro do Conselhão em 2016, órgão consultivo do governo que reúne empresários, executivos, acadêmicos e representantes da sociedade civil. \nO executivo esteve nas reuniões plenárias de 2016 e de 2017. Trabuco voltou ao colegiado depois que o grupo foi reativado em 2023.\nNa fala em 2023, Trabuco também afirmou que o Brasil não pode ficar preso \"a preconceitos na política fiscal ou monetária\" e criticou o custo do crédito para as empresas e consumidores.\n\"Nós não podemos ficar presos a preconceitos na política fiscal ou monetária. Apelamos por uma visão flexível. Pedimos paciência para os críticos e observadores em relação às nossas políticas fiscal e monetária. O custo de capital é elevadíssimo e chega a ser proibitivo para a indústria, para o comércio, para agronegócios e para os consumidores\", disse.\nO Conselhão vai se reunir novamente na próxima quinta-feira (10) e a presença de Trabuco está confirmada.\nSessão Inaugural do Conselhão no Palácio Itamaraty, em Brasília - 04/05/2023\nRicardo Stuckert/PR\nAo g1, a secretária-executiva do colegiado, Raimunda Monteiro, afirmou que se reuniu com Trabuco em agosto deste ano e que o futuro ministro demonstrou preocupações sobre o desenvolvimento da infraestrutura do país e também sobre os juros altos. Segundo Raimunda, Trabuco também defendeu elevar a competitividade do Brasil.\n\"Ele fez várias observações sobre os rumos do desenvolvimento brasileiro muito centrado no que precisamos resolver, os desafios que temos ainda para que o Brasil se coloque em nível nacional como um país que tenha um crescimento firme, continuado, sólido, mas temos grandes desafios nacionais ainda, infraestrutura para baratear custos, a questão dos juros altos\", disse.\nA secretária ressalta que Trabuco foi assertivo ao defender o Conselhão como um espaço de discussão de grandes temas do país.\nEm 2024, Trabuco gravou um depoimento para um material do Conselhão em que demonstrou uma visão otimista sobre o Brasil.\n\"É a divergência de ideias que nos faz encontrar um caminho para os problemas brasileiros. Olha, nós somos otimistas com relação ao Brasil. O Brasil dá resposta. Nós temos bônus que não podem ser desconsiderados. É isso que me faz ser um otimista permanente com relação ao Brasil. E o governo está no caminho certo\", disse o executivo.\nLucro dos bancos\nTambém em 2024, o governo instalou um grupo de trabalho para discutir alternativas para reduzir o spread bancário – a diferença entre o quanto os bancos pagam ao tomar empréstimo e o quanto as instituições financeiras cobram do consumidor. \nO grupo foi montado depois que o presidente Lula reuniu executivos para pedir que elaborassem propostas para reduzir o custo do crédito.\n\"São 40 propostas e nem todas foram implementadas. Todas as propostas são consensuais, não existe nada que alguém tenha rejeitado. [...] Trabuco defendeu que a gente continue tentando implementar essas propostas e que elas sejam acompanhadas, eventualmente lembradas\", disse Raimunda Monteiro.\nO grupo de trabalho avançou em recomendações da sociedade civil ao governo, aprovadas de forma consensual por todas as entidades privadas e sindicais participantes, para a redução do custo do crédito no Brasil. \nForam 15 reuniões de trabalho, realizadas entre novembro de 2024 e março de 2025 com instituições convidadas e definidas pelos próprios membros do grupo, e outras 2 reuniões de consolidação do relatório, realizadas em maio e junho de 2025.\nO resultado foi um relatório com 40 propostas consensuais, dentre as quais uma já foi implementada pelo governo em diálogo com o grupo – o programa Crédito do Trabalhador.",
       "tags": [
-        "Congresso",
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
+        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
-        "G1 - Política",
         "Poder360"
       ],
-      "score": 87,
-      "publishedRaw": "05 Dec 2026 19:23:00 -0300"
+      "score": 85,
+      "publishedRaw": "Sun, 06 Dec 2026 03:00:00 -0000"
     },
     {
       "id": "6ce74e169d11",
@@ -261,7 +266,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -284,7 +288,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -307,7 +310,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -330,7 +332,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -353,7 +354,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -376,7 +376,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -399,7 +398,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -410,111 +408,18 @@
       "publishedRaw": "Fri, 04 Dec 2026 18:35:29 -0000"
     },
     {
-      "id": "d96338dcb5ba",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Em fala mais dura de reuniões do Mercosul, Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/em-fala-mais-dura-de-reunioes-do-mercosul-lula-manda-recado-a-milei-e-diz-que-brasil-nao-aceitara-burla-a-regras-do-bloco.ghtml",
-      "summary": "Valdo: 'Foi a fala mais dura que o presidente Lula já fez em encontros do Mercosul'\nFoi, com certeza, a fala mais dura do presidente Lula nas reuniões dos líderes do Mercosul das quais o petista já participou até esta sexta-feira (4). \nTanto no trecho escrito quanto no de improviso, Lula foi muito claro: acabou a fase da brincadeira. Ele fez, inclusive, uma ameaça direta aos demais membros do Mercosul, principalmente, ao presidente da Argentina, Javier Milei.\nEm outras palavras, Lula disse que não aceitará rompimento das regras do bloco, como têm sinalizado tanto a Milei quanto ao presidente do Uruguai, Yamandú Orsi. \nNa avaliação da equipe presidencial, Lula falou duro para dar um ultimato aos sócios do Mercosul. Ou seguem as regras, ou o Brasil também não seguirá. E quem vai ganhar mais é o Brasil, não a Argentina nem o Uruguai.\nEm um dos momentos, Lula disse que está sendo traçada uma linha vermelha e que o Brasil não aceitará que seja cruzada.\nLula chegou a ficar exaltado na sua fala de improviso (veja no vídeo abaixo). Dava murros na mesa, fazendo as taças com água trepidarem, enquanto dizia que o Brasil fará o mesmo, negociar sozinho, se os demais sócios do bloco decidirem fechar acordos comerciais de forma unilateral.\nBatendo na mesa, presidente brasileiro sai de script e pede união do bloco\nO brasileiro mandou a mensagem de que os membros do Mercosul não podem ficar com o bônus do bloco, tendo um comércio privilegiado na região, e fugirem do ônus de seguir a regra de só negociarem em conjunto.\nSem citar Milei, que até agora não reconheceu sua vitória, Lula fez questão de destacar que a população brasileira decidiu derrotar a extrema-direita ao reelegê-lo. \nAlém disso, lembrou que políticos de direita sofreram reveses, no que classificou como uma vitória da democracia, citando Donald Trump, presidente dos Estados Unidos, e Benjamin Netanyahu, premiê de Israel.\nA fala de Lula nesta Cúpula do Mercosul foi inédita. Na parte escrita, assim como, na de improviso, o tom adotado foi bem mais elevado do que o de costume, em se tratando de questões diplomáticas.\nPresidente Lula começa fala em Montevidéu\nREUTERS",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Fri, 04 Dec 2026 16:27:35 -0000"
-    },
-    {
-      "id": "4c58af8f2953",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml",
-      "summary": "O presidente Lula (PT) e o presidente do MDB, Baleia Rossi\nRicardo Stuckert / PR; Reprodução/Câmara dos Deputados\nO presidente Lula (PT) deve se reunir na próxima semana com o presidente nacional do MDB, Baleia Rossi(SP), e os líderes do partido na Câmara e no Senado. A informação foi confirmada por Rossi ao g1. Segundo ele, ainda não há data definida para o encontro.\nConvidado por Lula, Baleia Rossi decidiu levar à reunião o deputado Isnaldo Bulhões (AL), líder do MDB na Câmara, e o senador Eduardo Braga (AM), líder da bancada no Senado.\nA reunião estava prevista para esta semana, mas a direção do MDB decidiu aguardar a definição da bancada do Senado sobre quem indicaria para o Ministério dos Transportes no próximo governo. Na quarta-feira (2), os senadores do partido escolheram, por unanimidade, Renan Filho (MDB-AL), que comandou a pasta de 2023 a abril deste ano.\nO encontro faz parte do movimento de Lula para ampliar a base do governo no Congresso no quarto mandato. O governo abriu conversas com MDB, PSD, Republicanos, PP e União Brasil para discutir a participação dessas siglas em Lula 4, em busca do apoio das bancadas a propostas do Executivo.\nLEIA TAMBÉM: Veja os ministros anunciados e os cotados para o governo Lula 4 até agora\nAgora no g1\nO presidente nacional do PT, Edinho Silva, conduziu as primeiras conversas com dirigentes partidários sobre o espaço de cada sigla na Esplanada e o apoio que suas bancadas poderiam oferecer nas votações. Lula agora passa a participar diretamente das conversas com as lideranças.\nNas negociações sobre a composição do próximo governo, desenho em discussão prevê o Ministério dos Transportes para uma indicação da bancada do MDB no Senado e o Ministério das Comunicações para a bancada do partido na Câmara.\nO deputado Isnaldo Bulhões é cotado para a Secretaria de Relações Institucionais (SRI), responsável pela articulação política do governo com o Congresso. O deputado tem o apoio dos presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP).\nSe escolhido, Bulhões seria o primeiro nome de fora do PT a comandar a secretaria desde o início do atual mandato de Lula. O nome do emedebista enfrenta resistência na bancada petista, que defendia alguém da sigla. A pasta já foi chefiada por Alexandre Padilha e Gleisi Hoffmann e hoje é comandada por José Guimarães.\nPara o quarto mandato, Lula já anunciou Luiz Carlos Trabuco para a Fazenda e Geraldo Alckmin (PSB) para a Segurança Pública.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Fri, 04 Dec 2026 16:03:17 -0000"
-    },
-    {
-      "id": "55d26b4df0d2",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que ficou \"feliz\" com as derrotas da extrema direita no Brasil, do Partido Republicano, de Donald Trump, nas eleições legislativas dos Estados Unidos, e do primeiro-ministro de Israel, Benjamin Netanyahu.\nA declaração foi feita durante discurso na 69ª Cúpula do Mercosul, em Montevidéu, no Uruguai.\n\"E eu terminei a eleição muito feliz. Primeiro porque eu ganhei da extrema-direita. Segundo porque o Netanyahu perdeu em Israel. E terceiro porque o Trump perdeu nos Estados Unidos\", afirmou Lula.\nLula reage a Milei e ameaça fechar acordos comerciais sem o Mercosul\nDerrotas nos Estados Unidos e em Israel\nNos Estados Unidos, o Partido Democrata conquistou o controle da Câmara dos Deputados e do Senado nas eleições de meio de mandato, realizadas em novembro, impondo uma derrota política ao presidente Donald Trump e ao Partido Republicano.\nEmbora Trump não estivesse pessoalmente na disputa, o presidente americano participou ativamente da campanha, apoiou candidatos republicanos e pediu aos eleitores que tratassem a votação como se seu próprio nome estivesse nas urnas.\nA vitória dos democratas mudou o equilíbrio de forças em Washington e dificultou a aprovação de propostas do governo Trump no Congresso. \nCom a oposição no controle das duas Casas, o presidente também passou a enfrentar a possibilidade de investigações parlamentares sobre medidas de sua administração.\nEm Israel, a coalizão governista do primeiro-ministro Benjamin Netanyahu perdeu a maioria no Parlamento nas eleições legislativas realizadas em outubro.\nA coalizão de Netanyahu conquistou 53 cadeiras, contra 63 antes da eleição. O grupo é formado pelos partidos Likud, Shas, UTJ, RZP e Otzma Yehudit. Já a coalizão de oposição, liderada por Gadi Eisenkot, obteve 48 cadeiras.\nEm novembro, Netanyahu reconheceu a derrota de seu partido nas eleições. Desde então, enfrenta dificuldades para conseguir apoio de outras legendas e recuperar a maioria parlamentar.\nAs eleições em Israel foram marcadas por participação recorde e acusações de fraude feitas pelo partido de Netanyahu, sem apresentação de provas. Antes do pleito, a colunista Sandra Cohen afirmou que a votação equivaleria a um julgamento popular do primeiro-ministro.\nBrasil e Israel tem enfrentado crises nas relações nos últimos anos, especialmente pelas críticas de Lula à ofensiva do país na Faixa de Gaza. Além disso, desde 2025 Israel não possui um embaixador no Brasil.\nEm outubro daquele ano, o Ministério das Relações Exteriores de Israel anunciou que rebaixaria as relações com o Brasil após o Itamaraty ter ignorado a indicação do diplomata Gali Dagan, feita em janeiro.\nDefesa da integração regional\nA declaração de Lula ocorreu na parte final do discurso, quando o presidente defendia a integração entre os países da América do Sul e a necessidade de a região encontrar soluções próprias para seus problemas.\nLula afirmou que os países sul-americanos não devem esperar ajuda de grandes potências mundiais e citou líderes como Trump, o presidente da Rússia, Vladimir Putin, e o presidente da China, Xi Jinping.\n\"São 526 anos de história. São cinco séculos de história. E nós sabemos que não tem ninguém, nem Putin, Xi Jinping, nem Obama, nem Clinton, nem Trump, ninguém vai ajudar os países da América do Sul.\"\nNa sequência, Lula defendeu a união entre os países da região.\n\"O que nós precisamos é ter coragem de assumir a responsabilidade que a solução dos nossos países, da nossa América do Sul, depende da nossa competência de acreditar que, juntos, seremos fortes e que separados vamos continuar fracos como sempre fomos.\"\nDurante o discurso, Lula também criticou integrantes do Mercosul que defendem negociações comerciais individuais com outros países.\nO presidente afirmou que o Brasil passará a negociar sozinho com parceiros comerciais e ameaçou propor mudanças nas regras do bloco caso os demais membros mantenham acordos individuais.\nLula chega para encontro de líderes do Mercosul\nReprodução",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Fri, 04 Dec 2026 15:53:13 -0000"
-    },
-    {
-      "id": "989ae3f41d77",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Leia a íntegra do discurso de Lula na Cúpula do Mercosul, no Uruguai",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai.ghtml",
-      "summary": "Batendo na mesa, presidente brasileiro sai de script e pede união do bloco\nO presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (4) países integrantes do Mercosul que defendem maior liberdade para negociar acordos comerciais individualmente. \nDurante discurso na 69ª Cúpula de Chefes de Estado do bloco, em Montevidéu, no Uruguai, Lula afirmou que o Brasil também passará a negociar sozinho com outros países e ameaçou propor mudanças nas regras comerciais do grupo.\nSem citar nomes, Lula disse que alguns integrantes estão abrindo mão da união aduaneira e que acordos individuais com outros países violam os compromissos do Mercosul. \nO presidente também criticou barreiras comerciais impostas pela União Europeia, defendeu a cooperação regional no combate ao crime organizado e afirmou que o governo brasileiro vai criar um Ministério da Segurança Pública.\nPresidente Lula começa fala em Montevidéu\nREUTERS\nLeia a íntegra do discurso, divulgado pela Presidência da República:\n\"É uma alegria voltar ao Uruguai e ser recebido pelo querido amigo Yamandú Orsi.\nQuero parabenizar a presidência uruguaia pela atuação à frente do MERCOSUL ao longo deste semestre.\nDou as boas-vindas ao presidente Pedro Alliana, que acaba de assumir a presidência do Paraguai.\nMontevidéu é a cidade que mais recebeu Cúpulas do MERCOSUL nestes trinta e cinco anos.\nNada mais apropriado do que fazer aqui uma reflexão franca e necessária sobre o futuro do nosso bloco.\nEsta é a vigésima quarta vez que participo de uma reunião do MERCOSUL.\nSempre escutei atentamente as expectativas que os demais presidentes expressavam em relação a meu país.\nSendo o Brasil o maior sócio do bloco, igualmente grandes são suas responsabilidades.\nConcordo inteiramente com essa ideia.\nEla orienta nosso relacionamento com o MERCOSUL e com toda a América do Sul.\nIsso nos distingue profundamente de outros países interessados em projetar seu poder na região.\nEnquanto eles falam a língua da coerção, nós pregamos a cooperação.\nEnquanto eles erguem muros, nós construímos pontes e estradas.\nEnquanto eles fecham seus mercados, nós abrimos o nosso.\nO Brasil quer trilhar o caminho do desenvolvimento, mas nosso objetivo nunca foi chegar lá sozinhos.\nSabemos que nossa prosperidade depende de uma América do Sul forte.\nA integração regional está inscrita na nossa Constituição.\nPor isso, nos entristece que alguns sócios estejam abrindo mão da união aduaneira.\nÉ hora de encarar a realidade.\nO artigo primeiro do Tratado de Assunção é claro.\nAli nos obrigamos a adotar uma política comercial comum em relação a terceiros.\nIsso significa negociar acordos com outros países ou blocos de forma conjunta.\nEsse compromisso não é facultativo.\nEle foi reafirmado por todos os sócios na Decisão número 32, de 2000, do Conselho do Mercado Comum.\nNas últimas reuniões do Conselho, o Brasil convidou os membros a pensarem com franqueza sobre o destino do bloco.\nAs respostas foram decepcionantes.\nAcordos individuais, com Estados Unidos, Emirados Árabes e outros países, violam a letra e o espírito do MERCOSUL.\nA adesão de membros à Parceria Transpacífica fragiliza nossa união aduaneira.\nMesmo quando negociamos juntos, a intransigência se tornou a regra.\nObstruções sistemáticas têm impedido avanços nas conversações com parceiros extrarregionais.\nA fragmentação da política comercial afeta nosso intercâmbio de três maneiras.\nPrimeiro, faz produtos do MERCOSUL perderem mercados, na região, para bens provenientes de outras partes do mundo.\nSegundo, abre espaço para a triangulação do comércio, permitindo que produtos de terceiros tenham acesso a nossos mercados por vias indiretas, sem passar pela TEC.\nTerceiro, gera uma situação indesejável de competição entre nós em terceiros mercados.\nAs vítimas, em todos os casos, são os produtores dos nossos países.\nO MERCOSUL foi concebido para ser um porto seguro em meio às turbulências do comércio internacional.\nNa conjuntura atual, deveria servir de anteparo frente ao tarifaço norte-americano.\nMas, ao invés disso, está se tornando um foco de insegurança e vulnerabilidade.\nO Brasil tem-se portado de maneira construtiva e flexível.\nMas uma linha vermelha está sendo cruzada.\nNão podemos reivindicar as vantagens de integrar um bloco e, ao mesmo tempo, agir como se não fizéssemos parte dele.\nNão é aceitável que os sócios do MERCOSUL barganhem separadamente com terceiros, acenando com a perspectiva de acesso ao mercado brasileiro, sem que nós estejamos na mesa.\nSer conivente com isso é sacrificar os interesses dos produtores brasileiros.\nToda ação gera uma reação.\nO Brasil fez, sem sucesso, reiterados apelos aos sócios.\nAgora, não nos resta alternativa a não ser negociar individualmente com outros parceiros.\nTrata-se de uma questão de reciprocidade.\nDecidimos prosseguir sozinhos nas negociações com terceiros países.\nAs portas para que outros membros do MERCOSUL se somem no futuro permanecerão abertas.\nCaso, no entanto, os sócios decidam dar seguimento a tratativas unilaterais, não teremos escolha.\nSeremos levados a propor a revisão das regras de origem do bloco e aumentar o controle alfandegário em nossas fronteiras.\nTambém seremos obrigados a avaliar se linhas tarifárias que forem objeto de acordos individuais com terceiros devem ser mantidas na Tarifa Externa Comum.\nAs divergências em relação à TEC não são novidade.\nSabemos que o MERCOSUL nunca foi uma união aduaneira perfeita.\nMas, apesar de suas lacunas e limitações, obteve resultados extraordinários.\nNão nos esqueçamos que o comércio entre nós multiplicou-se mais de onze vezes, evoluindo de 4,5 bilhões de dólares em 1991 para 51 bilhões em 2025.\nOs investimentos cresceram, atraídos pela perspectiva de acessar o mercado ampliado do bloco.\nSe ainda temos setores que resistiram ao processo de desindustrialização que varreu a América Latina, isso também se deve ao MERCOSUL.\nSempre demonstramos flexibilidade para acomodar ajustes na TEC.\nA última revisão, concluída em 2022, reduziu as alíquotas da maior parte do universo tarifário.\nSempre reconhecemos a necessidade de reduzir assimetrias entre os membros.\nA renovação do FOCEM já conta com o compromisso do Brasil de aportar cem milhões de dólares anuais pelos próximos dez anos.\nSempre tivemos interesse em expandir a união aduaneira.\nO Brasil apoiou firmemente a adesão da Bolívia e têm favorecido a inclusão dos setores automotivo e açucareiro.\nÉ lamentável que o desengajamento dos sócios ocorra justo agora, em um momento em que colhemos os frutos do nosso trabalho coletivo.\nEm que celebramos acordos com Singapura, com o EFTA e, sobretudo, com a União Europeia, concluindo uma negociação que se arrastava por décadas.\nEnquanto atuamos divididos, nossos parceiros europeus tomam medidas unilaterais que desequilibram um arranjo a que chegamos às custas de muito esforço.\nBarreiras são incompatíveis com o sentido geoestratégico do acordo.\nAlém das salvaguardas agrícolas, da Lei Antidesmatamento e do Mecanismo de Ajuste de Carbono, a Europa está impondo restrições injustificadas a produtos como a carne, o frango, o mel, o aço e o açúcar.\nDifamar a carne exportada pelo MERCOSUL só serve para mascarar a baixa competitividade do setor agrícola europeu.\nPrecisamos continuar vigilantes para evitar que as vantagens que obtivemos na mesa de negociação sejam esvaziadas por questões políticas menores de alguns dirigentes europeus.\nNossa desunião é um obstáculo ao estabelecimento de novas parcerias.\nO Brasil deseja avançar nos entendimentos com países como o Canadá, o Japão, o Vietnã e a Coreia do Sul.\nTemos interesse em dialogar com a China.\nTambém vemos imenso potencial na ampliação dos acordos do MERCOSUL com a Índia e com a União Aduaneira da África Austral.\nNa região, saudamos o interesse do Panamá, da Guiana e do Suriname em se aproximar do bloco.\nEssas parcerias ajudarão nossas empresas, das pequenas às grandes, a alçar novos voos.\nQueridas amigas e amigos,\nO MERCOSUL também é peça-chave para responder a algumas das preocupações que afligem nossos cidadãos.\nNão podemos terceirizar a responsabilidade de enfrentar o crime organizado.\nNão faz sentido defender nossa soberania contra os tentáculos das organizações criminosas para entregá-la nas mãos de outros países.\nAtuando de forma coordenada, podemos formular e implementar nossas próprias soluções.\nA recente criação, no âmbito da Interpol, de uma força-tarefa sul-americana para combater o crime, com sede em Buenos Aires, é prova disso.\nCumprimento a presidência uruguaia pela realização da primeira reunião do Grupo de Trabalho Especializado sobre Recuperação de Ativos.\nSe não cortarmos as fontes de financiamento das facções, elas continuarão se multiplicando.\nNo Brasil, vamos criar um Ministério da Segurança Pública, que fortalecerá a colaboração com os países vizinhos.\nApoiamos a modernização do Sistema de Intercâmbio de Informações de Segurança do MERCOSUL, o SISME.\nIsso vai aprimorar o compartilhamento de dados, em tempo real, sobre pessoas, veículos e armas.\nUm MERCOSUL unido é um MERCOSUL mais seguro.\nUm MERCOSUL seguro é um MERCOSUL mais próspero.\nAs fronteiras entre nossos países não podem ser empecilhos à proteção das mulheres.\nQuero agradecer aos sócios por acolherem a proposta brasileira de adotar um Pacto MERCOSUL de Enfrentamento ao Feminicídio e à Violência contra as Mulheres.\nVamos ratificar, em breve, o Acordo MERCOSUL sobre o Reconhecimento Mútuo de Medidas de Proteção em Situações de Violência de Gênero.\nNenhuma sociedade pode se considerar verdadeiramente livre enquanto as mulheres estiverem sujeitas à violência em suas próprias casas.\nMinhas amigas e meus amigos,\nO MERCOSUL também é um espaço de participação cidadã.\nA Cúpula Social, que o Uruguai promoveu presencialmente depois de um hiato de três anos, e o Instituto Social do MERCOSUL, que será dirigido pelo brasileiro Rafael Reis, são exemplos disso.\nNossa região aprendeu o valor das liberdades democráticas.\nA história nos ensinou a lição de que nenhum direito está dado e nenhuma conquista está assegurada.\nO único antídoto contra retrocessos é a mobilização do povo.\nA democracia brasileira acaba de sair das urnas revigorada.\nAs mulheres, os jovens e os idosos que saíram de suas casas para votar, há pouco mais de um mês, fizeram sua parte.\nA sociedade ocupou as ruas e as redes em defesa de um projeto de nação que tem na integração regional um de seus pilares.\nNosso compromisso com a América do Sul foi referendado pela vontade popular.\nQuero concluir parafraseando o ex-presidente brasileiro José Sarney.\nAo lado de seu homólogo argentino Raúl Alfonsín, ele lançou, há mais de quarenta anos, as bases para a criação do MERCOSUL.\nRecentemente, Sarney fez uma advertência.\nO ex-presidente disse que fragilizar o bloco pode abrir as portas para antigos conflitos e para as consequências geopolíticas que daí virão.\nEle nos lembra que o MERCOSUL é, acima de tudo, um garante da paz e do desenvolvimento.\nEm um mundo cada vez mais instável, colocar em risco esse patrimônio comum é uma irresponsabilidade.\nComo disse o Papa Leão 14 em sua recente visita à região, “partilhar a mesma herança exige também aprender a conviver, mesmo quando existem diferentes formas de pensar”.\nConfio que seremos capazes de superar diferenças e renovar o compromisso firmado há três décadas e meia por nossos antecessores.\nQuerido companheiro, Yamandú Orsi, queridos companherios chefes de Estado do MERCOSUL\nPossivelmente, nenhum presidente na história da América do Sul percorreu a América do Sul como eu percorri.\nCertamente, nenhum presidente da América do Sul visitou tantos países da América do Sul como eu visitei.\nNunca nenhum presidente foi tanto à Argentina como eu fui, veio tanto ao Uruguai como eu vim, ao Paraguai como eu fui, à Bolívia como eu fui.\nVisitei todos os países da América do Sul mais do que duas vezes porque sempre acreditei na integração.\nNão tem nada mais falso, mais mentiroso, do que a falsa ideia de que individualmente cada país vai resolver seus problemas.\nSão 526 anos de história. São cinco séculos de história. E nós sabemos que não tem ninguém, nem Putin [Vladimir, presidente da Rússia], Xi Jinping [presidente da China], nem Obama [Barack, ex-presidente dos EUA], nem Clinton [Bill, ex-presidente dos EUA], nem Trump [Donald, presidente dos EUA], ninguém vai ajudar os países da América do Sul.\nO que nós precisamos é ter coragem de assumir a responsabilidade que a solução dos nossos países, da nossa América do Sul, depende da nossa competência de acreditar que, juntos, seremos fortes e que separados vamos continuar fracos como sempre fomos.\nPor isso, eu vou continuar trabalhando mais quatro anos. Mais quatro anos na eleição mais difícil que eu participei.\nE eu terminei a eleição muito feliz. Primeiro porque eu ganhei da extrema-direita. Segundo porque o Netanyahu [Benjamin, primeiro-ministro de Israel] perdeu em Israel. E terceiro porque o Trump perdeu nos Estados Unidos.\nA democracia está aqui para sobreviver em cada um.\nMuito obrigado.\"",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Fri, 04 Dec 2026 15:40:40 -0000"
-    },
-    {
-      "id": "8b7530615044",
+      "id": "2db60da607ee",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula 4 está zerando lista de tarefas da frente ampla",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml",
-      "summary": "Muita gente achou que o terceiro mandato de Lula deveria ter tido mais cara de \"frente ampla\". Isto é, deveria ter incluído mais gente de fora da esquerda que ajudou a eleger Lula em 2022 para derrotar os golpistas de Bolsonaro.\nLeia mais (12/05/2026 - 19h43)",
+      "title": "The Strokes supera nostalgia indie em show com 'viva Lula' no Primavera Sound",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/the-strokes-supera-nostalgia-indie-em-show-com-viva-lula-no-primavera-sound.shtml",
+      "summary": "Atração principal do primeiro dia do festival Primavera Sound, em São Paulo, o Strokes fez um show coeso, em que equilibrou hits do auge do indie rock e as músicas dos novos discos.\nLeia mais (12/06/2026 - 00h22)",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "G1 - Economia",
         "G1 - Mundo",
@@ -522,22 +427,21 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "05 Dec 2026 19:43:00 -0300"
+      "publishedRaw": "06 Dec 2026 00:22:00 -0300"
     },
     {
-      "id": "a863946092a4",
+      "id": "c05c91c9595b",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula opera câncer de pele no braço e faz plástica nas pálpebras",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-opera-cancer-de-pele-no-braco-e-faz-plastica-nas-palpebras.shtml",
-      "summary": "O presidente Lula, 81, submeteu-se neste sábado (5) a duas cirurgias no Hospital Sírio-Libanês, em São Paulo. A primeira foi a retirada de uma lesão basocelular no braço direito e a outra foi uma blefaroplastia bilateral inferior.\nLeia mais (12/05/2026 - 19h10)",
+      "title": "Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-coloca-possiveis-presidenciaveis-no-governo-e-tera-de-administrar-disputa-por-sucessao.shtml",
+      "summary": "Depois de vencer aquela que deve ser sua última eleição como candidato, o presidente Lula (PT) colocou possíveis sucessores em postos de destaque do futuro governo. Com isso, o petista terá de administrar a disputa por sua sucessão e já deu mostras de que não admitirá movimentos antecipados de aliados visando o próximo pleito.\nLeia mais (12/05/2026 - 23h00)",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "G1 - Economia",
         "G1 - Mundo",
@@ -545,22 +449,43 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "05 Dec 2026 19:10:00 -0300"
+      "publishedRaw": "05 Dec 2026 23:00:00 -0300"
     },
     {
-      "id": "26c3e8c9c2c4",
-      "source": "CNN Brasil",
+      "id": "d3cd5a446245",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/",
-      "summary": "Procedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, sem intercorrências",
+      "title": "Discurso do Lula no Mercosul é aceno para base de Milei na Argentina, diz especialista",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/discurso-do-lula-no-mercosul-sinaliza-para-base-de-milei-na-argentina-diz-especialista.shtml",
+      "summary": "O passional discurso do presidente Luiz Inácio Lula da Silva (PT) na 69ª Cúpula do Mercosul, na sexta-feira (4), foi um aceno para a base do seu homólogo argentino, Javier Milei, afirma Vinícius Rodrigues Vieira, professor de relações internacionais da Faap (Fundação Armando Alvares Penteado) e da FGV (Fundação Getulio Vargas).\nLeia mais (12/05/2026 - 23h00)",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
         "Estadão",
+        "G1 - Economia",
+        "G1 - Mundo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 85,
+      "publishedRaw": "05 Dec 2026 23:00:00 -0300"
+    },
+    {
+      "id": "4dca2b5a2c65",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "‘Ninguém é dono da América do Sul’, diz Lula em discurso na cúpula do Mercosul",
+      "link": "https://www.estadao.com.br/politica/ninguem-e-dono-america-do-sul-diz-lula-discurso-cupula-mercosul-npr/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
@@ -568,14 +493,14 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 21:16:54 +0000"
+      "publishedRaw": "Tue, 30 Jun 2026 18:02:41 +0000"
     },
     {
       "id": "0b8ae127ac64",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula retira lesão do braço e passa por cirurgia nas pálpebras em São Paulo",
+      "title": "Lula retira câncer de pele do braço e faz cirurgia plástica nas pálpebras em SP",
       "link": "https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/",
       "summary": "",
       "tags": [
@@ -583,7 +508,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
@@ -606,7 +530,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
@@ -629,7 +552,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Mundo",
@@ -640,42 +562,18 @@
       "publishedRaw": "Sat, 05 Dec 2026 08:30:00 +0000"
     },
     {
-      "id": "7b00ccf8d841",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula participa de jantar do Prerrogativas com homenagem a Janones e show de Zeca Pagodinho",
-      "link": "https://www.estadao.com.br/politica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones-e-show-de-zeca-pagodinho/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 01:10:45 +0000"
-    },
-    {
-      "id": "d2059369befd",
+      "id": "325eeb1edb0e",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
-      "link": "https://www.poder360.com.br/poder-governo/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras/",
-      "summary": "Procedimentos foram realizados no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar atividades na 2ª feira",
+      "title": "Centrais sindicais pedem permanência de Marinho no Lula 4",
+      "link": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/",
+      "summary": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -683,53 +581,7 @@
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 21:45:43 +0000"
-    },
-    {
-      "id": "74464c7ea685",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-      "link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato/",
-      "summary": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 19:59:58 +0000"
-    },
-    {
-      "id": "a6b096360a16",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula fará live neste domingo sob expectativa de anunciar ministros",
-      "link": "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
-      "summary": "André Janones divulgou transmissão para as 11h; governo também prepara medidas fiscais e negocia nomes para a Esplanada",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 19:01:23 +0000"
+      "publishedRaw": "Sat, 05 Dec 2026 23:36:57 +0000"
     },
     {
       "id": "84745b829ca5",
@@ -745,7 +597,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -768,7 +619,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Mundo",
@@ -791,7 +641,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Mundo",
@@ -814,7 +663,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Mundo",
@@ -837,7 +685,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -859,7 +706,6 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -882,7 +728,6 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
@@ -907,7 +752,6 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Mundo",
@@ -935,36 +779,19 @@
       "publishedRaw": "Sat, 05 Dec 2026 14:12:53 -0000"
     },
     {
-      "id": "ba4a1071f3fb",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Hegseth pressiona Congresso a aprovar orçamento de defesa de Trump",
-      "link": "https://www.cnnbrasil.com.br/internacional/hegseth-pressiona-congresso-a-aprovar-orcamento-de-defesa-de-trump/",
-      "summary": "Pete Hegseth defendeu a urgência do plano de US$ 1,5 trilhão proposto pelo presidente americano durante evento na Califórnia",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "Folha de São Paulo"
-      ],
-      "score": 68,
-      "publishedRaw": "Sat, 05 Dec 2026 22:21:45 +0000"
-    },
-    {
-      "id": "a994361905cc",
+      "id": "c9a4bf03177e",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml",
-      "summary": "O TRE-CE (Tribunal Regional Eleitoral do Ceará) manteve na sexta-feira (4), por maioria de votos, a condenação do ex-ministro Ciro Gomes (PSDB) por violência política de gênero contra a então senadora Janaína Farias (PT), atual prefeita de Crateús (CE).\nLeia mais (12/05/2026 - 19h54)",
+      "title": "Irã confisca bens de famílias para punir críticos ao regime no exterior",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-confisca-bens-de-familias-para-punir-criticos-ao-regime-no-exterior.shtml",
+      "summary": "Um casal de aposentados no Irã percebeu pela primeira vez que havia algo errado quando seus cartões bancários deixaram de funcionar, no início de maio. Após consultar as autoridades, soube que seus bens haviam sido bloqueados por ordem do Ministério da Inteligência do país.\nLeia mais (12/05/2026 - 23h00)",
       "tags": [
-        "inelegível"
+        "família"
       ],
       "crossOutlets": [],
-      "score": 65,
-      "publishedRaw": "05 Dec 2026 19:54:00 -0300"
+      "score": 58,
+      "publishedRaw": "05 Dec 2026 23:00:00 -0300"
     }
   ]
 }
