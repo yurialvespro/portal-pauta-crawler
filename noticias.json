@@ -1,6 +1,109 @@
 {
-  "generated_at": "2026-12-07T14:03:29.722376+00:00",
+  "generated_at": "2026-12-08T03:43:37.674259+00:00",
   "items": [
+    {
+      "id": "b98591fbc62c",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Enquanto a direita briga, Bolsonaro segue preso e Lula ri à toa",
+      "link": "https://www.estadao.com.br/politica/sergio-denicoli/enquanto-a-direita-briga-bolsonaro-segue-preso-e-lula-ri-a-toa/",
+      "summary": "",
+      "tags": [
+        "Bolsonaro",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 90,
+      "publishedRaw": "Mon, 07 Dec 2026 19:20:29 +0000"
+    },
+    {
+      "id": "28af5ccea15f",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Gilmar Mendes descarta que Lula seja obrigado a indicar mulher para vaga no STF em 2027",
+      "link": "https://www.estadao.com.br/politica/gilmar-mendes-descarta-que-lula-precise-indicar-mulher-para-vaga-no-stf-em-2027-nprp/",
+      "summary": "",
+      "tags": [
+        "STF",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 89,
+      "publishedRaw": "Mon, 07 Dec 2026 19:35:25 +0000"
+    },
+    {
+      "id": "15db8b0173a4",
+      "source": "BBC Brasil",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
+      "tags": [
+        "STF",
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 87,
+      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
+    },
+    {
+      "id": "5496b97e99e4",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Eduardo Bolsonaro vê Nikolas como ameaça e quer subordiná-lo politicamente, avaliam aliados do deputado",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-disputa-direita.ghtml",
+      "summary": "Montagem com fotos dos deputados Eduardo Bolsonaro (PL-SP) e Nikolas Ferreira (PL-MG)\nMichel Jesus/Câmara dos Deputados e Pablo Valadares/Câmara dos Deputados\nAliados do deputado federal Nikolas Ferreira avaliam que Eduardo Bolsonaro passou a enxergá-lo como uma ameaça e quer impor ao parlamentar uma posição de subordinação política à família Bolsonaro.\nNa avaliação desse grupo, enquanto o chamado “eduardismo” perdeu relevância política, Nikolas conseguiu ocupar um espaço importante na direita, ampliando o diálogo com diferentes setores, sobretudo com jovens e mulheres, sem abrir mão de suas posições ideológicas.\nÉ essa independência política que incomoda o grupo de Eduardo, segundo interlocutores do deputado.\nNikolas deixou de seguir Eduardo, Carlos e Jair Renan nas redes sociais, mas manteve Jair Bolsonaro, Michelle e Flávio.\nAgora no g1\nNos bastidores, o diagnóstico de aliados de Nikolas é de que, se a direita quiser voltar à Presidência da República, terá de rever sua estratégia e ampliar sua capacidade de diálogo.\nA briga, portanto, na avaliação desse grupo, é menos sobre redes sociais e mais sobre quem vai liderar a direita daqui para frente.",
+      "tags": [
+        "Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "Folha de São Paulo"
+      ],
+      "score": 86,
+      "publishedRaw": "Mon, 07 Dec 2026 13:06:39 -0000"
+    },
+    {
+      "id": "289c8c4b6bb0",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Eduardo Bolsonaro amplia críticas a Nikolas e aliados: ‘Se tivesse dignidade sairiam do partido’",
+      "link": "https://www.estadao.com.br/politica/eduardo-bolsonaro-amplia-criticas-a-nikolas-e-aliados-se-tivesse-dignidade-sairiam-do-partido-nprp/",
+      "summary": "",
+      "tags": [
+        "Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 86,
+      "publishedRaw": "Tue, 08 Dec 2026 00:55:33 +0000"
+    },
     {
       "id": "b8576fe17ff4",
       "source": "G1 - Política",
@@ -16,11 +119,9 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Mon, 07 Dec 2026 07:00:00 -0000"
     },
     {
@@ -38,10 +139,9 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sun, 06 Dec 2026 19:17:11 -0000"
     },
     {
@@ -59,11 +159,9 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sun, 06 Dec 2026 17:47:32 -0000"
     },
     {
@@ -81,11 +179,9 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sun, 06 Dec 2026 15:37:03 -0000"
     },
     {
@@ -103,318 +199,177 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sun, 06 Dec 2026 15:32:38 -0000"
     },
     {
-      "id": "600fbb16835f",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
-      "summary": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco\nO futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é um problema\", fez críticas a taxa básica de juros, então em 13,75% ao ano, e pediu \"paciência\" aos críticos da política fiscal do governo.\nTrabuco deu a declaração durante discurso na abertura da retomada das reuniões do Conselho de Desenvolvimento Econômico Social Sustentável – o Conselhão – no primeiro ano do terceiro mandato do presidente Luiz Inácio Lula da Silva (PT).\n\"A dívida social é histórica, gritante e nos apavora. O resgate dela se fará com as políticas públicas de inclusão e de redução das desigualdades, mas ela só será endereçada à dívida social com o crescimento, geração de emprego e renda. É a única forma de transformar pobres em consumidores. E quando o pobre se transforma em consumidores, muitas coisas de boa acontecem na economia do país\", defendeu Trabuco na ocasião.\nNo mesmo discurso, Trabuco elogiou o arcabouço fiscal, idealizado pelo ex-ministro da Fazenda, Fernando Haddad (PT).\n\"O novo arcabouço fiscal sinaliza o equilíbrio e estabilidade da dívida interna. A dívida externa não é problema. As reservas internacionais são um bônus. As dívidas internas estão sendo superadas\", afirmou. \nO banqueiro virou membro do Conselhão em 2016, órgão consultivo do governo que reúne empresários, executivos, acadêmicos e representantes da sociedade civil. \nO executivo esteve nas reuniões plenárias de 2016 e de 2017. Trabuco voltou ao colegiado depois que o grupo foi reativado em 2023.\nNa fala em 2023, Trabuco também afirmou que o Brasil não pode ficar preso \"a preconceitos na política fiscal ou monetária\" e criticou o custo do crédito para as empresas e consumidores.\n\"Nós não podemos ficar presos a preconceitos na política fiscal ou monetária. Apelamos por uma visão flexível. Pedimos paciência para os críticos e observadores em relação às nossas políticas fiscal e monetária. O custo de capital é elevadíssimo e chega a ser proibitivo para a indústria, para o comércio, para agronegócios e para os consumidores\", disse.\nO Conselhão vai se reunir novamente na próxima quinta-feira (10) e a presença de Trabuco está confirmada.\nSessão Inaugural do Conselhão no Palácio Itamaraty, em Brasília - 04/05/2023\nRicardo Stuckert/PR\nAo g1, a secretária-executiva do colegiado, Raimunda Monteiro, afirmou que se reuniu com Trabuco em agosto deste ano e que o futuro ministro demonstrou preocupações sobre o desenvolvimento da infraestrutura do país e também sobre os juros altos. Segundo Raimunda, Trabuco também defendeu elevar a competitividade do Brasil.\n\"Ele fez várias observações sobre os rumos do desenvolvimento brasileiro muito centrado no que precisamos resolver, os desafios que temos ainda para que o Brasil se coloque em nível nacional como um país que tenha um crescimento firme, continuado, sólido, mas temos grandes desafios nacionais ainda, infraestrutura para baratear custos, a questão dos juros altos\", disse.\nA secretária ressalta que Trabuco foi assertivo ao defender o Conselhão como um espaço de discussão de grandes temas do país.\nEm 2024, Trabuco gravou um depoimento para um material do Conselhão em que demonstrou uma visão otimista sobre o Brasil.\n\"É a divergência de ideias que nos faz encontrar um caminho para os problemas brasileiros. Olha, nós somos otimistas com relação ao Brasil. O Brasil dá resposta. Nós temos bônus que não podem ser desconsiderados. É isso que me faz ser um otimista permanente com relação ao Brasil. E o governo está no caminho certo\", disse o executivo.\nLucro dos bancos\nTambém em 2024, o governo instalou um grupo de trabalho para discutir alternativas para reduzir o spread bancário – a diferença entre o quanto os bancos pagam ao tomar empréstimo e o quanto as instituições financeiras cobram do consumidor. \nO grupo foi montado depois que o presidente Lula reuniu executivos para pedir que elaborassem propostas para reduzir o custo do crédito.\n\"São 40 propostas e nem todas foram implementadas. Todas as propostas são consensuais, não existe nada que alguém tenha rejeitado. [...] Trabuco defendeu que a gente continue tentando implementar essas propostas e que elas sejam acompanhadas, eventualmente lembradas\", disse Raimunda Monteiro.\nO grupo de trabalho avançou em recomendações da sociedade civil ao governo, aprovadas de forma consensual por todas as entidades privadas e sindicais participantes, para a redução do custo do crédito no Brasil. \nForam 15 reuniões de trabalho, realizadas entre novembro de 2024 e março de 2025 com instituições convidadas e definidas pelos próprios membros do grupo, e outras 2 reuniões de consolidação do relatório, realizadas em maio e junho de 2025.\nO resultado foi um relatório com 40 propostas consensuais, dentre as quais uma já foi implementada pelo governo em diálogo com o grupo – o programa Crédito do Trabalhador.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sun, 06 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "id": "6ce74e169d11",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml",
-      "summary": "Lula retira lesão na pele do braço e faz cirurgia na pálpebra em SP\nO presidente Luiz Inácio Lula da Silva fez um procedimento cirúrgico, neste sábado (5), para retirar lesões de pele no braço direito e também realizou intervenções para retirar excesso de pele nas pálpebras, no hospital Sírio-Libanês, em São Paulo.\nA informação foi divulgada pelo próprio hospital, no começo da noite de sábado. Segundo a nota, \"todos os procedimentos ocorreram sem intercorrências\". Veja íntegra da nota abaixo.\nAinda de acordo com a nota, o presidente estará apto para voltar às atividades já na segunda-feira (7). Ele voltou para Brasília ainda neste sábado.\nLula discursa na sessão do Congresso de promulgação da PEC da Segurança\nReprodução\nO que é basocelular?\nO carcinoma basocelular — tipo mais comum de câncer de pele — representa cerca de 80% dos casos de câncer de pele não melanoma diagnosticados no país. Em maio deste ano, o presidente também realizou um tratamento do tipo para retirar algumas lesões na região do couro cabeludo. \nA lesão que surge nas células basais da pele, localizadas na camada mais profunda da epiderme. Ele aparece principalmente em regiões mais expostas ao sol, como rosto, orelhas, pescoço e couro cabeludo.\nA doença costuma crescer devagar e muitas vezes é confundida com pequenas feridas ou machucados comuns.\nEntre os sinais mais frequentes estão:\nferidas que não cicatrizam;\npequenas lesões que coçam e sangram com facilidade;\ncrostas persistentes;\n“carocinhos” brilhantes ou avermelhados;\nmanchas que descamam repetidamente.\nSegundo a dermatologista responsável pelo Ambulatório de Oncologia Cutânea do Hospital do Servidor Público Estadual (HSPE), Bethânia Cavalli, muitas vezes a doença não causa dor, o que faz o paciente demorar para procurar ajuda.\nO principal fator associado ao carcinoma basocelular é a exposição crônica ao sol sem proteção ao longo da vida. Pessoas de pele clara, olhos claros, histórico de queimaduras solares e trabalhadores que passam muitos anos ao ar livre têm maior risco.\nA idade também pesa. O tumor costuma aparecer a partir dos 40 anos, embora possa surgir antes em pessoas muito expostas à radiação ultravioleta.\nO couro cabeludo é uma região particularmente vulnerável em pessoas com rarefação capilar ou calvície, já que fica mais exposta ao sol diariamente.\nO que é blefaroplastia?\nÉ uma cirurgia plástica na região dos olhos considerada um procedimento simples. O procedimento consiste na retirada do excesso de pele das pálpebras que, com o passar do tempo, fica flácida. Em casos mais raros, a quantidade de gordura e pele pode até atrapalhar a visão.\nEste não é a primeira vez que Lula realiza tal procedimento. Em 2023, ele fez o mesmo procedimento para correção das pálpebras.\nSegundo a Sociedade Brasileira de Cirurgia Plástica, no procedimento é feito um corte na prega da pálpebra superior, permitindo o reposicionamento dos depósitos de gordura, a contração dos músculos e dos tecidos, e/ou a remoção do excesso de pele.\nTambém é possível retirar o excesso de pele e gordura das pálpebras inferiores, fazendo uma incisão transconjuntival, que fica oculta dentro da pálpebra.\nLogo após a cirurgia é normal ocorrer inchaço e vermelhidão, que deve persistir por cerca de 10 dias. Durante a primeira semana de pós-operatório os cuidados envolvem não abaixar a cabeça e fazer compressas frias no local, além do uso de pomadas e colírios prescritos pelo médico.\nNOTA DO HOSPITAL\nO Presidente Luiz Inácio Lula da Silva esteve hoje, 05/12/2026, no Hospital Sírio-Libanês, em São Paulo, para realizar retirada de lesão basocelular no braço direito e blefaroplastia bilateral inferior.\nTodos os procedimentos ocorreram sem intercorrências.\nO Presidente deve retornar às suas atividades habituais na próxima segunda-feira e manterá acompanhamento médico pelas equipes médicas lideradas pelo Prof. Dr. Roberto Kalil Filho e pela Dra. Ana Helena Germoglio.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 05 Dec 2026 21:29:19 -0000"
-    },
-    {
-      "id": "9b78cff9a5d0",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Carta ao presidente Lula: os compromissos com as mulheres brasileiras",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/carta-ao-presidente-lula-os-compromissos-com-as-mulheres-brasileiras.shtml",
-      "summary": "Senhor presidente Luiz Inácio Lula da Silva,\nLeia mais (12/07/2026 - 09h23)",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "07 Dec 2026 09:23:00 -0300"
-    },
-    {
-      "id": "5f602b866da2",
+      "id": "61ea336432e6",
       "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Zelensky afirma que aceitaria encontro com Putin mediado por Lula",
-      "link": "https://www.cnnbrasil.com.br/internacional/zelensky-afirma-que-aceitaria-encontro-com-putin-mediado-por-lula/",
-      "summary": "Em entrevista ao produtor Gabriel Chaim veiculada na TV Globo, presidente ucraniano afirmou que Kiev quer fazer tudo o que puder para chegar mais perto do fim da guerra",
+      "title": "Homem é preso após roubar celular e tentar fugir por córrego em SP",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-e-preso-apos-roubar-celular-e-tentar-fugir-por-corrego-em-sp/",
+      "summary": "Suspeito usou motocicleta com placa adulterada e foi localizado por meio do sistema de rastreamento do aparelho furtado na Zona Sul da capital paulista",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Mon, 07 Dec 2026 12:20:50 +0000"
-    },
-    {
-      "id": "e0702f79d5ec",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "‘Menos ideologia e mais pragmatismo’, defende Rubens Barbosa sobre política externa no Lula 4",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/menos-ideologia-e-mais-pragmatismo-defende-rubens-barbosa-sobre-politica-externa-no-lula-4/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Mon, 07 Dec 2026 08:30:00 +0000"
-    },
-    {
-      "id": "9d255332401a",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Argentina perde mais que o Brasil se Lula cumprir ultimato ao Mercosul",
-      "link": "https://www.estadao.com.br/politica/diogo-schelp/argentina-perde-mais-que-o-brasil-se-lula-cumprir-ultimato-ao-mercosul/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sun, 06 Dec 2026 23:00:00 +0000"
-    },
-    {
-      "id": "af2aa70794b2",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz estar ‘livre de câncer de pele’ após remover ‘cinco manchas’ do corpo",
-      "link": "https://www.estadao.com.br/politica/lula-livre-cancer-pele-apos-remover-manchas/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sun, 06 Dec 2026 15:15:24 +0000"
-    },
-    {
-      "id": "6a58b78df8b7",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Milei volta a criticar Lula e diz que brasileiro prejudica o Mercosul ‘em favor de seus amigos’",
-      "link": "https://www.estadao.com.br/politica/milei-volta-a-criticar-lula-e-diz-que-brasileiro-prejudica-o-mercosul-em-favor-de-seus-amigos/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sun, 06 Dec 2026 20:01:43 +0000"
-    },
-    {
-      "id": "b5334e752f09",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz que começará a montar novo governo e anunciará mais ministros a partir desta semana",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-comecara-a-montar-novo-governo-e-anunciara-mais-ministros-a-partir-desta-semana/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sun, 06 Dec 2026 15:59:11 +0000"
-    },
-    {
-      "id": "0bc885ef3a5b",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula se reúne com Trabuco antes de anúncio de novo ajuste fiscal",
-      "link": "https://www.poder360.com.br/poder-flash/lula-se-reune-com-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal/",
-      "summary": "Bruno Moretti, Camilo Santana e Dario Durigam também participam; divulgação será feita por ministros às 15h",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Mon, 07 Dec 2026 12:36:53 +0000"
-    },
-    {
-      "id": "a0aa76c5cac7",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Sem apoio do Congresso e STF, reforma do Judiciário fica parada até ao menos fevereiro",
-      "link": "https://www.estadao.com.br/politica/sem-apoio-do-congresso-e-stf-reforma-do-judiciario-fica-parada-ate-ao-menos-fevereiro/",
-      "summary": "",
-      "tags": [
-        "STF",
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
+        "G1 - Economia",
         "G1 - Política"
       ],
       "score": 84,
-      "publishedRaw": "Mon, 07 Dec 2026 08:30:00 +0000"
+      "publishedRaw": "Tue, 08 Dec 2026 01:10:37 +0000"
     },
     {
-      "id": "243a72773e78",
-      "source": "Estadão",
+      "id": "1273e8e12dfc",
+      "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Está autorizada a suspeita de que o STF cedeu na dosimetria para evitar o impeachment dos seus",
-      "link": "https://www.estadao.com.br/politica/fabiano-lana/esta-autorizada-a-suspeita-de-que-o-stf-cedeu-na-dosimetria-para-evitar-o-impeachment-dos-seus/",
-      "summary": "",
+      "title": "Waack: Lula promete acerto fiscal sem atacar as grandes contas",
+      "link": "https://www.cnnbrasil.com.br/politica/waack-lula-promete-acerto-fiscal-sem-atacar-as-grandes-contas/",
+      "summary": "Se politicamente aquilo que o governo apresentou para equilibrar as contas é o máximo que se consegue, nem as contas e nem a dívida serão equilibradas",
       "tags": [
-        "STF",
-        "impeachment"
+        "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "Estadão",
+        "G1 - Economia",
         "G1 - Política"
       ],
-      "score": 83,
-      "publishedRaw": "Sun, 06 Dec 2026 21:15:46 +0000"
+      "score": 84,
+      "publishedRaw": "Tue, 08 Dec 2026 01:02:47 +0000"
     },
     {
-      "id": "1ae0d4c61195",
-      "source": "G1 - Política",
+      "id": "3291eb1e06aa",
+      "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
-      "summary": "Supremo Tribunal Federal (STF)\nAntonio Augusto/STF\nO Supremo Tribunal Federal formou maioria de votos para validar a Lei da Dosimetria, que abre caminho para reduzir as penas do ex-presidente Jair Bolsonaro e outros 454 condenados por atos golpistas. \nNeste domingo, o ministro Flávio Dino também votou pela constitucionalidade da lei, embora com ressalvas (entenda abaixo).\nCom isso, o placar está em 6 votos a 0 para declarar que a lei é constitucional. Votaram nesse sentido os ministros:\nAlexandre de Moraes (relator); \nDias Toffoli;\nGilmar Mendes;\nCristiano Zanin;\nKassio Nunes Marques;\nFlávio Dino. \nAssim, faltam quatro votos: os ministros Carmen Lúcia, Luiz Fux, Edson Fachin e André Mendonça podem votar no sistema eletrônico até o dia 15 de dezembro. \nComeça julgamento sobre constitucionalidade da Lei de Dosimetria, que pode reduzir pena do ex-presidente Bolsonaro\nOs ministros analisam quatro ações que questionam a Lei da Dosimetria. A norma alterou trechos do Código Penal e na Lei de Execução Penal relacionadas aos crimes contra o Estado Democrático de Direito. \nOs autores alegam que a legislação viola o princípio da proporcionalidade, compromete a proteção constitucional da democracia e apresenta vícios formais em sua tramitação.\nO ex-presidente da República, Jair Messias Bolsonaro (PL), fez uma aparição de cerca de 20 minutos no quintal da casa onde ele cumpria prisão domiciliar em 9 de setembro de 2025\nWilton Junior/Estadão Conteúdo\nAs ações foram apresentadas por:\nAssociação Brasileira de Imprensa (ABI);\nFederação PSOL-Rede Sustentabilidade;\nPartido Democrático Trabalhista (PDT);\nFederação Brasil da Esperança, formada por PT, PCdoB e PV.\nEm nota, o PT disse considerar o placar favorável à Lei da Dosimetria um \"retrocesso\".\n\"O PT segue na defesa da responsabilização de todos os que planejaram, financiaram ou executaram a tentativa de golpe. A gravidade dos ataques à democracia brasileira exige que as penas sejam proporcionais aos crimes cometidos\", diz trecho do comunicado.\nO que diz a Lei da Dosimetria?\n⚖️️A Lei da Dosimetria estabelece que as penas para crimes contra as instituições democráticas cometidos em contexto de multidão podem ser reduzidas de um terço a dois terços. \n⚖️O benefício, entretanto, não se aplica a condenados que tenham exercido papel de liderança ou financiado os atos.\n⚖️Outra mudança prevê que as penas pelos crimes de golpe de Estado e tentativa de abolição violenta do Estado Democrático de Direito não sejam somadas quando praticados nas mesmas circunstâncias. \n⚖️Nesse caso, o juiz deverá aplicar a pena do crime mais grave, o que pode resultar em uma punição total menor.\n⚖️A legislação também facilita a progressão de regime, que poderá ocorrer após o cumprimento de um sexto da pena, conforme as condições estabelecidas pela lei.\nAs 'ressalvas' de Dino\nNo voto, Dino defendeu que a Lei da Dosimetria seja mantida apesar de \"grandes defeitos técnicos\", como a aprovação de pena mais favorável para crimes de extrema gravidade, sem considerar a culpa concreta e a responsabilidade dos condenados.\nO ministro justificou que fez essa opção porque a norma “não veicula anistia, que seria absolutamente inconstitucional”.\n“É uma lei nova que abranda, mas não exclui punições, aprovada pelo Congresso Nacional no âmbito do seu poder de conformação, o que justifica a deferência por parte do Poder Judiciário (não como um “favor”, mas um dever constitucional)”, diz Dino.\nSegundo o ministro, o Congresso Nacional tem competência para estabelecer política criminal mais benéfica aos condenados – desde que não transforme essa escolha em uma espécie de anistia disfarçada aos responsáveis por crimes contra o Estado Democrático de Direito.\n\"A Constituição Federal de 1988 assentou a moradia institucional sobre algumas pedras intangíveis, entre elas o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos fundamentais, alicerces que pôs a salvo do próprio poder de emenda. Quem atentou contra eles pela força não pode ser anistiado por decreto ou por lei, pois às manifestações de poder condicionado não se consente o que a Constituição vedou. A lei examinada não chega a tanto; deixa na obra, porém, trincas que o arquiteto legislativo fará bem em reparar\", diz Dino.\nOs votos dos ministros\nAo votar na sexta-feira (4), o relator Alexandre de Moraes rejeitou os argumentos de que houve irregularidades na tramitação da lei no Congresso. Afirmou que a lei somente altera as regras de punição. \nSegundo Moraes, \"a alteração legislativa não realizou a abolitio criminis, nem tampouco determinou a absorção do menos grave pelo mais grave, pois essas duas hipóteses, flagrantemente, consistiriam inconstitucional clemência, anistia ou perdão em relação a um dos delitos, vedada pelos argumentos anteriormente apresentados\". \nSTF tem 5 votos a 0 para manter Lei da Dosimetria\nMoraes ressaltou ainda que \"a opção legislativa do Congresso Nacional é constitucional, pois foi legítima e razoável\".\nO ministro afirmou ainda que é inconstitucional aprovar uma anistia, o que representaria perdão total para os condenados na trama  golpista e também pelos atos golpistas do de janeiro. \nO ministro Nunes Marques também divulgou a íntegra do voto e destacou que cabe ao Judiciário respeitar a vontade do legislador.\n“O reconhecimento da inconstitucionalidade das normas penais impugnadas caracteriza, no presente caso, interferência desproporcional do Poder Judiciário na esfera da política criminal delineada em abstrato pelo legislador\", diz.\nCaso a caso \nSe o plenário do STF confirmar a constitucionalidade da legislação, caberá a Alexandre de Moraes, relator das ações penais relacionadas à trama golpista e aos atos de 8 de janeiro, verificar quais benefícios poderão ser concedidos aos condenados, conforme os critérios definidos pelo plenário.\nCada situação deverá ser analisada individualmente, com novos cálculos das penas e dos prazos para a obtenção de benefícios, como a progressão de regime. As defesas e o Ministério Público poderão solicitar a revisão das condenações com base no entendimento estabelecido pelo Supremo.\nA decisão do STF poderá impactar a situação de 455 condenados pelos atos antidemocráticos de 8 de janeiro de 2023 e pela tentativa de golpe de Estado. Eles receberam condenações por crimes como tentativa de abolição violenta do Estado Democrático de Direito e golpe de Estado.\nSegundo dados do Supremo, entre os 455 condenados por esses crimes, 432 estão em regime fechado, 11 em regime semiaberto e 12 em regime aberto.\nO levantamento aponta ainda que os ataques de 8 de janeiro e a trama golpista resultaram, até o momento, na responsabilização de 1.535 réus.\nDesse total:\n598 firmaram acordos, confessaram os crimes e assumiram o compromisso de cumprir determinadas condições, como a prestação de serviços à comunidade;\n482 responderam por crimes considerados menos graves, como associação criminosa e incitação ao crime;\n200 pessoas permanecem presas;\n183 já cumprem penas decorrentes de condenações definitivas, sendo 103 em regime fechado, três em semiaberto e 77 em prisão domiciliar.\nMinistros do STF validam lei que pode reduzir penas de condenados de atos golpistas\nPena de Bolsonaro pode cair para 22 anos\nNo julgamento da trama golpista, a Primeira Turma do Supremo condenou 29 réus. O ex-presidente Jair Bolsonaro foi apontado como líder do movimento e recebeu a pena mais elevada: 27 anos e três meses de prisão.\nA defesa do ex-presidente avalia que a aplicação da Lei da Dosimetria poderia reduzir a pena de Bolsonaro para pouco mais de 22 anos. \nCom isso, ele poderia obter a progressão para o regime semiaberto após aproximadamente três anos de cumprimento da pena, considerando os critérios legais aplicáveis e eventuais benefícios.\nBolsonaro já cumpriu cerca de um ano de pena, em grande parte sob prisão domiciliar, em razão de suas condições de saúde.",
+      "title": "Meta diz que não preservou dados de usuários em ação de Flávio contra Lula",
+      "link": "https://www.cnnbrasil.com.br/politica/meta-diz-que-nao-preservou-dados-de-usuarios-em-acao-de-flavio-contra-lula/",
+      "summary": "Empresa recebeu ordem do TSE em 24 de novembro para preservar, sob sigilo e pelo prazo de um ano, registros de 50 perfis e 221 publicações no Instagram",
       "tags": [
-        "STF",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Tue, 08 Dec 2026 00:14:02 +0000"
+    },
+    {
+      "id": "0f9d37063094",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Tereza Cristina entra no radar de Lula para presidir o Senado",
+      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/tereza-cristina-entra-no-radar-de-lula-para-presidir-o-senado/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Mon, 07 Dec 2026 23:25:03 +0000"
+    },
+    {
+      "id": "2224c1207820",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "A última missão dada a Camilo Santana antes de assumir o coração do governo Lula",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/a-ultima-missao-dada-a-camilo-santana-antes-de-assumir-o-coracao-do-governo-lula/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Mon, 07 Dec 2026 22:10:39 +0000"
+    },
+    {
+      "id": "f27b85114098",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Liga Antidifamação endossa Conib e critica show de Roger Waters na posse de Lula",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/liga-antidifamacao-endossa-conib-e-critica-show-de-roger-waters-na-posse-de-lula/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Mon, 07 Dec 2026 18:41:06 +0000"
+    },
+    {
+      "id": "a59fe93f9a28",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Valdemar defende Nikolas e diz que ele é fiel a Bolsonaro em meio a atrito com filhos do ex-presidente",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml",
+      "summary": "O presidente do PL, Valdemar Costa Neto, saiu em defesa de Nikolas Ferreira (PL-MG) nesta segunda-feira (7), em meio a críticas ao deputado federal nas redes por parte do senador e candidato derrotado à Presidência Flávio Bolsonaro (PL-RJ) e do ex-deputado Eduardo Bolsonaro (PL-SP).\nLeia mais (12/08/2026 - 00h20)",
+      "tags": [
         "Bolsonaro"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão"
+        "Estadão",
+        "G1 - Política"
       ],
-      "score": 82,
-      "publishedRaw": "Sun, 06 Dec 2026 13:45:16 -0000"
+      "score": 83,
+      "publishedRaw": "08 Dec 2026 00:20:00 -0300"
     },
     {
-      "id": "45f46d856f0d",
-      "source": "G1 - Política",
+      "id": "7b1e76894981",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
-      "summary": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia.\n\"A sequência agora é tratamento clínico, fisioterapia em casa. Ele já vai para casa em uma situação bem melhor do que na semana passada\", afirmou o médico do ex-presidente, Brasil Caiado.\nBolsonaro foi internado em 20 de novembro no hospital DF Star, em Brasília. Exames identificaram uma obstrução parcial no intestino delgado associada a aderências na parede abdominal, decorrentes das sucessivas cirurgias feitas desde a facada sofrida em 2018.\nUma nova bateria de exames também identificou uma pneumonia bilateral decorrente de broncoaspiração, situação em que conteúdo do aparelho digestivo chega às vias respiratórias.\nSegundo a equipe médica que acompanha o ex-presidente, o quadro pulmonar foi menos intenso do que o registrado em uma internação anterior de Bolsonaro, em março (relembre o histórico de saúde dele mais abaixo).\nAgora no g1\n🔎 Bolsonaro cumpre atualmente uma pena de 27 anos e 3 meses de prisão. Desde o dia 24 de março deste ano, ele está sob prisão domiciliar humanitária, autorizada pelo relator do caso no Supremo Tribunal Federal (STF), ministro Alexandre de Moraes Moraes. \nMais cedo, a ex-primeira-dama Michelle Bolsonaro publicou que o ex-presidente está bem de saúde e recebeu uma visita durante a manhã, antes de receber alta médica.\n\"Meu amor está bem, graças a Deus! Banho tomado, cabelinho arrumado, cortei a franja dele, e hidratado. Enquanto ele recebe a sua visita, vou para casa, onde organizamos o chá revelação do meu novo sobrinho, para descobrir o sexo do bebê. Volto à tarde para levar meu galego pra casa. Obrigada pelas orações de todos vocês\", escreveu Michelle em uma rede social. \nO ex-presidente Jair Bolsonaro foi condenado a 27 anos e 3 meses de prisão\nPablo Porciuncula/AFP\nDesde que começou a cumprir a pena por tentativa de golpe de Estado, em novembro de 2025, Bolsonaro voltou ao hospital diversas vezes.\nO quadro de saúde também foi levado em consideração pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), ao autorizar, em março de 2026, que o ex-presidente passasse a cumprir temporariamente prisão domiciliar por razões humanitárias.\nSequelas da facada\nBolsonaro foi esfaqueado em 6 de setembro de 2018, durante um ato de campanha em Juiz de Fora (MG), e passou pela primeira cirurgia ainda na cidade. Em 12 de setembro de 2018, já internado em São Paulo, precisou ser operado novamente para desobstruir o intestino.\nEm janeiro de 2019, foi submetido a uma nova cirurgia, desta vez para retirar a bolsa de colostomia colocada depois da facada. Em setembro de 2019, voltou a ser operado para corrigir uma hérnia que surgiu na cicatriz de uma das intervenções anteriores.\nO ex-presidente também passou por procedimentos sem relação direta com o atentado. Em janeiro de 2020, fez uma vasectomia. Em setembro de 2020, passou por uma cirurgia para a retirada de um cálculo na bexiga.\nEm julho de 2021, quando ainda ocupava a Presidência da República, Bolsonaro foi levado para São Paulo após apresentar um quadro de obstrução intestinal, além de dores abdominais e soluços persistentes.\nAs aderências intestinais, cicatrizações decorrentes das cirurgias realizadas após a facada, são uma das possíveis causas das obstruções apresentadas pelo ex-presidente.\nEm abril de 2025, Bolsonaro voltou a passar mal durante um evento no Rio Grande do Norte e precisou ser hospitalizado. Na ocasião, o vereador Carlos Bolsonaro afirmou que o pai havia sido avaliado por problemas relacionados às aderências provocadas pelas cirurgias anteriores.\nCirurgia de hérnia e crises de soluço\nJá preso na Superintendência da Polícia Federal, em Brasília, Bolsonaro foi internado no hospital DF Star e operado em 25 de dezembro de 2025 para corrigir uma hérnia inguinal bilateral.\nA cirurgia foi autorizada por Alexandre de Moraes depois de um laudo da Polícia Federal. O procedimento foi a oitava cirurgia de Bolsonaro desde a facada de 2018.\nA operação durou cerca de três horas e meia e terminou sem intercorrências. Durante a internação, os médicos também fizeram ajustes nas medicações utilizadas pelo ex-presidente para controlar crises de soluço e o refluxo gastroesofágico.\nQueda na prisão\nPoucos dias depois de receber alta, Bolsonaro voltou a precisar de atendimento médico.\nNa madrugada de 6 de janeiro de 2026, o ex-presidente passou mal e caiu na sala onde cumpria pena. Segundo o cirurgião Claudio Birolini, Bolsonaro sofreu um traumatismo cranioencefálico leve. \nEm 7 de janeiro de 2026, ele foi levado ao DF Star, onde realizou exames como tomografia, ressonância e eletroencefalograma. Os resultados descartaram a suspeita de uma crise convulsiva, e Bolsonaro retornou à Superintendência da Polícia Federal.\nAinda em janeiro de 2026, Bolsonaro foi transferido para a Papudinha, em Brasília, onde passou a contar com estrutura de atendimento médico e fisioterapia. A defesa continuou pedindo ao STF autorização para que ele cumprisse a pena em casa.\nBroncopneumonia e prisão domiciliar\nEm 13 de março de 2026, Bolsonaro apresentou um mal-estar na Papudinha e foi levado de ambulância ao DF Star. Segundo o cardiologista Brasil Caiado, a suspeita inicial era de pneumonia.\nO episódio não foi o primeiro atendimento hospitalar nos meses anteriores. Em setembro de 2025, quando ainda estava em prisão domiciliar, Bolsonaro havia precisado de atendimento após apresentar vômitos, tontura e queda da pressão arterial.\nDiante do quadro apresentado em março, Alexandre de Moraes concedeu, ainda em março de 2026, prisão domiciliar humanitária por 90 dias ao ex-presidente. A medida teve parecer favorável da Procuradoria-Geral da República (PGR).\nCirurgia no ombro\nEm 1º de maio de 2026, Bolsonaro foi novamente internado no DF Star, com autorização de Alexandre de Moraes e parecer favorável da PGR, para passar por uma cirurgia no ombro direito.\nO procedimento foi realizado para reparar o manguito rotador. Segundo relatórios médicos enviados ao STF, Bolsonaro havia apresentado melhora clínica geral depois do quadro de pneumonia bilateral.\nQuadro de saúde\nEm junho de 2026, a defesa de Bolsonaro pediu ao STF a prorrogação da prisão domiciliar. Os advogados afirmaram que as condições médicas que justificaram a concessão do benefício tinham\"características permanentes\".\nSegundo relatório médico, as crises de soluço se intensificaram durante o período de prisão domiciliar, e as doses de medicamentos chegaram ao chamado\"limite terapêutico de segurança\".\nDo ponto de vista cardiológico, o ex-presidente estava estável, mas continuava apresentando cansaço, fadiga e oscilações no equilíbrio. A defesa também solicitou novos exames para investigar problemas como esofagite, gastrite e refluxo.",
+      "title": "Ex-ministro de Bolsonaro critica Valdemar Costa Neto: ‘Nos remete ao Coringa do Batman’",
+      "link": "https://www.estadao.com.br/politica/ex-ministro-de-bolsonaro-critica-valdemar-costa-neto-nos-remete-ao-coringa-do-batman-nprp/",
+      "summary": "",
       "tags": [
-        "Bolsonaro",
-        "Jair Bolsonaro"
+        "Bolsonaro"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão"
+        "Folha de São Paulo",
+        "G1 - Política"
       ],
-      "score": 82,
-      "publishedRaw": "Sat, 05 Dec 2026 22:59:51 -0000"
+      "score": 83,
+      "publishedRaw": "Mon, 07 Dec 2026 22:03:09 +0000"
     },
     {
-      "id": "7f2f2e1d83c6",
-      "source": "G1 - Mundo",
+      "id": "b92055c81497",
+      "source": "G1 - Economia",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
-      "summary": "Milei durante a Cúpula do Mercosul no Uruguai\nEITAN ABRAMOVICH / AFP\nO presidente da Argentina, Javier Milei, publicou neste domingo (6) uma série de mensagens nas redes sociais com críticas ao presidente Luiz Inácio Lula da Silva (PT).\nEm uma delas, ao republicar um vídeo com a frase \"Lula é uma vergonha\", Milei acusou o brasileiro de \"abraçar os que puseram duas bombas na Argentina\".\nO argentino também criticou a política comercial do governo brasileiro, em reação à fala de Lula durante a cúpula do Mercosul, na última sexta-feira (4). Segundo Milei, o petista pretende impor uma política protecionista que prejudicaria os países do bloco \"em benefício de seus amigos\".\nO vídeo compartilhado por Milei mostra dois jornalistas criticando a participação de Lula na reunião do Mercosul. Eles questionam as negociações do presidente brasileiro com países como o Irã, que classificam como \"terrorista\".\nNa publicação, sem apresentar detalhes ou explicar a que episódio se referia, Milei afirmou que \"algumas pessoas de pouco QI comemoram o fato de ele [Lula] não ter lido o discurso [na reunião do Mercosul], que é falso, e se esquecem de que, dias atrás, ele abraçou aqueles que colocaram duas bombas na Argentina\".\nInitial plugin text\nA Argentina acusa a Guarda Revolucionária iraniana de apoiar o grupo libanês Hezbollah, ao qual atribui dois atentados cometidos em Buenos Aires: o primeiro em 1992 contra a embaixada de Israel, com um total de 29 mortos, e outro dois anos mais tarde contra o centro comunitário judaico AMIA, no qual 85 pessoas morreram e centenas ficaram feridas.\nEm novembro deste ano, com base no princípio da reciprocidade, o Irã classificou a Marinha e a Força Aérea argentinas como \"organizações terroristas\".\nLula 'líder do peronismo'\nTambém pelas redes sociais, Milei republicou postagens que associavam o petista ao peronismo, movimento social relacionado à esquerda da Argentina e ao qual o presidente do país faz oposição. \nEm uma delas, Lula é intitulado como o novo líder do movimento, que teria \"saído em defesa dos interesses geopolíticos do Brasil em detrimento dos interesses econômicos da Argentina\".\nMilei republica postagem que afirma que Lula é o novo líder do peronismo, e que movimento se submeteu a interesses do Brasil.\nReprodução / Redes Sociais\nReuniã \nReunião do Mercosul expôs rusga na relação entre países\nA reunião do Mercosul, realizada no Uruguai na sexta, marcou mais um desentendimento entre os líderes do Brasil e da Argentina.\nMilei foi o único a não ter uma reunião bilateral com Lula, que, em discurso na cúpula, chegou a bater a na mesa e criticou países que negociam individualmente sem considerar as regras do bloco - caso da Argentina.\nVALDO CRUZ: Em fala mais dura de reuniões do Mercosul, Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco\nA fala do brasileiro na Cúpula do Mercosul foi inédita. Na parte escrita, assim como, na de improviso, o tom adotado foi bem mais elevado do que o de costume, em se tratando de questões diplomáticas.\nLula critica países que querem flexibilizar regras do Mercosul: 'Entristece o Brasil'\nO episódio se soma à crise entre os chefes de estado. Durante a eleição brasileira, Milei veio ao país para fazer campanha para Flávio Bolsonaro (PL), que acabou derrotado, e fez ataques pessoais ao petista. \nEm novembro, o jornal argentino Clarín informou que o governo brasileiro teria retirado o convite feito a Milei para a posse de Lula, que acontecerá em janeiro.\nSAIBA MAIS: Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
+      "category": "Economia",
+      "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+      "summary": "Economista analisa pacote fiscal anunciado pelo governo\nO governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um conjunto de cortes de gastos e elevação da receita com aumento de tributos sobre bancos, Big Techs, produtores rurais de alta renda e alguns títulos de investimento.\nAs medidas preservam gastos prioritários para Lula, como os reajustes do salário mínimo acima da inflação e a manutenção dos pisos constitucionais que impedem ajustes nos gastos em Saúde e Educação.\n🗒️ Tem alguma sugestão de reportagem? Envie para o g1\nPara o pacote entrar em vigor, o governo precisa aprovar as medidas no Congresso, incluindo uma proposta de emenda constitucional (PEC). O Parlamento tem sido receptivo com medidas de ajuste fiscal e já aprovou em novembro um primeiro conjunto delas.\nAlgumas das ações anunciadas agora, porém, já foram rejeitadas em momentos anteriores, como a tributação de produtores rurais de alta renda e a tributação de títulos de investimento como a LCI (Letra de Crédito Imobiliário) e a LCA (Letra de Crédito do Agronegócio).\nDo lado das despesas, o governo prevê cortar R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões no total dos próximos quatro anos. Entre as medidas, estão gatilhos para cortar gastos sempre que a dívida pública crescer em proporção ao PIB (conjunto de riquezas produzidas pelo país) no ano anterior.\nComo isso, será reduzido o limite anual do crescimento real de despesas previsto no arcabouço fiscal de 2,5% para 1,8%. Além disso, haverá cortes de 30% nas emendas parlamentares e nos fundos partidários e eleitorais, que serão acionados sempre que a dívida pública crescer em proporção ao PIB (conjunto de riquezas produzidas pelo país).\nO valor previsto de economia inclui também projeções pouco claras, como a economia de R$ 16 bilhões com \"combate a fraudes e pagamentos indevidos, inclusive tributários\".\nDa esquerda para a direita: o ministro do Planejamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, participam de coletiva sobre o novo ajuste fiscal.\nGabriela Pires/MPO\nPor outro lado, o governo anunciou novos tributos, com a previsão de aumentar a arrecadação em R$ 22 bilhões em 2027 e em R$ 93,1 bilhões no total até 2030.\nA medida é defendida por setores à esquerda da gestão Lula, que criticam propostas de ajuste fiscal focadas apenas em cortes de gastos. Esse grupo defende que grupos de maior renda devem contribuir mais para o equilíbrio nas contas públicas.\nCríticos, por sua vez, dizem que a administração petista estaria aumentando demais os impostos no país e que isso teria efeitos negativos, como desestimular investimentos e aumentar a inflação.\nHá ainda um terceiro conjunto de medidas, que inclui cortes em benefícios tributários (descontos de impostos para setores econômicos) e a proibição da compensação cruzada de tributos, o que impedirá empresas de usar créditos tributários gerados com outros impostos para abater impostos previdenciários.\nNo total, o governo diz que o pacote anunciado nesta segunda-feira é de R$ 161,2 bilhões em 2027 e de R$ 645,9 bilhões até 2030.\nO objetivo, segundo o governo, é controlar o endividamento público e abrir espaço para que o Banco Central reduza juros — atualmente, a taxa Selic está em 13,75% ao ano.\nA dívida bruta do governo federal cresceu de 71,7% do PIB quando Lula assumiu seu terceiro mandato para 83,7% do PIB em outubro, dado mais recente disponível.\nJá o mercado financeiro pressiona por mais cortes nas despesas — estimativas da Faria Lima afirmam que o ajuste teria que ser de R$ 300 bilhões ao ano para garantir a queda da dívida pública e a redução da Selic.\nAs medidas foram anunciadas pelos ministros Bruno Moretti (Planejamento) e Dario Durigan (Fazenda), ao lado do executivo do Bradesco Luiz Carlos Trabuco, que assumirá a Fazenda no quarto mandato de Lula.\nEntenda melhor as quatro medidas anunciadas de aumento de tributos.\n1) Tributação de fazendeiros ricos\nO governo Lula aprovou, em 2025, a criação de um imposto mínimo progressivo, de até 10%, para contribuintes ricos, com renda anual a partir de R$ 600 mil.\nA medida serviu para compensar as perdas de arrecadação com o aumento da faixa de isenção do Imposto de Renda para até cinco salários mínimos.\nQuando a medida passou no Congresso, porém, os parlamentares excluíram produtores rurais de alta renda do novo tributo. A mudança foi inserida pelo relator da matéria na Câmara dos Deputados, o deputado Arthur Lira (PP-AL), eleito em outubro senador.\nAgora, o governo quer que o Congresso autorize a tributação desse grupo.\nA estimativa é arrecadar R$ 6 bilhões em 2027 e R$ 25,4 bilhões no total até 2030.\n2) Taxação das Big Techs\nA proposta é que as grandes empresas de tecnologia passem a pagar a Cide (Contribuição de Intervenção no Domínio Econômico). O governo não detalhou qual seria a alíquota do novo imposto, mas estima arrecadar R$ 7 bilhões em 2027 e R$ 29,6 bilhões até 2030.\n\"Essa agenda, que ocorre em diversos países atualmente, busca proteger a arrecadação nacional e enfrentar distorções que permitem concentrar lucros em países de baixa tributação, reduzindo os impostos pagos onde os negócios efetivamente ocorrem\", justificou o governo, em um texto com detalhes do pacote.\n3) Lucros dos bancos\nO pacote prevê também aumentar de 20% para 25% a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos. O setor já se opôs à proposta no passado e deve pressionar parlamentares contra o aumento.\nSegundo o presidente da Federação Brasileira de Bancos (Febraban), Isaac Sidney, a medida vai encarecer o crédito no país.\n\"Crédito custa. Os bancos precisam captar, e o custo de captação já é elevado. Além disso, o Brasil está entre os poucos países do mundo que tributam a intermediação financeira\", disse ao canal CNN Brasil no ano passado.\n4) Fim da isenção para LCI e LCA\nO governo vai tentar novamente tributar as LCIs e LCAs, títulos que hoje são isentos.\nNo ano passado, a gestão Lula chegou a editar uma Medida Provisória nesse sentido, mas ela caducou sem ser aprovada no Congresso, após forte oposição do agronegócio e do setor financeiro.\nAs LCIs e LCAs são títulos de renda fixa — investimentos em que a remuneração é conhecida ou pode ser calculada com antecedência — criados para captar recursos para projetos do setor imobiliário e do agronegócio, respectivamente.\nO governo argumenta que a isenção a esses títulos causa distorções no mercado.\nOutros investimentos como CDBs, letras financeiras (LFs), Recibos de Depósito Bancário (RDBs), fundos DI e outros títulos de renda fixa atualmente seguem a tabela regressiva de IR, com alíquotas que variam de 15% a 22,5%, dependendo do prazo de aplicação.\nO que levou os produtores rurais à inadimplência recorde no Brasil",
       "tags": [
         "Lula"
       ],
@@ -422,69 +377,50 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 82,
-      "publishedRaw": "Sun, 06 Dec 2026 19:17:11 -0000"
+      "score": 81,
+      "publishedRaw": "Tue, 08 Dec 2026 03:00:00 -0000"
     },
     {
-      "id": "9946c7872931",
-      "source": "Estadão",
+      "id": "dbc6939bac00",
+      "source": "G1 - Economia",
       "tipo": "mainstream",
-      "category": "Política",
-      "title": "Bolsonaristas ainda querem anistia e PT vê ‘retrocesso’ em maioria no STF para validar dosimetria",
-      "link": "https://www.estadao.com.br/politica/bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso-em-maioria-no-stf-para-validar-dosimetria/",
-      "summary": "",
+      "category": "Economia",
+      "title": "Moretti mantém protagonismo na elaboração e negociação do segundo pacote fiscal de Lula",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/08/moretti-mantem-protagonismo-na-elaboracao-e-negociacao-do-segundo-pacote-fiscal-de-lula.ghtml",
+      "summary": "'Toda vez que a dívida subir, ativaremos gatilhos', explica Moretti sobre novo ajuste fisc\nO ministro do Planejamento e Orçamento, Bruno Moretti, mantém protagonismo no governo do presidente Luiz Inácio Lula da Silva (PT) com a apresentação do segundo pacote de medidas de ajuste fiscal preparados pela equipe econômica para equilibrar as contas públicas a partir de 2027.\nO primeiro conjunto de medidas foi aprovado pelo Congresso Nacional e sancionado por Lula em novembro. O ministro foi apontado como o principal formulador e liderou as negociações para garantir sua aprovação, apesar das resistências de uma parcela da base governista.\nDepois da aprovação do primeiro pacote, Moretti passou a participar das discussões sobre a nova rodada de medidas para conter o crescimento das despesas e aumentar a arrecadação.\nCom a transição no Ministério da Fazenda do atual ministro Dario Durigan para Luiz Carlos Trabuco, Moretti manteve papel central na elaboração das medidas e da negociação com o Congresso Nacional.\nDurante coletiva de imprensa em que o governo as propostas, Moretti pediu celeridade nas perguntas e afirmou que \"precisava ir atrás de votos\" para as propostas. Durigan, por sua vez, afirmou que aquele poderia ser um dos seus últimos atos no ministério.\nNa preparação da segunda etapa, Moretti participou de reuniões com integrantes do governo e com os presidentes da Câmara dos Deputados e do Senado Federal, Hugo Motta (Republicanos-PB) e Davi Alcolumbre (União-AP), respectivamente.\n\nO novo conjunto de propostas prevê impacto de R$ 100,4 bilhões nas contas públicas em 2027, por meio de medidas para reduzir despesas e ampliar a arrecadação.\nEntre as iniciativas estão:\ncriação de mecanismos para limitar o crescimento dos gastos públicos;\nredução de 30% das emendas parlamentares, do custeio administrativo do governo e dos fundos eleitoral e partidário caso a dívida aumente; e \nelevação da tributação sobre determinados setores, como bancos e grandes empresas de tecnologia e renda do agronegócio.\nO novo pacote ainda depende do aval do Congresso Nacional. O governo deve encaminhar uma Proposta de Emenda à Constituição (PEC) e um projeto de lei, com a intenção de concluir a votação no Congresso ainda em dezembro. Outras medidas serão tomadas via decreto presidencial.\nO ministro do Planejamento, Bruno Moretti, participa de coletiva sobre o novo ajuste fiscal.\nWashington Costa/MF\nPrimeira etapa do ajuste\nA proposta previa medidas para controlar o crescimento das despesas, reduzir benefícios tributários e aumentar a arrecadação. A estimativa inicial do governo era de um impacto de até R$ 60 bilhões nas contas públicas em 2027, primeiro ano do quarto mandato de Lula.\nDurante a tramitação, Moretti participou de audiências no Congresso e de reuniões com lideranças partidárias para explicar as medidas e buscar apoio. Também negociou diretamente com Hugo Motta e com integrantes da base aliada.\nAs articulações envolveram ainda encontros com parlamentares do PT, PSOL e PCdoB, que questionavam pontos do ajuste. Entre os críticos estava o deputado Lindbergh Farias (PT-RJ), vice-líder do governo no Congresso, que discursou contra a proposta e se absteve na votação na Câmara.\nAo defender o pacote, o ministro afirmou que as medidas buscavam estabilizar a dívida pública sem comprometer as políticas sociais. \nMoretti também argumentou que o ajuste permitiria abrir espaço no Orçamento de 2027 para compromissos assumidos por Lula durante a campanha eleitoral, como o Pé-de-Meia universitário.\nA atuação nas negociações ampliou o espaço político do ministro, que assumiu o Planejamento em março de 2026, após a saída de Simone Tebet para disputar as eleições. \nServidor de carreira e economista, Moretti já havia trabalhado na Casa Civil e se aproximado de Lula durante o terceiro mandato. Seu nome chegou a ser considerado para assumir o Ministério da Fazenda, antes da escolha de Luiz Carlos Trabuco.",
       "tags": [
-        "STF",
-        "anistia"
+        "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "G1 - Política"
-      ],
-      "score": 82,
-      "publishedRaw": "Sun, 06 Dec 2026 21:01:55 +0000"
-    },
-    {
-      "id": "4abd1fa914bf",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "STF forma maioria para validar Lei da Dosimetria, que beneficia Bolsonaro, após voto de Flávio Dino",
-      "link": "https://www.estadao.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-beneficia-bolsonaro-apos-voto-de-flavio-dino/",
-      "summary": "",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Política"
-      ],
-      "score": 82,
-      "publishedRaw": "Sun, 06 Dec 2026 14:12:15 +0000"
-    },
-    {
-      "id": "15db8b0173a4",
-      "source": "BBC Brasil",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
+        "CNN Brasil",
         "Estadão",
         "G1 - Política"
       ],
-      "score": 82,
-      "publishedRaw": "Sat, 05 Dec 2026 01:49:33 GMT"
+      "score": 81,
+      "publishedRaw": "Tue, 08 Dec 2026 03:00:00 -0000"
+    },
+    {
+      "id": "34e7c53fa528",
+      "source": "BBC Brasil",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
+      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+      "summary": "Governo projeta impacto de R$ 645,9 bilhões até 2030 com cortes de gastos e novos impostos; medidas precisam ser aprovadas no Congresso.",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 81,
+      "publishedRaw": "Tue, 08 Dec 2026 00:44:22 GMT"
     },
     {
       "id": "68cc5a42716f",
@@ -500,133 +436,92 @@
       "crossOutlets": [
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Economia",
+        "G1 - Política"
       ],
-      "score": 82,
+      "score": 81,
       "publishedRaw": "Sat, 05 Dec 2026 10:33:02 GMT"
     },
     {
-      "id": "5496b97e99e4",
-      "source": "G1 - Política",
+      "id": "b7fb3aed95e1",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Eduardo Bolsonaro vê Nikolas como ameaça e quer subordiná-lo politicamente, avaliam aliados do deputado",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-disputa-direita.ghtml",
-      "summary": "Montagem com fotos dos deputados Eduardo Bolsonaro (PL-SP) e Nikolas Ferreira (PL-MG)\nMichel Jesus/Câmara dos Deputados e Pablo Valadares/Câmara dos Deputados\nAliados do deputado federal Nikolas Ferreira avaliam que Eduardo Bolsonaro passou a enxergá-lo como uma ameaça e quer impor ao parlamentar uma posição de subordinação política à família Bolsonaro.\nNa avaliação desse grupo, enquanto o chamado “eduardismo” perdeu relevância política, Nikolas conseguiu ocupar um espaço importante na direita, ampliando o diálogo com diferentes setores, sobretudo com jovens e mulheres, sem abrir mão de suas posições ideológicas.\nÉ essa independência política que incomoda o grupo de Eduardo, segundo interlocutores do deputado.\nNikolas deixou de seguir Eduardo, Carlos e Jair Renan nas redes sociais, mas manteve Jair Bolsonaro, Michelle e Flávio.\nAgora no g1\nNos bastidores, o diagnóstico de aliados de Nikolas é de que, se a direita quiser voltar à Presidência da República, terá de rever sua estratégia e ampliar sua capacidade de diálogo.\nA briga, portanto, na avaliação desse grupo, é menos sobre redes sociais e mais sobre quem vai liderar a direita daqui para frente.",
-      "tags": [
-        "Bolsonaro",
-        "Eduardo Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão"
-      ],
-      "score": 81,
-      "publishedRaw": "Mon, 07 Dec 2026 13:06:39 -0000"
-    },
-    {
-      "id": "5b2599d61fa5",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
-      "summary": "O ministro Gilmar Mendes propôs uma mudança no regimento do Supremo Tribunal Federal que pode levar inquéritos e eventuais ações penais do caso Master para julgamento no plenário da Corte, tirando casos da investigação da Operação Compliance Zero da Segunda Turma.\nA proposta prevê que, quando dois ministros de uma das Turmas se declararem suspeitos ou impedidos, casos criminais serão enviados para o plenário.\nSuspeição e impedimento são circunstâncias que podem impedir a atuação de um determinado juiz ou colocar em dúvida sua imparcialidade para atuar em determinado processo.\nCada Turma do STF é formada por cinco ministros — o presidente do STF não participa. O caso Master, por ter a relatoria do ministro André Mendonça, vinha sendo analisado pela Segunda Turma até setembro, quando o presidente do STF, Edson Fachin, levou os casos para a Presidência e assumiu a relatoria temporária, analisando casos urgentes. A medida foi tomada em meio à crise institucional instalada na Corte pelos desdobramentos envolvendo ministros e supostas relações com o banqueiro Daniel Vorcaro.\nGilmar Mendes em sessão plenária do STF - 21/10/2026\nGustavo Moreno/STF\nDesde que deixou a relatoria do Master, em fevereiro, o ministro Dias Toffoli vem se declarando suspeito de atuar na investigação, depois que admitiu ser sócio da empresa da família que vendeu participação em um resort para fundos ligados ao banqueiro Daniel Vorcaro.\nEm setembro, o ministro Nunes Marques declarou seu impedimento temporário para julgar o Master, mas justificou que a medida tinha relação com o período eleitoral, já que é presidente do Tribunal Superior Eleitoral. O ministro ainda não afirmou se vai manter ou não seu impedimento.\nA PF encontrou mensagens de Vorcaro com auxiliares tratando do pagamento de R$ 500 mil por mês ao escritório do advogado Kevin Marques, filho do ministro, além de indícios de festas e viagens com a família oferecidas a Nunes Marques, e ainda um voto a favor dos interesses do ex-banqueiro em um julgamento no Supremo.\nNa proposta de alteração do regimento enviada à Presidência, Gilmar afirma que um quórum de três ministros para julgar casos penais pode impactar o amplo direito de defesa.\n“À luz do entendimento que prevaleceu no Tribunal, a redução da composição da Turma a três Ministros não apenas possibilita que uma condenação criminal seja imposta pelo voto de dois julgadores, como também inviabiliza, de antemão, o preenchimento do requisito jurisprudencial para o cabimento dos embargos infringentes [recursos]. Tem-se, assim, uma restrição ao exercício da ampla defesa decorrente de circunstância inteiramente alheia à atuação processual do acusado, qual seja, a própria composição do órgão julgador”, escreveu.\nSegundo o ministro, “o que se busca evitar é que a redução da composição do órgão fracionário constitua obstáculo ao exercício das garantias ordinariamente asseguradas no julgamento das ações penais originárias, privilegiando-se a deliberação por colegiado mais amplo”.\nO ministro propõe que as medidas já tenham efeito para casos em andamento na Corte e que o envio ao plenário possa ser solicitado por qualquer ministro da Turma ou pela Procuradoria-Geral da República.\nPara ser aprovada, a proposta passa por análise de uma comissão de ministros que avalia emendas ao regimento. Depois, ainda precisa ter o aval da maioria do plenário do STF em sessão administrativa.",
+      "title": "Gilmar diverge de Zanin e defende que STF pode analisar ação sobre 2º turno no RJ; placar está 2 a 1",
+      "link": "https://www.estadao.com.br/politica/gilmar-mendes-diverge-de-zanin-e-defende-que-stf-pode-analisar-acao-sobre-segundo-turno-no-rj-nprp/",
+      "summary": "",
       "tags": [
         "STF"
       ],
       "crossOutlets": [
-        "BBC Brasil",
-        "Estadão"
+        "BBC Brasil"
       ],
-      "score": 80,
-      "publishedRaw": "Sun, 06 Dec 2026 12:09:05 -0000"
+      "score": 75,
+      "publishedRaw": "Mon, 07 Dec 2026 20:36:57 +0000"
     },
     {
-      "id": "dbbb843d48ae",
-      "source": "Estadão",
+      "id": "e8682c1ba1a3",
+      "source": "G1 - Política",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Flávio posta ‘textão enigmático’ com indiretas a aliados que rompem com Bolsonaro: ‘Traíras’",
-      "link": "https://www.estadao.com.br/politica/flavio-posta-textao-enigmatico-com-indiretas-a-aliados-que-rompem-com-bolsonaro-npr/",
-      "summary": "",
-      "tags": [
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Política"
-      ],
-      "score": 79,
-      "publishedRaw": "Sun, 06 Dec 2026 14:12:24 +0000"
-    },
-    {
-      "id": "221e9cff1a68",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Bolsonaro será solto? Veja quanto pode cair a pena do ex-presidente com a Lei da Dosimetria",
-      "link": "https://www.estadao.com.br/politica/bolsonaro-sera-solto-veja-quanto-pode-cair-a-pena-do-ex-presidente-com-a-lei-da-dosimetria/",
-      "summary": "",
-      "tags": [
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Política"
-      ],
-      "score": 79,
-      "publishedRaw": "Sun, 06 Dec 2026 22:20:10 +0000"
-    },
-    {
-      "id": "bdb8bc4e7353",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Farm Bill:Congresso dos EUA apresenta projeto de lei agrícola de cinco anos",
-      "link": "https://www.cnnbrasil.com.br/agro/farm-billcongresso-dos-eua-apresenta-projeto-de-lei-agricola-de-cinco-anos/",
-      "summary": "Proposta renova programa de assistência alimentar, prevê medidas antifraude e libera a venda de gasolina com 15% de etanol durante todo o ano",
+      "title": "Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/08/pacote-fiscal-relator-do-orcamento-se-reune-com-alcolumbre-em-meio-a-expectativa-sobre-reacao-do-congresso-governo-tem-pressa.ghtml",
+      "summary": "senador Eduardo Braga (MDB-AM).\nTon Molina/Agência Senado\nO relator do Orçamento 2027, senador Eduardo Braga (MDB-AM), se encontra nesta terça-feira (8) com o presidente do Senado, Davi Alcolumbre (União-AP). \nNa segunda-feira (7), o governo apresentou um conjunto de medidas para tentar reequilibrar as contas públicas, que vêm registrando déficits sucessivos nos últimos anos.\n\"O segundo pacote do ajuste fiscal chega ao Congresso Nacional em momento decisivo. É hora de diálogo institucional, transparência e responsabilidade. A relatoria do Orçamento de 2027 precisa de condições claras para trabalhar. O país, de previsibilidade. Vamos analisar todas as medidas e buscar o consenso nas duas Casas\", escreveu Braga na segunda-feira (7) em uma rede social.\nO pacote prevê medidas de contenção de gastos, com restrições a investimentos e ao pagamento de emendas parlamentares, e de aumento de impostos — uma iniciativa que já enfrentou forte resistência do Congresso (veja abaixo). \nSão três textos: \numa Proposta de Emenda à Constituição (PEC), com gatilhos para a redução de gastos em caso de aumento da dívida pública, que começará a tramitar pelo Senado; \num projeto de lei, com o aumento da tributação de instituições financeiras, a inclusão da renda agrícola de pessoa física no IR da alta renda, e a elevação de uma contribuição sobre Big Techs, que começará a tramitar pela Câmara; e\num decreto, com a taxação dos chamados títulos incentivados, como LCI e LCA, com o Imposto Sobre Operações Financeiras (IOF). \nEm novembro, Braga foi o relator da primeira leva de medidas do governo de ajuste fiscal. O texto, com as propostas do governo, foi apresentado pelo senador Jaques Wagner (PT-BA).\nApós a aprovação da proposta, Braga afirmou, sem dar detalhes, que seria preciso avançar com uma Proposta de Emenda à Constituição (PEC) para dar “instrumentos ao Congresso” e permitir que os parlamentares incluíssem no orçamento do ano que vem propostas da campanha do presidente Luiz Inácio Lula da Silva (PT). \n“Temos duas pré-condições para a gente votar o Orçamento: uma é a aprovação desse PLP e a outra é a aprovação de uma Emenda Constitucional cujo texto ainda não conhecemos. São condições para dar os instrumentos ao Congresso Nacional para que possa viabilizar o Orçamento diante do que foi aprovado pela população nas urnas na eleição do dia 25 de outubro”, declarou na época. \nInvestimentos \nPela regra atual do arcabouço fiscal, a norma para as contas públicas aprovada em 2023, os gastos não podem subir mais do que 2,5% ao ano, acima da inflação. \nO governo também poderá aplicar o gatilho recém aprovado na primeira rodada de medidas fiscais para reduzir o limite para gastos (acima da inflação), quando houver a possibilidade de descumprimento das metas fiscais.\nPela nova proposta, esse limite para despesas poderá cair mais ainda, para uma alta real de até 1,8% ao ano caso a dívida pública continue subindo.  \nDa esquerda para a direita: o ministro do Planejamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, participam de coletiva sobre o novo ajuste fiscal.\nWashington Costa/MF\nAinda de acordo com as regras apresentadas nesta segunda-feira, metade da economia proporcionada pelo acionamento dos novos gatilhos vai para o resultado primário - que é diferença entre receitas e despesas, descontado o gasto com os juros da dívida - e metade para investimentos. \nEm 2027, ainda de acordo com o governo, parte vai para os compromissos feitos por Lula para o quarto mandato. \nO ministro do Planejamento, Bruno Moretti, explicou, contudo, que só serão feitos investimentos se houver espaço tanto na meta de resultado primário quanto no novo limite de expansão de gastos. \nLEIA TAMBÉM: \n'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal\nGoverno propõe programa permanente para combater fraudes na Previdência\nEmendas parlamentares\nO governo propôs a redução de 30% nas emendas parlamentares, e nos fundos partidários e  eleitoral, também em caso de aumento da dívida pública.\nA primeira versão do relatório da Lei Orçamentária Anual (PLOA) da União, publicada no fim de novembro por Braga prevê a destinação de R$ 57,5 bilhões para as emendas parlamentares, sejam elas individuais, de bancada ou de comissão.\nO valor aumentou R$ 7,8 bilhões em relação a 2026, alta de 15,7% sobre os R$ 49,7 bilhões previstos naquele ano para as emendas parlamentares.\nO crescimento é três vezes maior que o da inflação acumulada pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) nos últimos 12 meses (4,63%).\n\nDiante desse cenário, a expectativa é que a proposta do governo enfrente resistência no Congresso e sofra alterações durante a tramitação.\nGoverno anuncia novo pacote de ajuste fiscal\nAumento impostos \nO pacote também inclui medidas para aumentar a arrecadação do governo por meio de mudanças nos impostos e nos benefícios fiscais.\nEntre elas está o aumento da CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos, de 20% para 25%. \nO projeto de lei traz também a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide) sobre as plataformas e a reinclusão da renda do agronegócio na base de cálculo do imposto do  Imposto de Renda.  \nHá ainda a previsão da taxação dos chamados títulos incentivados, como LCI e LCA, com o Imposto Sobre Operações Financeiras (IOF).\nAtualmente, esses títulos são isentos do Imposto de Renda e, sobre eles, também não incide o IOF. \nDe acordo com o ministro da Fazenda, Dario Durigan, a alíquota do IOF será equivalente a uma taxação de 5% do Imposto de Renda.\nEm 2025, o governo elevou o IOF de compras internacionais com cartão de crédito e débito e com moeda em espécie; de remessas ao exterior e de empréstimos a empresas; e de seguros VGBL (voltados às pessoas de alta renda), e fundos de investimento em direitos creditórios (FIDCs).\nApós esse aumento, a arrecadação do IOF bateu recorde.\nDiante de forte resistência, o Congresso derrubou o aumento do tributo no fim de junho do ano passado. \nO episódio anterior de rejeição de um decreto presidencial pelo Congresso havia ocorrido em 1992, durante o governo de Fernando Collor",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "Estadão"
+        "G1 - Economia"
       ],
       "score": 68,
-      "publishedRaw": "Mon, 07 Dec 2026 12:14:38 +0000"
+      "publishedRaw": "Tue, 08 Dec 2026 03:00:00 -0000"
     },
     {
-      "id": "eab3e505e177",
-      "source": "BBC Brasil",
+      "id": "f655d681b278",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
-      "link": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A imigração ocupou posição de destaque durante a recente campanha eleitoral espanhola. E o partido Vox - que deve compor com o vencedor, o Partido Popular - já adiantou que, entre suas linhas básicas para formar uma coalizão de governo, estarão a \"prioridade nacional\" e a \"remigração\".",
+      "category": "Política",
+      "title": "A verdadeira censura que ameaça a ciência",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/bruno-gualano/2026/12/a-verdadeira-censura-que-ameaca-a-ciencia.shtml",
+      "summary": "\"A perspectiva identitária tem avançado contra a liberdade acadêmica\", escreveu Lygia Maria, nesta Folha, na coluna \"Ciência não é religião\", a propósito da identidade de gênero. O quadro geral, porém, indica o oposto. Sobretudo desde 2025, o que se observa, no Brasil e nos Estados Unidos, em particular, é o recrudescimento de restrições aos direitos das pessoas trans, com consequências diretas também para a liberdade de pesquisa.\nLeia mais (12/07/2026 - 23h00)",
       "tags": [
-        "eleições"
+        "censura"
       ],
       "crossOutlets": [],
       "score": 68,
-      "publishedRaw": "Sun, 06 Dec 2026 19:48:20 GMT"
+      "publishedRaw": "07 Dec 2026 23:00:00 -0300"
     },
     {
-      "id": "1e789e9c27af",
-      "source": "G1 - Mundo",
+      "id": "3a6480a3439d",
+      "source": "G1 - Economia",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/com-eua-de-olho-china-exibe-avioes-de-guerra-nova-era-capacidade-militar.ghtml",
-      "summary": "China exibe jatos de guerra furtivos em feira aeroespacial e estreia modelo J-35A\nA China inaugurou nesta segunda-feira (7) sua maior feira aeroespacial e apresentou suas aeronaves de guerra e equipamentos militares mais modernos para projetar força e falou estar em uma \"nova era\" de capacidade militar. Agentes do Pentágono estavam presentes.\n✅ Siga o canal de notícias internacionais do g1 no WhatsApp\nA feira bienal \"Airshow China 2026\" expôs caças furtivos, drones, robôs e outros armamentos avançados do Exército chinês. A imprensa estatal chinesa apresenta o evento como uma demonstração da crescente capacidade do país de proteger sua soberania, e não de intimidar outras nações.\n\"A Força Aérea da China entrou em uma nova era de capacidades [militares], com sistemas de armamentos e equipamentos mais completos e maior capacidade de proteger a soberania, os direitos e os interesses de desenvolvimento do país\", afirmou na abertura do evento o comandante da Força Aérea chinesa, Wang Gang, sobre os avanços militares do país nos últimos dez anos.\nJato de guerra J-35A, da Força Aérea chinesa, exposto ao público pela 1ª vez durante Airshow China, em Zhuhai, na China, em 7 de dezembro de 2026.\nCCTV via Reuters\nin\nA feira ocorre em meio à crescente rivalidade geopolítica estratégica entre China e Estados Unidos, enquanto a modernização contínua das Forças Armadas de Pequim desafia a soberania militar norte-americana, tanto em caráter local na Ásia quanto no palco mundial. Os dois países também tiveram uma nova polêmica na semana passada com falas sobre testes de armas espaciais, o que indicou uma nova corrida armamentista no espaço sideral.\nEntre as aeronaves expostas no primeiro dia do evento aeroespacial, que vai até domingo (13), estavam versões modernizadas do caça furtivo chinês J-20 e do avião de transporte militar Y-20. O jato J-35A, projetado para rivalizar com o F-35, dos Estados Unidos, foi exposto ao público pela primeira vez (veja acima).\nAlém das aeronaves, a Marinha chinesa também vai expor ao público pela primeira vez seu mais pesado e avançado navio de guerra: um destróier de mísseis guiados Type 055, que, segundo a imprensa estatal, foi desenvolvido e construído no próprio país.\nAvião militar de carga de grande porte Y-20B exposto junto com tanques de guerra na 16ª Exposição Internacional de Aviação e Aeroespacial da China, também conhecida como 'Airshow China 2026', em Zhuhai, na China, em 7 de dezembro de 2026.\nAP Photo/Ng Han Guan\nDrone de ataque CH-9 expostos na 'Airshow China 2026', em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nA agência oficial de notícias chinesa Xinhua informou que o evento deste ano contará com mais de 1.100 expositores e mais de 170 aeronaves.\nPara destacar os avanços tecnológicos, a China apresentou uma linha de drones CH-9, com capacidades ampliadas que incluem combate ar-solo e ar-ar, além de reconhecimento.\nA Norinco apresentou publicamente um soldado-robô humanoide, depois do “Robowolf”, que segundo a Reuters teria um uso duplo, de logística de campo com potencial para conversão em arma letal.\nNos últimos anos, a China tem buscado expandir e modernizar seu arsenal para se consolidar entre as maiores potências militares do mundo. Além de acelerar a construção de ogivas nucleares para se equiparar a EUA e Rússia, o país asiático revelou, em setembro de 2025, uma nova geração de mísseis intercontinentais em um desfile militar.\nEUA e Rússia de olho\nCaças J-10 da equipe de acrobacias aéreas Bayi, da Força Aérea da China, realizam apresentação aérea durante a Exposição Internacional de Aviação e Aeroespacial chinesa, também conhecida como 'Airshow China', em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nO brigadeiro-general Tad Clark, da Força Aérea dos EUA e do Pentágono, foi visto pela agência de notícias Reuters entre os visitantes da feira acompanhado de alguns outros oficiais norte-americanos uniformizados.\nA presença de Clark é o mais recente sinal de um descongelamento das relações em nível operacional, enquanto os dois países tentam administrar suas divergências apesar das tensões persistentes.\nClark supervisiona as interações com autoridades estrangeiras das áreas aérea e espacial e acompanha cerca de 3,6 mil contratos de vendas militares ao exterior, avaliados em quase US$ 275 bilhões (cerca de R$ 1,57 bilhões), segundo sua biografia no site da instituição.\n\"A Força Aérea chinesa sempre manteve intercâmbios amistosos com forças aéreas e integrantes da comunidade aeronáutica de todo o mundo, em um espírito de abertura, confiança mútua e cooperação\", afirmou Wang.\nRepresentantes militares de países como Rússia, Irã, Turquia, Indonésia, Peru, Senegal e Gana também participaram do evento, segundo a Reuters.\nJato de guerra J-35A em sobrevoo durante a 'Airshow China 2026' em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nDrone de ataque CH-7 em exposição na 'Airshow China 2026' em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nJato de guerra furtivo J-20A em sobrevoo durante a 'Airshow China 2026' em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nSoldado-robô humanoide \"Robowolf\", da fabricante chinesa Norinco, apresentado na 'Airshow China 2026' em Zhuhai, na China, em 7 de dezembro de 2026.\nREUTERS/Maxim Shemetov\nDrones de ataque expostos na 'Airshow China 2026', em Zhuhai, na China, em 7 de dezembro de 2026.\nAP Photo/Ng Han Guan\nVeículos de guerra e outros equipamentos militares no 'Airshow China 2026', em Zhuhai, na China, em 7 de dezembro de 2026.\nReuters e Associated Press",
+      "category": "Economia",
+      "title": "Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+      "summary": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre pacote fiscal\nO ministro da Fazenda, Dario Durigan, afirmou, nesta segunda-feira (07), que seria \"importante\" aproveitar a \"disposição\" do Congresso Nacional para avançar nas indicações para as duas vagas na diretoria do Banco Central, abertas desde o início do ano. \nSegundo o ministro da Fazenda, o ideal seria que isso fosse feito quanto antes, se possível ainda neste ano. \n🗒️ Tem alguma sugestão de reportagem? Envie para o g1\n\"O que eu tenho dito publicamente é que tem duas vagas abertas no Banco Central desde o início no ano. No ano que vem, a gente vai ter mais duas vagas abertas. Seria importante que a gente aproveitasse, digo isso aqui na presença do líder Paulo Pimenta, a disposição desse Congresso, desse bom momento de articulação e diálogo, para que a gente avançasse\", afirmou. \nO ministro deu a declaração durante entrevista coletiva sobre o novo pacote de medidas de ajuste fiscal do governo federal. \nDurigan lembrou que a indicação de nomes para a autoridade monetária faz parte das atribuições da equipe econômica, embora o avanço não dependa só dela. \nAs indicações para a diretoria do Banco Central são feitas pelo presidente da República. \nDe todo modo, o ministro disse que \"a nossa orientação e recomendação é que isso seja feito quanto antes, e em especial, se possível neste ano\", complementou ele. \nO futuro ministro, Luiz Carlos Trabuco, defendeu à autonomia do BC. Para ele, a lei de autonomia do Banco Central está \"bem posta\", tem mandato \"claro\" e não antagoniza com a política econômica.\nDario durigan (à esquerda), atual ministro da Fazenda, ao lado de Luiz Carlos Trabuco (à direita), futuro ministro da Fazenda. Ambos participam da coletiva sobre o ajuste fiscal.\nWashington Costa/MF\nNovas medidas de ajuste fiscal\nO governo federal anunciou nesta segunda-feira (7) um novo pacote de ajuste fiscal, em um cenário de preocupação crescente com a dívida pública e de pressão do mercado financeiro por medidas para conter o desequilíbrio das contas.\nCom propostas para conter despesas e aumentar a arrecadação, o governo estima um impacto de R$ 100,4 bilhões em 2027. Considerando também as medidas aprovadas pelo Congresso Nacional em novembro, o valor chega a R$ 161,2 bilhões no mesmo ano.\nEntenda o novo pacote fiscal do governo\nO novo pacote tem três principais frentes:\nLimites ao crescimento dos gastos: regras mais rígidas para controlar as despesas do governo e evitar o avanço da dívida pública.\nCorte de emendas parlamentares: redução de 30% dos recursos do Orçamento destinados por deputados e senadores a estados, municípios e diferentes áreas.\nAumento de tributos: cobrança de mais impostos sobre bancos, grandes plataformas digitais e determinados investimentos.",
       "tags": [
-        "armamento"
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "G1 - Política"
+      ],
+      "score": 63,
+      "publishedRaw": "Mon, 07 Dec 2026 21:06:00 -0000"
+    },
+    {
+      "id": "255994a36b7a",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Tarcísio critica polarização ao falar de 2030: ‘Para onde está nos levando?’",
+      "link": "https://www.estadao.com.br/politica/tarcisio-critica-polarizacao-ao-falar-de-2030-para-onde-esta-nos-levando/",
+      "summary": "",
+      "tags": [
+        "polarização"
       ],
       "crossOutlets": [],
-      "score": 50,
-      "publishedRaw": "Mon, 07 Dec 2026 11:09:46 -0000"
+      "score": 58,
+      "publishedRaw": "Mon, 07 Dec 2026 17:38:55 +0000"
     }
   ]
 }
