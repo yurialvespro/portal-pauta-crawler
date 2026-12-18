@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-12-18T06:25:27.288993+00:00",
+  "generated_at": "2026-12-18T13:13:51.743566+00:00",
   "items": [
+    {
+      "id": "9573e84b04df",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Caso Deltan: Fachin invoca Papa Francisco para ‘exortar’ fim de guerra de decisões no STF e TSE",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-deltan-fachin-invoca-ate-papa-francisco-para-exortar-pelo-fim-de-guerra-de-decisoes-no-stf/",
+      "summary": "",
+      "tags": [
+        "STF",
+        "TSE"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 88,
+      "publishedRaw": "Fri, 18 Dec 2026 12:15:19 +0000"
+    },
+    {
+      "id": "9a5349081eee",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "STF e TSE põem Deltan na condição de senador vai-não-vai e 2,9 milhões de votos podem ir ao lixo",
+      "link": "https://www.estadao.com.br/politica/francisco-leali/stf-e-tse-poem-deltan-na-condicao-de-senador-vai-nao-vai-e-29-milhoes-de-votos-podem-ir-ao-lixo/",
+      "summary": "",
+      "tags": [
+        "STF",
+        "TSE"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 88,
+      "publishedRaw": "Fri, 18 Dec 2026 11:08:09 +0000"
+    },
+    {
+      "id": "c0b3453072fe",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fachin pede ao STF e ao TSE que encerrem impasse sobre Deltan",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-pede-ao-stf-e-ao-tse-que-encerrem-impasse-sobre-deltan/",
+      "summary": "Presidente do Supremo cobra conclusão do julgamento sobre senador eleito após sequência de decisões monocráticas conflitantes",
+      "tags": [
+        "STF",
+        "TSE"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 88,
+      "publishedRaw": "Fri, 18 Dec 2026 13:01:02 +0000"
+    },
     {
       "id": "8ac4680ab086",
       "source": "G1 - Política",
@@ -17,6 +80,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
+        "G1 - Economia",
         "G1 - Mundo",
         "Poder360"
       ],
@@ -42,28 +106,6 @@
       ],
       "score": 87,
       "publishedRaw": "Wed, 16 Dec 2026 02:43:14 GMT"
-    },
-    {
-      "id": "1f0233bd0d28",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso derruba 18 vetos de Lula total ou parcialmente",
-      "link": "https://www.poder360.com.br/poder-congresso/congresso-derruba-18-vetos-de-lula-total-ou-parcialmente/",
-      "summary": "Temas incluem reajustes salariais, marco legal do transporte público e transferências de recursos a municípios",
-      "tags": [
-        "Congresso",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 87,
-      "publishedRaw": "Fri, 18 Dec 2026 00:46:07 +0000"
     },
     {
       "id": "89e3fe46cba8",
@@ -105,13 +147,13 @@
       "publishedRaw": "Thu, 17 Dec 2026 19:51:23 -0000"
     },
     {
-      "id": "3d5864b03354",
+      "id": "7df6ad57de11",
       "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula escolhe novos comandantes da Marinha e da Aeronáutica",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-escolhe-novos-comandantes-da-marinha-e-da-aeronautica/",
-      "summary": "Almirante Bettega e Brigadeiro Walcyr vão chefiar, respectivamente, força naval e FAB; General Montenegro é favorito no Exército",
+      "title": "Qualcomm confirma cortes de empregos em meio à queda de chips de celulares",
+      "link": "https://www.cnnbrasil.com.br/economia/money/negocios/qualcomm-confirma-cortes-de-empregos-em-meio-a-queda-de-chips-de-celulares/",
+      "summary": "Medida afeta funcionários após queda na demanda por smartphones e alta nos preços de componentes de memória",
       "tags": [
         "Lula"
       ],
@@ -122,7 +164,26 @@
         "Poder360"
       ],
       "score": 84,
-      "publishedRaw": "Thu, 17 Dec 2026 23:57:37 +0000"
+      "publishedRaw": "Fri, 18 Dec 2026 12:08:45 +0000"
+    },
+    {
+      "id": "5058f436bfdc",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "A vaga e o vazio no STF",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/a-vaga-e-o-vazio-no-stf/",
+      "summary": "",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 18 Dec 2026 11:58:25 +0000"
     },
     {
       "id": "a426e02d8bd6",
@@ -145,231 +206,44 @@
       "publishedRaw": "Fri, 18 Dec 2026 02:28:04 +0000"
     },
     {
-      "id": "b1b92c60e85b",
+      "id": "518a36007aa8",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Após guerra de liminares, Gilmar propõe que STF impeça que um ministro revogue decisão de outro",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/apos-guerra-de-liminares-gilmar-propoe-que-stf-impeca-que-um-ministro-revogue-decisao-de-outro/",
+      "title": "Aproximação entre Lula e Podemos avança, e partido pode comandar Empreendedorismo; veja bastidores",
+      "link": "https://www.estadao.com.br/politica/aproximacao-entre-lula-e-podemos-avanca-e-partido-pode-comandar-empreendedorismo-veja-bastidores/",
       "summary": "",
       "tags": [
-        "STF"
+        "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "CNN Brasil",
         "G1 - Política",
         "Poder360"
       ],
       "score": 84,
-      "publishedRaw": "Thu, 17 Dec 2026 20:43:42 +0000"
+      "publishedRaw": "Fri, 18 Dec 2026 08:30:00 +0000"
     },
     {
-      "id": "cae9e4c39e63",
+      "id": "e1ec449bc5a0",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Gilmar pede que STF debata regras para evitar decisões conflitantes",
-      "link": "https://www.poder360.com.br/poder-justica/gilmar-pede-que-stf-debata-regras-para-evitar-decisoes-conflitantes/",
-      "summary": "Decano do Supremo quer sessão extraordinária depois de divergências sobre a diplomação de Deltan Dallagnol",
+      "title": "Ao vivo: Lula participa do Natal dos Catadores, em São Paulo",
+      "link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-do-natal-dos-catadores-em-sao-paulo/",
+      "summary": "Evento tradicional na agenda de fim de ano do petista terá também a participação do ministro Guilherme Boulos",
       "tags": [
-        "STF"
+        "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "CNN Brasil",
         "Estadão",
         "G1 - Política"
       ],
       "score": 84,
-      "publishedRaw": "Fri, 18 Dec 2026 02:34:36 +0000"
-    },
-    {
-      "id": "97d752eebd0a",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
-      "summary": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas\nO Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, o primeiro ano do novo mandato do presidente Luiz Inácio Lula da Silva (PT). O texto seguiu para a sanção.\nNa semana passada, os parlamentares aprovaram um pacote de medidas para reequilibrar as contas públicas nos próximos anos e conter o avanço da dívida pública.\nCom as mudanças, o governo terá novos mecanismos para reduzir despesas, entre eles a possibilidade de limitar as emendas parlamentares.\nLEIA TAMBÉM: Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos\nO orçamento aprovado trouxe um montante recorde de recursos que ficarão sob a influência de deputados e senadores: R$ 68,7 bilhões. Em 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões. \nSerão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar, 28% mais do que a proposta inicial do governo, que era de R$ 44,8 bilhões. \nAlém dos valores enviados diretamente para emendas, os parlamentares ainda poderão negociar verbas que totalizam R$ 11,3 bilhões do Orçamento. \n🔎 Emendas parlamentares são recursos reservados no Orçamento, executados conforme indicações de deputados e senadores.\nO parecer do relator do orçamento, senador Eduardo Braga (MDB-AM), prevê que o resultado das contas no próximo ano supere a meta fiscal em R$ 35,3 bilhões. \nEm 2027, a meta de resultado primário, a diferença entre as receitas e as despesas do governo, é de um superávit de R$ 73,2 bilhões.  \nO resultado sinalizado por Braga é maior que o indicado pelo governo, de R$ 18,6 bilhões.\nO texto também projeta um aumento da receita de R$ 31,5 bilhões. \n\nO governo deverá arrecadar mais com a aprovação das duas etapas do ajuste fiscal, que, além de preverem a redução de gastos, incluem o corte de benefícios fiscais e o aumento de tributos.\nEmendas parlamentares\nA maior parte dos R$ 57,4 bilhões de emendas é destinada àquelas com execução obrigatória pelo governo (individuais e estaduais). Cerca de R$ 44,7 bilhões serão destinados a emendas impositivas (de pagamento obrigatório).\nAs emendas impositivas são de dois tipos:\nindividuais (dirigidas a cada senador e deputado): R$ 28,4 bilhões; e\nde bancada (destinadas às bancadas estaduais): R$ 16,2 bilhões.\nHá ainda reserva para o pagamento das emendas de comissão, que não têm execução obrigatória e dependem de liberação do Planalto. \nEssas emendas, normalmente, sofrem mais influência de líderes do Congresso e dos presidentes, atualmente, Hugo Motta (Republicanos-PB), na Câmara, e Davi Alcolumbre (União-AP), no Senado.\nPara deputados, serão R$ 8,5 bilhões em 2027. Já para senadores, R$ 4,2 bilhões.\nBolsa Família, Desenrola 3.0 e promessas de campanha \nO relator atendeu ainda a um pedido do governo Lula para ampliar o orçamento do Bolsa Família e viabilizar o reajuste definido pelo presidente em setembro deste ano. \nPara pagar a correção de 15%, serão necessários mais R$ 16,7 bilhões. Com isso, o total para o benefício pago a família de baixa renda no país vai para R$ 173,3 bilhões.\nO orçamento também prevê R$ 5 bilhões para o Desenrola 3.0, cuja votação foi concluída pelo Congresso na quarta-feira (16). \nO texto também traz recursos para cobrir promessas de campanha do presidente Lula. O Pé-de-Meia Universitário, que ainda precisa ser formalmente criado pelo governo, recebeu R$ 1,75 bilhão. \nAlém disso, foram destinados R$ 10,4 bilhões à ampliação do programa para todos os estudantes do ensino médio da rede pública.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 01:39:39 -0000"
-    },
-    {
-      "id": "1d242bd2d27a",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
-      "summary": "Pedro França/Agência Senado\nO Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados. A proposta segue para sanção.\nA LDO é a lei que define as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do ano seguinte para o governo federal.\nO texto prevê uma proteção às despesas e ao orçamento das agências reguladoras (como Anvisa e Aneel), da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e da defesa agropecuária, inclusas no projeto pelo relator, senador Eduardo Gomes (PL-TO).\nApós a Comissão Mista de Orçamento (CMO) negar um pedido do PT para proteger de bloqueios o orçamento das universidades e institutos federais, parlamentares retomaram este ponto, durante a votação no plenário do Congresso.\nGomes incluiu no texto que ficarão fora do contingenciamento \"despesas com custeio e investimentos das Instituições Federais de Ensino Superior e das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica\".\nAgora no g1\nEmendas parlamentares\nInicialmente, Gomes também havia proibido o governo de bloquear gastos com emendas de bancada e individuais em 2027 em seu relatório na CMO, recursos bilionários indicados por deputados e senadores no orçamento federal, principalmente para seus redutos eleitorais.  \nNo entanto, recuou depois de críticas do deputado Lindbergh Farias (PT-RJ), e apresentou uma nova versão de seu parecer.\nAinda na linha das emendas, Gomes incluiu em seu texto a obrigação do Poder Executivo divulgar os motivos que impediram o envio de emendas para um determinado local ou projeto. Essa seria uma forma de evitar que o governo federal parasse o pagamento de emendas sem uma justificativa válida.\n\"Deverão ser divulgados, entre outros elementos, a identificação da emenda, de seu autor e do beneficiário indicado, o valor alcançado pelo impedimento, a descrição de seu motivo, o fundamento legal ou normativo invocado e as datas de registro e, quando for o caso, de superação do impedimento, de remanejamento ou de nova indicação\", diz o parecer.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 01:38:50 -0000"
-    },
-    {
-      "id": "67c71d39d8a2",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
-      "summary": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nO Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas parlamentares definidas pelo Congresso Nacional.\nEm setembro de 2026, a Câmara dos Deputados e o Senado Federal aprovaram um projeto de lei para permitir o financiamento do Redata, programa do governo para facilitar a implementação de datacenters no Brasil, que incluia também no texto um jabuti relacionado às emendas.\n🔎Jabuti é um termo utilizado no processo legislativo para designar trecho incluído em um projeto de lei que não diz respeito ao tema inicial do texto.\nAgora no g1\nMudança atinge cidades com quase 80 milhões\nOriginalmente, a Lei de Responsabilidade Fiscal (LRF) estipula que, para receber transferências de fundos e emendas, os municípios brasileiros precisam seguir algumas regras fiscais.\nUma delas é estar em dia com suas contas e ter realizado a prestação de contas transparente de recursos recebidos anteriormente.\nNo entanto, o jabuti aprovado pela Câmara retira essa regra para todas as cidades com menos de 65 mil habitantes. Segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE), cerca de 91% dos municípios brasileiros, ou seja, 5.042 dos 5.571 podem ser beneficiados.\nAo todo, 73,9 milhões de pessoas vivem nessas cidades com menos de 65 mil habitantes. Em alguns estados, como Rondônia e o Acre, menos de 5 municípios fogem dessa regra, em sua maioria, as capitais.\nÀ época, o jabuti foi incluído no projeto pelo relator, deputado Isnaldo Bulhões (MDB-AL).\n\"Aqueles municípios que são os menores do país, em todos os recantos, de Sul a Norte, de Norte a Nordeste, devem ter tratamento especial, porque cada vez mais eles querem aperfeiçoar, buscar capacidade técnica, para cumprir esse tipo de exigência, que, às vezes, os leva, por falta de adimplência, em motivos simples, a não estarem aptos a receber alguns recursos\", disse o deputado.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Thu, 17 Dec 2026 22:24:10 -0000"
-    },
-    {
-      "id": "10f9a9f7f861",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
-      "summary": "senador Eduardo Braga (MDB-AM).\nTon Molina/Agência Senado\nA Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares e recursos sob influência de parlamentares. O relator também ampliou recursos para os programas sociais a pedido do governo.\nA Lei Orçamentária Anual (LOA) segue agora para análise do Congresso Nacional, em sessão conjunta de deputados e senadores. A expectativa é de aprovar o tema ainda nesta quinta-feira (17).\nO texto atualizado do Orçamento, feito pelo relator, senador Eduardo Braga (MDB-AM), aumentou em 12,6% o valor de emendas parlamentares, comparado com 2026. Serão R$ 68,7 bilhões.\n🔎 Emendas parlamentares são recursos reservados no Orçamento que são executados conforme indicações de deputados e senadores.\nOs parlamentares terão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar. Além dos valores nessas modalidades, os deputados e senadores ainda poderão negociar indicações de verbas totalizando R$ 11,3 bilhões do Orçamento.\nEssa manobra se tornou comum nos últimos anos como uma forma dos parlamentares não aumentarem as emendas acima dos limites legais, mas também não perderem influência no Orçamento.\nO corte de emendas aprovado no ajuste fiscal não limita o aumento dos valores na definição do Orçamento. \n\nA regra aprovada pelos parlamentares é de que em anos nos quais a dívida pública crescer, o valor total das emendas – seja ele qual for definido no orçamento - terá um corte no pagamento de 10%. \nProgramas sociais\nAlém das emendas, Braga também fez alterações no texto em relação aos programas sociais mantidos pelo Estado brasileiro. Atendendo a pedidos do governo Lula (PT), o senador incluiu um reforço no orçamento do Bolsa Família para atender o reajuste definido pelo presidente em setembro deste ano.  \nPara pagar o reajuste de 15%, serão necessários mais R$ 16,7 bilhões. Com isso, o total para o benefício pago a família de baixa renda no país vai para R$ 173,3 bilhões.\nO texto também prevê também verbas próprias para os seguintes programas:\nFinanciamento de programa habitacional (como Minha Casa, Minha Vida): R$ 51,2 bilhões;\nDesenrola 3.0: R$ 5 bilhões; e \nPé-de-Meia Universitário (ainda será criado): R$ 1,75 bilhões.\nPor outro lado, o governo pediu a redução da despesa previdenciária em R$ 5,3 bilhões, com a reestimativa dos gastos e com a revisão de benefícios por incapacidades temporárias. \nOutros R$ 2,8 bilhões também foram retirados das despesas com o Benefício de Prestação Continuada, seguindo a estimativa das reavaliações de deficiência no próximo ano. \nInvestimentos e direitos básicos\nPara as áreas de saúde e educação, o governo federal segue regras para investimentos mínimos, são os chamados pisos constitucionais. \n\nOs valores atualizados são:\nEducação: R$ 213,6 bilhões; e \nSaúde: R$ 282,7 bilhões.\nPara a Saúde, o investimento federal precisa ser de 15% da receita líquida corrente estimada para o próximo ano. Para educação, ao menos 18% da receita de impostos.\nO Orçamento de 2027 prevê ainda um piso de investimentos de R$ 88,7 bilhões, com a previsão do PIB (Produto Interno Bruto) chegando a R$ 14,7 trilhões.\nMeta das contas públicas\nSegundo o parecer de Braga, as contas públicas terão um saldo positivo de R$ 43,3 bilhões, ou seja, um superávit. O resultado deve ser alcançado pelo aumento da receita do governo federal.\nO superávit indicado por Braga fica acima da meta inicial colocada pelo governo, de R$ 18,6 bilhões. \nSe a meta fiscal e a estimativa de saldo positivo em 2027 forem cumpridas, ou seja, se a diferença entre o que se pretende arrecadar e gastar for positiva, será o primeiro resultado no azul desde 2022, último ano do governo Jair Bolsonaro.\nO aumento da receita prevista foi de R$ 31,5 bilhões. O governo deve arrecadar mais depois das duas etapas de ajuste fiscal, com corte de benefícios fiscais e tributários e nos gastos gerais da máquina pública, com exceção de saúde e educação.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Thu, 17 Dec 2026 18:10:31 -0000"
-    },
-    {
-      "id": "aece02930893",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Análise: Congresso “dá drible” em plano Moretti e emendas não são reduzidas",
-      "link": "https://www.cnnbrasil.com.br/politica/analise-congresso-da-drible-em-plano-moretti-e-emendas-nao-sao-reduzidas/",
-      "summary": "O diretor de Jornalismo da CNN em Brasília, Daniel Rittner, analisa como o Congresso contornou a previsão de corte de 10% nas emendas parlamentares aprovada na PEC do ajuste fiscal",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 03:54:18 +0000"
-    },
-    {
-      "id": "c4a74304455e",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
-      "link": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/",
-      "summary": "Relatório prevê R$ 68,7 bilhões para emendas, mesmo após corte de 10% aprovado na PEC do ajuste; texto também reforça o Bolsa Família e projeta superávit de R$ 108,5 bilhões",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 01:40:00 +0000"
-    },
-    {
-      "id": "11aadecbd7dd",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso aprova LDO e define regras para cortes de emendas parlamentares",
-      "link": "https://www.cnnbrasil.com.br/politica/congresso-aprova-ldo-e-define-regras-para-cortes-de-emendas-parlamentares/",
-      "summary": "Texto mantém meta de superávit de 0,5% do PIB, prevê salário mínimo de R$ 1.717 e estabelece critérios para distribuição e execução dos valores retirados de emendas parlamentares definidos pela PEC de ajuste fiscal",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 01:39:39 +0000"
-    },
-    {
-      "id": "a083953243b0",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso infla emendas e escapa de ajuste fiscal",
-      "link": "https://www.estadao.com.br/politica/raquel-landim/congresso-infla-emendas-e-escapa-de-ajuste-fiscal/",
-      "summary": "",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Thu, 17 Dec 2026 21:00:00 +0000"
-    },
-    {
-      "id": "d9f8e92a1c1e",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
-      "link": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/",
-      "summary": "Relator mantém gastos acima do novo limite fiscal de 1,8%, mas estabelece bloqueio ao longo de 2027; emendas chegam a R$ 68,7 bilhões",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 02:18:02 +0000"
+      "publishedRaw": "Fri, 18 Dec 2026 13:00:30 +0000"
     },
     {
       "id": "cc015e7d52c6",
@@ -412,6 +286,235 @@
       "publishedRaw": "Wed, 16 Dec 2026 09:25:54 GMT"
     },
     {
+      "id": "36bb80463cd8",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml",
+      "summary": "TSE suspende diplomação de Deltan Dallagnol como senador no Paraná\nO Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito Deltan Dallagnol (NOVO-PR) nesta quinta-feira (17), após o plenário da Corte Eleitoral formar maioria para rejeitar a candidatura do político.\nA decisão é do ministro Floriano de Azevedo Marques, atendendo a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. O senador foi diplomado pelo Tribunal Regional Eleitoral do estado (TRE-PR) em solenidade na tarde desta quinta.\nO ministro decidiu \"suspender os efeitos da diplomação de Deltan Martinazzo Dallagnol e de seus suplentes no cargo de Senador pelo Paraná, obstando as respectivas posses, até a conclusão do julgamento do presente recurso ordinário por esta Corte Superior.\"\nO julgamento do tema acabou suspenso por um pedido de vista do ministro André Mendonça. No entanto, um recurso apresentado à Corte foi acolhido e suspendeu a diplomação. \nDeltan Dallagnol ajoelha ao ser diplomado senador do Paraná\nQuatro ministros votaram contra a candidatura do ex-procurador: Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. Os votos também foram pela anulação dos votos recebidos por Dallagnol nas eleições de outubro.\nO pedido de vista apresentado por Mendonça permite que um ministro tenha mais tempo para analisar o processo. Com isso, a sessão desta quinta foi encerrada sem uma decisão definitiva sobre a validade da candidatura de Dallagnol. \nImpasse\nNa quarta (16), o ministro Flávio Dino determinou a suspensão da diplomação. Horas depois, Luiz Fux derrubou a decisão do colega e autorizou a realização da cerimônia.\nNa Primeira Turma do STF, já há maioria de votos para manter a decisão de Dino, mas o julgamento ainda não foi concluído.\nDiante do impasse, o presidente do STF, Edson Fachin, pediu que o TSE concluísse a análise da candidatura de Dallagnol.\nEx-procurador Deltan Dallagnol em foto de 2019\nFELIPE RAU/ESTADÃO\nNo início da sessão, o presidente do TSE, Kassio Nunes Marques, também se manifestou sobre as críticas à atuação da Corte após as decisões conflitantes no Supremo.\n\"Antes de indagar os senhores advogados, faço apenas um esclarecimento diante de algumas notícias que saíram de que a postura do TSE teria provocado algum tipo de guerra de liminares\", afirmou Nunes Marques.\n\"Na realidade, a postura do TSE é uma postura de pacificação e de respeito não só a toda a Justiça eleitoral, mas à sociedade brasileira, especialmente ao eleitor brasileiro\", concluiu.\nO que está em discussão\nA discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.\nNa ocasião, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa ao deixar o Ministério Público Federal (MPF) enquanto respondia a procedimentos internos que poderiam resultar em sua demissão.\nA legislação prevê restrições à candidatura de integrantes do Ministério Público que deixam o cargo para escapar de punições.\nApesar dessa decisão, Dallagnol voltou a disputar uma eleição em 2026, desta vez para o Senado pelo Paraná. O Tribunal Regional Eleitoral do Paraná (TRE-PR) autorizou sua candidatura por quatro votos a três.\nAdversários do ex-procurador recorreram ao TSE, argumentando que a decisão de 2023 ainda impediria sua candidatura.\nDurante o julgamento desta quinta, a defesa sustentou que a situação de elegibilidade deve ser reavaliada a cada eleição e que fatos posteriores à decisão de 2023 precisam ser considerados.\nA advogada Maria Cláudia Bucchianeri afirmou que procedimentos administrativos que pesaram contra Dallagnol tiveram desfechos favoráveis ao ex-procurador, incluindo arquivamentos e reconhecimento de ausência de elementos para responsabilização.\nSegundo a defesa, esses acontecimentos afastariam os fundamentos que levaram à perda do mandato em 2023.",
+      "tags": [
+        "candidatura",
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "Folha de São Paulo",
+        "Poder360"
+      ],
+      "score": 78,
+      "publishedRaw": "Thu, 17 Dec 2026 21:13:20 -0000"
+    },
+    {
+      "id": "ad3d606123b1",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
+      "summary": "Congresso dribla ajuste e aprova Orçamento com recorde de emendas\nO Congresso Nacional jogou contra o mesmo ajuste fiscal ao aprovar o Orçamento Geral da União de 2027 e derrubar vetos do presidente Lula. \nResistiu ao corte de emendas parlamentares de 30% proposto pelo governo, aceitou 10%, mas na prática não vai ter corte de verdade nas verbas que deputados e senadores destinam para suas bases eleitorais.\nAlém disso, a PEC do Ajuste Fiscal aprovada na semana passada prevê que não devem ser concedidos reajustes salariais acima da inflação enquanto a dívida pública bruta estiver em alta. E ela está. \nPois bem, o Congresso que aprovou uma coisa na semana passada, acabou fazendo exatamente o contrário ao derrubar vetos do presidente Lula a reajustes salariais concedidos irregularmente no apagar das luzes do governo Bolsonaro.\nSessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nEm resumo, o mesmo Congresso que acelerou o passo para ajudar o governo a equilibrar suas contas públicas, dando um belo exemplo, mudou de lado nesta semana e deu um baita de mau exemplo. \nAprovou um Orçamento Geral da União com um recorde de mais de R$ 68,7 bilhões de emendas e uma nova modalidade de emenda. \nCom isso, na prática, se o governo fizer o corte de 10% nas emendas, elas vão ficar num patamar acima do que o Congresso recebeu neste ano, na casa de R$ 60 bilhões.\nTraduzindo, em vez de cortar, os deputados e senadores aumentaram suas verbas. E isso para um ano que não tem eleição, quando os parlamentares bem que poderiam dar um bom exemplo e mostrar para os brasileiros que eles estão, de fato, contribuindo para combater o desequilíbrio das contas públicas. \nSem um ajuste fiscal que de fato segure o aumento da dívida pública, os juros não vão cair, a economia vai continuar desacelerando e quem pagará a conta é o brasileiro.\nEm relação ao veto do presidente Lula derrubado pelo Congresso, que vai garantir o aumento de salários do Judiciário e Legislativo, a conta extra será de R$ 3,7 bilhões. Sem que os parlamentares digam de onde sairá o dinheiro para bancar a conta. \nOs servidores merecem aumento salarial, com certeza, mas não deveriam obter reajuste real em tempo de crise nas contas públicas.\nOu seja, o Congresso vai terminando o ano prestando um desserviço ao país. Deveria ter ficado no ritmo da semana passada, quando, de fato, ajudou o país. \nAgora, quem vai ter mais trabalho será o futuro ministro da Fazenda, Luiz Carlos Trabuco, que terá de fazer correções de rumo ao longo do próximo ano, que será mais difícil do que este. \nUm sinal disso foi a revisão do crescimento econômico de 2027 feito pelo Banco Central: caiu de 1,4% para 0,7% do PIB.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
+    },
+    {
+      "id": "97d752eebd0a",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
+      "summary": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas\nO Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, o primeiro ano do novo mandato do presidente Luiz Inácio Lula da Silva (PT). O texto seguiu para a sanção.\nNa semana passada, os parlamentares aprovaram um pacote de medidas para reequilibrar as contas públicas nos próximos anos e conter o avanço da dívida pública.\nCom as mudanças, o governo terá novos mecanismos para reduzir despesas, entre eles a possibilidade de limitar as emendas parlamentares.\nLEIA TAMBÉM: Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos\nO orçamento aprovado trouxe um montante recorde de recursos que ficarão sob a influência de deputados e senadores: R$ 68,7 bilhões. Em 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões. \nSerão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar, 28% mais do que a proposta inicial do governo, que era de R$ 44,8 bilhões. \nAlém dos valores enviados diretamente para emendas, os parlamentares ainda poderão negociar verbas que totalizam R$ 11,3 bilhões do Orçamento. \n🔎 Emendas parlamentares são recursos reservados no Orçamento, executados conforme indicações de deputados e senadores.\nO parecer do relator do orçamento, senador Eduardo Braga (MDB-AM), prevê que o resultado das contas no próximo ano supere a meta fiscal em R$ 35,3 bilhões. \nEm 2027, a meta de resultado primário, a diferença entre as receitas e as despesas do governo, é de um superávit de R$ 73,2 bilhões.  \nO resultado sinalizado por Braga é maior que o indicado pelo governo, de R$ 18,6 bilhões.\nO texto também projeta um aumento da receita de R$ 31,5 bilhões. \n\nO governo deverá arrecadar mais com a aprovação das duas etapas do ajuste fiscal, que, além de preverem a redução de gastos, incluem o corte de benefícios fiscais e o aumento de tributos.\nEmendas parlamentares\nA maior parte dos R$ 57,4 bilhões de emendas é destinada àquelas com execução obrigatória pelo governo (individuais e estaduais). Cerca de R$ 44,7 bilhões serão destinados a emendas impositivas (de pagamento obrigatório).\nAs emendas impositivas são de dois tipos:\nindividuais (dirigidas a cada senador e deputado): R$ 28,4 bilhões; e\nde bancada (destinadas às bancadas estaduais): R$ 16,2 bilhões.\nHá ainda reserva para o pagamento das emendas de comissão, que não têm execução obrigatória e dependem de liberação do Planalto. \nEssas emendas, normalmente, sofrem mais influência de líderes do Congresso e dos presidentes, atualmente, Hugo Motta (Republicanos-PB), na Câmara, e Davi Alcolumbre (União-AP), no Senado.\nPara deputados, serão R$ 8,5 bilhões em 2027. Já para senadores, R$ 4,2 bilhões.\nBolsa Família, Desenrola 3.0 e promessas de campanha \nO relator atendeu ainda a um pedido do governo Lula para ampliar o orçamento do Bolsa Família e viabilizar o reajuste definido pelo presidente em setembro deste ano. \nPara pagar a correção de 15%, serão necessários mais R$ 16,7 bilhões. Com isso, o total para o benefício pago a família de baixa renda no país vai para R$ 173,3 bilhões.\nO orçamento também prevê R$ 5 bilhões para o Desenrola 3.0, cuja votação foi concluída pelo Congresso na quarta-feira (16). \nO texto também traz recursos para cobrir promessas de campanha do presidente Lula. O Pé-de-Meia Universitário, que ainda precisa ser formalmente criado pelo governo, recebeu R$ 1,75 bilhão. \nAlém disso, foram destinados R$ 10,4 bilhões à ampliação do programa para todos os estudantes do ensino médio da rede pública.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Fri, 18 Dec 2026 01:39:39 -0000"
+    },
+    {
+      "id": "1d242bd2d27a",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
+      "summary": "Pedro França/Agência Senado\nO Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados. A proposta segue para sanção.\nA LDO é a lei que define as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do ano seguinte para o governo federal.\nO texto prevê uma proteção às despesas e ao orçamento das agências reguladoras (como Anvisa e Aneel), da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e da defesa agropecuária, inclusas no projeto pelo relator, senador Eduardo Gomes (PL-TO).\nApós a Comissão Mista de Orçamento (CMO) negar um pedido do PT para proteger de bloqueios o orçamento das universidades e institutos federais, parlamentares retomaram este ponto, durante a votação no plenário do Congresso.\nGomes incluiu no texto que ficarão fora do contingenciamento \"despesas com custeio e investimentos das Instituições Federais de Ensino Superior e das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica\".\nAgora no g1\nEmendas parlamentares\nInicialmente, Gomes também havia proibido o governo de bloquear gastos com emendas de bancada e individuais em 2027 em seu relatório na CMO, recursos bilionários indicados por deputados e senadores no orçamento federal, principalmente para seus redutos eleitorais.  \nNo entanto, recuou depois de críticas do deputado Lindbergh Farias (PT-RJ), e apresentou uma nova versão de seu parecer.\nAinda na linha das emendas, Gomes incluiu em seu texto a obrigação do Poder Executivo divulgar os motivos que impediram o envio de emendas para um determinado local ou projeto. Essa seria uma forma de evitar que o governo federal parasse o pagamento de emendas sem uma justificativa válida.\n\"Deverão ser divulgados, entre outros elementos, a identificação da emenda, de seu autor e do beneficiário indicado, o valor alcançado pelo impedimento, a descrição de seu motivo, o fundamento legal ou normativo invocado e as datas de registro e, quando for o caso, de superação do impedimento, de remanejamento ou de nova indicação\", diz o parecer.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Fri, 18 Dec 2026 01:38:50 -0000"
+    },
+    {
+      "id": "6c8fc22d5457",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
+      "summary": "Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol\nO ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu na noite desta quinta-feira (17) restabelecer a validade da diplomação do senador eleito Deltan Dallagnol (Novo-PR). \nFux determinou que a decisão do ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE) – que havia suspendido os efeitos da etapa que formaliza o resultado das urnas e permite a posse – não se aplique ao parlamentar até a conclusão do julgamento de sua candidatura pelo TSE. A análise do registro de Dallagnol, iniciada nesta quinta, foi suspensa após pedido de vista do ministro André Mendonça.\nA entrega do diploma a Dallagnol, realizada no Tribunal Regional Eleitoral do Paraná (TRE-PR), ocorreu horas depois da sessão do TSE e em meio a um impasse causado por decisões individuais de ministros do STF e da Justiça Eleitoral sobre o tema.  \nForam quatro entendimentos conflitantes sobre o assunto em menos de 48 horas.  \nDeltan Dallagnol ajoelha ao ser diplomado senador do Paraná\nApós a solenidade, o ministro do STF Flávio Dino, relator de uma das decisões sobre o assunto, pediu esclarecimentos do TRE-PR sobre a entrega do documento.\nNa nova decisão desta quinta-feira, Fux também determinou que o tribunal paranaense não precisa atender à ordem de Dino e que a diplomação não pode gerar responsabilização a nenhum dos envolvidos.\nMaioria\nA decisão de Floriano Azevedo Marques havia ocorrido após o TSE formar maioria para negar o registro de candidatura de Dallagnol em sessão realizada na manhã desta quinta. O julgamento, no entanto, foi suspenso após um pedido de vista do ministro André Mendonça.\nQuatro ministros votaram contra a candidatura do ex-procurador: Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. Os votos também foram pela anulação dos votos recebidos por Dallagnol nas eleições de outubro.\nO pedido de vista apresentado por Mendonça permite que um ministro tenha mais tempo para analisar o processo. Com isso, a sessão desta quinta foi encerrada sem uma decisão definitiva sobre a validade da candidatura de Dallagnol.\nSessão do TSE desta quinta-feira (17)\nAntonio Augusto/TSE\nImpasse\nNa quarta (16), o ministro Flávio Dino determinou a suspensão da diplomação. Horas depois, Fux derrubou a decisão do colega e autorizou a realização da cerimônia.\nDeste então, a Primeira Turma do STF aprovou por unanimidade a decisão de Dino – e a decisão foi encaminhada ao TRE paranaense.\nDiante do impasse, o presidente da Suprema Corte, Edson Fachin, pediu que o TSE concluísse a análise da candidatura de Dallagnol.\nNesta quinta, em meio às decisões sobre o assunto, o ministro do STF Gilmar Mendes pediu que Fachin marque uma sessão extraordinária para debater regras que evitem decisões individuais conflitantes.\nO que está em discussão\nA discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.\nNa ocasião, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa ao deixar o Ministério Público Federal (MPF) enquanto respondia a procedimentos internos que poderiam resultar em sua demissão.\nA legislação prevê restrições à candidatura de integrantes do Ministério Público que deixam o cargo para escapar de punições.\nApesar dessa decisão, Dallagnol voltou a disputar uma eleição em 2026, desta vez para o Senado pelo Paraná. O Tribunal Regional Eleitoral do Paraná (TRE-PR) autorizou sua candidatura por quatro votos a três.\nEx-procurador Deltan Dallagnol em foto de 2019\nFELIPE RAU/ESTADÃO\nAdversários do ex-procurador recorreram ao TSE, argumentando que a decisão de 2023 ainda impediria sua candidatura.\nDurante o julgamento desta quinta, a defesa sustentou que a situação de elegibilidade deve ser reavaliada a cada eleição e que fatos posteriores à decisão de 2023 precisam ser considerados.\nA advogada Maria Cláudia Bucchianeri afirmou que procedimentos administrativos que pesaram contra Dallagnol tiveram desfechos favoráveis ao ex-procurador, incluindo arquivamentos e reconhecimento de ausência de elementos para responsabilização.\nSegundo a defesa, esses acontecimentos afastariam os fundamentos que levaram à perda do mandato em 2023.",
+      "tags": [
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "Folha de São Paulo",
+        "Poder360"
+      ],
+      "score": 77,
+      "publishedRaw": "Thu, 17 Dec 2026 23:55:06 -0000"
+    },
+    {
+      "id": "67c71d39d8a2",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
+      "summary": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nO Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas parlamentares definidas pelo Congresso Nacional.\nEm setembro de 2026, a Câmara dos Deputados e o Senado Federal aprovaram um projeto de lei para permitir o financiamento do Redata, programa do governo para facilitar a implementação de datacenters no Brasil, que incluia também no texto um jabuti relacionado às emendas.\n🔎Jabuti é um termo utilizado no processo legislativo para designar trecho incluído em um projeto de lei que não diz respeito ao tema inicial do texto.\nAgora no g1\nMudança atinge cidades com quase 80 milhões\nOriginalmente, a Lei de Responsabilidade Fiscal (LRF) estipula que, para receber transferências de fundos e emendas, os municípios brasileiros precisam seguir algumas regras fiscais.\nUma delas é estar em dia com suas contas e ter realizado a prestação de contas transparente de recursos recebidos anteriormente.\nNo entanto, o jabuti aprovado pela Câmara retira essa regra para todas as cidades com menos de 65 mil habitantes. Segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE), cerca de 91% dos municípios brasileiros, ou seja, 5.042 dos 5.571 podem ser beneficiados.\nAo todo, 73,9 milhões de pessoas vivem nessas cidades com menos de 65 mil habitantes. Em alguns estados, como Rondônia e o Acre, menos de 5 municípios fogem dessa regra, em sua maioria, as capitais.\nÀ época, o jabuti foi incluído no projeto pelo relator, deputado Isnaldo Bulhões (MDB-AL).\n\"Aqueles municípios que são os menores do país, em todos os recantos, de Sul a Norte, de Norte a Nordeste, devem ter tratamento especial, porque cada vez mais eles querem aperfeiçoar, buscar capacidade técnica, para cumprir esse tipo de exigência, que, às vezes, os leva, por falta de adimplência, em motivos simples, a não estarem aptos a receber alguns recursos\", disse o deputado.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Thu, 17 Dec 2026 22:24:10 -0000"
+    },
+    {
+      "id": "10f9a9f7f861",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
+      "summary": "senador Eduardo Braga (MDB-AM).\nTon Molina/Agência Senado\nA Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares e recursos sob influência de parlamentares. O relator também ampliou recursos para os programas sociais a pedido do governo.\nA Lei Orçamentária Anual (LOA) segue agora para análise do Congresso Nacional, em sessão conjunta de deputados e senadores. A expectativa é de aprovar o tema ainda nesta quinta-feira (17).\nO texto atualizado do Orçamento, feito pelo relator, senador Eduardo Braga (MDB-AM), aumentou em 12,6% o valor de emendas parlamentares, comparado com 2026. Serão R$ 68,7 bilhões.\n🔎 Emendas parlamentares são recursos reservados no Orçamento que são executados conforme indicações de deputados e senadores.\nOs parlamentares terão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar. Além dos valores nessas modalidades, os deputados e senadores ainda poderão negociar indicações de verbas totalizando R$ 11,3 bilhões do Orçamento.\nEssa manobra se tornou comum nos últimos anos como uma forma dos parlamentares não aumentarem as emendas acima dos limites legais, mas também não perderem influência no Orçamento.\nO corte de emendas aprovado no ajuste fiscal não limita o aumento dos valores na definição do Orçamento. \n\nA regra aprovada pelos parlamentares é de que em anos nos quais a dívida pública crescer, o valor total das emendas – seja ele qual for definido no orçamento - terá um corte no pagamento de 10%. \nProgramas sociais\nAlém das emendas, Braga também fez alterações no texto em relação aos programas sociais mantidos pelo Estado brasileiro. Atendendo a pedidos do governo Lula (PT), o senador incluiu um reforço no orçamento do Bolsa Família para atender o reajuste definido pelo presidente em setembro deste ano.  \nPara pagar o reajuste de 15%, serão necessários mais R$ 16,7 bilhões. Com isso, o total para o benefício pago a família de baixa renda no país vai para R$ 173,3 bilhões.\nO texto também prevê também verbas próprias para os seguintes programas:\nFinanciamento de programa habitacional (como Minha Casa, Minha Vida): R$ 51,2 bilhões;\nDesenrola 3.0: R$ 5 bilhões; e \nPé-de-Meia Universitário (ainda será criado): R$ 1,75 bilhões.\nPor outro lado, o governo pediu a redução da despesa previdenciária em R$ 5,3 bilhões, com a reestimativa dos gastos e com a revisão de benefícios por incapacidades temporárias. \nOutros R$ 2,8 bilhões também foram retirados das despesas com o Benefício de Prestação Continuada, seguindo a estimativa das reavaliações de deficiência no próximo ano. \nInvestimentos e direitos básicos\nPara as áreas de saúde e educação, o governo federal segue regras para investimentos mínimos, são os chamados pisos constitucionais. \n\nOs valores atualizados são:\nEducação: R$ 213,6 bilhões; e \nSaúde: R$ 282,7 bilhões.\nPara a Saúde, o investimento federal precisa ser de 15% da receita líquida corrente estimada para o próximo ano. Para educação, ao menos 18% da receita de impostos.\nO Orçamento de 2027 prevê ainda um piso de investimentos de R$ 88,7 bilhões, com a previsão do PIB (Produto Interno Bruto) chegando a R$ 14,7 trilhões.\nMeta das contas públicas\nSegundo o parecer de Braga, as contas públicas terão um saldo positivo de R$ 43,3 bilhões, ou seja, um superávit. O resultado deve ser alcançado pelo aumento da receita do governo federal.\nO superávit indicado por Braga fica acima da meta inicial colocada pelo governo, de R$ 18,6 bilhões. \nSe a meta fiscal e a estimativa de saldo positivo em 2027 forem cumpridas, ou seja, se a diferença entre o que se pretende arrecadar e gastar for positiva, será o primeiro resultado no azul desde 2022, último ano do governo Jair Bolsonaro.\nO aumento da receita prevista foi de R$ 31,5 bilhões. O governo deve arrecadar mais depois das duas etapas de ajuste fiscal, com corte de benefícios fiscais e tributários e nos gastos gerais da máquina pública, com exceção de saúde e educação.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Thu, 17 Dec 2026 18:10:31 -0000"
+    },
+    {
+      "id": "41e69b3525b0",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fachin pede fim de guerra de decisões sobre Deltan e cobra conclusão de julgamento no TSE",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-pede-fim-de-guerra-de-decisoes-sobre-deltan-e-cobra-fim-de-julgamento-no-tse.shtml",
+      "summary": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin, pediu nesta sexta-feira (18) aos ministros da corte que se abstenham de tomar decisões individuais a respeito da candidatura de Deltan Dallagnol (Novo-PR) para o Senado.\nLeia mais (12/18/2026 - 08h48)",
+      "tags": [
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 77,
+      "publishedRaw": "18 Dec 2026 08:48:00 -0300"
+    },
+    {
+      "id": "c7b54708112c",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fux derruba decisão de ministro do TSE que suspendia diplomação de Dallagnol",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-derruba-decisao-de-ministro-do-tse-que-suspendia-diplomacao-de-dallagnol/",
+      "summary": "",
+      "tags": [
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 77,
+      "publishedRaw": "Fri, 18 Dec 2026 00:11:21 +0000"
+    },
+    {
+      "id": "3b351de27ddf",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol/",
+      "summary": "",
+      "tags": [
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 77,
+      "publishedRaw": "Thu, 17 Dec 2026 21:26:47 +0000"
+    },
+    {
+      "id": "7b455e66d75b",
+      "source": "G1 - Economia",
+      "tipo": "mainstream",
+      "category": "Economia",
+      "title": "Congresso dos EUA aprova proibição da importação de carros chineses",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/18/congresso-dos-eua-aprova-proibicao-da-importacao-de-automoveis-chineses-china-protesta.ghtml",
+      "summary": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP)\nMarcel Scinocca/g1\nA Câmara dos Representantes dos Estados Unidos aprovou na quinta-feira (17) um projeto de lei para proibir a importação de automóveis chineses, com amplo apoio dos democratas e republicanos. O texto, que já passou pelo Senado, foi encaminhado para a sanção do presidente Donald Trump. \n🗒️Tem alguma sugestão de reportagem? Envie para o g1 \nO projeto prevê proibir por pelo menos 15 anos a importação, a fabricação e a venda de veículos ligados à China e de tecnologias automotivas relacionadas ao país.\nOs defensores da proposta argumentam que os subsídios do governo chinês dificultam a competição das montadoras americanas com as chinesas. Toyota, GM e Volkswagen, por exemplo, estão entre as empresas que pressionaram pelo banimento.\nAgora no g1\nA deputada democrata Debbie Dingell, de Michigan, celebrou o que chamou de \"dia histórico\" para os trabalhadores do setor. O estado é um dos principais polos da indústria automobilística dos Estados Unidos.\nJá o governo chinês protestou contra a medida. \n\"A China pede aos Estados Unidos que respeitem os princípios da economia de mercado\" e parem de \"politizar ou usar como arma as questões comerciais\", disse Guo Jiakun, porta-voz do Ministério das Relações Exteriores da China, em entrevista coletiva.\nO projeto de lei superou a oposição inicial do senador republicano Rand Paul após uma revisão das regras de isenção. A partir de 2030, montadoras com até 20% de participação de entidades chinesas poderão se beneficiar da isenção. Antes da alteração, o limite previsto era de 15%, informou a agência de notícias Associated Press.\nA mudança beneficia a Mercedes-Benz, na qual investidores chineses têm cerca de 20% do capital.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Mundo",
+        "G1 - Política"
+      ],
+      "score": 72,
+      "publishedRaw": "Fri, 18 Dec 2026 09:40:23 -0000"
+    },
+    {
+      "id": "0915cea43f30",
+      "source": "G1 - Mundo",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/analise-oposicao-a-trump-apos-veto-a-documentos-do-caso-epstein-e-previa-do-que-ele-enfrentara-no-congresso.ghtml",
+      "summary": "Donald Trump\nGetty Images via BBC\nDonald Trump acaba de ter uma amostra do que será conviver com um Congresso dominado pela oposição. \nDurante quase dois anos, os republicanos na Câmara dos Representantes e no Senado trabalharam arduamente para promover a agenda política do presidente dos EUA — cortando impostos, aumentando drasticamente o financiamento para a fiscalização da imigração e aprovando seus indicados para o governo e para o Judiciário.\nOs correligionários conservadores de Trump também demonstravam uma postura branda em relação à supervisão legislativa. Quando funcionários do governo prestavam depoimento perante comissões do Congresso, geralmente podiam contar com uma recepção amigável da maioria republicana.\nTudo isso desmoronou na quinta-feira (18).\nEm depoimento perante o Comitê Bancário do Senado, o secretário de Comércio, Howard Lutnick — um dos amigos e aliados mais próximos de Trump — foi questionado por democratas e republicanos sobre sua gestão das exportações americanas de chips de computador avançados.\n\"Acho, Sr. Secretário, que o senhor está prejudicando seriamente o presidente dos Estados Unidos e, principalmente, o seu país\", disse o senador republicano John Kennedy, da Louisiana, a Lutnick.\nQuando o secretário de Comércio afirmou que outros funcionários do governo Trump eram responsáveis por definir a política dos EUA sobre exportações de chips, o senador Tim Scott, da Carolina do Sul, principal republicano na comissão, disse que também os convocaria para depor.\nCongresso dos EUA derruba veto de Trump para divulgação de arquivos do caso Epstein\nQuase ao mesmo tempo em que Lutnick trocava farpas com os senadores, republicanos e democratas se uniam de forma histórica para derrubar um veto presidencial, no final da noite, a um projeto de lei que obrigava as autoridades a divulgar mais arquivos governamentais relacionados ao falecido criminoso sexual condenado Jeffrey Epstein.\nNa Câmara dos Representantes, todos os republicanos, com exceção de quatro, juntaram-se a todos os democratas para revogar o veto de Trump. \nNo Senado, a votação foi de 98 votos contra 1. Ambas as casas superaram facilmente a maioria de dois terços exigida pela Constituição dos EUA, estabelecendo um novo recorde em termos de magnitude e rapidez para tais reversões.\nApós a derrubada do seu veto, Trump disse que \"não tem nada a esconder\" e argumentou que o projeto de lei colocava em risco a privacidade das vítimas de Epstein e exporia autoridades dos EUA à possibilidade de um \"ataque\" jurídico.\nEle classificou a derrubada do veto como \"nada surpreendente\", enquanto seu advogado, Todd Blanche, indicou que medidas judiciais poderiam ser adotadas para impedir a sua implementação.\nFalando pouco antes da votação na Câmara, a republicana Nancy Mace chamou o veto de Trump de \"covarde\" e disse que os parlamentares estavam lá para lutar em nome das vítimas de Epstein e para \"derrubar esse veto\".\n\"Se isso tivesse acontecido com um dos filhos do presidente, sua filha Ivanka, o presidente estaria incendiando o prédio do Departamento de Justiça\", disse ela. \"Acho que ele está recebendo conselhos muito ruins, de pessoas muito ruins.\"\nNancy Mace, republicana da Carolina do Sul (à esquerda), e o deputado Brian Fitzpatrick, republicano da Pensilvânia, durante coletiva de imprensa sobre os arquivos do caso Epstein\nGetty Images via BBC\nO democrata Jamie Raskin acusou o presidente de estar \"do lado da imunidade e da impunidade\". Ele liderará as investigações do partido sobre o governo Trump no próximo ano e afirma que o Departamento de Justiça está retendo 3 milhões de arquivos relacionados a Epstein.\nÀ primeira vista, é difícil entender por que, pelo menos do ponto de vista político, Trump se expôs a uma repreensão tão drástica. Parece inevitável que isso levante questões sobre as motivações do presidente, ainda que apenas pela natureza repentina de sua decisão.\nQuestionado sobre o motivo pelo qual acreditava que Trump havia vetado o projeto de lei, o senador democrata Mark Warner disse à BBC: \"Por que ele vetaria isso, a menos que tenha um medo real do que esses arquivos contêm?\"\nFaltando dois anos para o fim de seu segundo mandato, e logo após uma derrota acachapante nas eleições de meio de mandato de novembro, este já era um momento em que a autoridade política de Trump certamente começaria a diminuir. \nSeu veto ao projeto sobre os arquivos de Epstein e a reação do Congresso a ele podem deixar em forte evidência a mudança no equilíbrio de poder em Washington.\nA opinião pública, incluindo muitos apoiadores de Trump, tem defendido a divulgação de novas informações relacionadas a Epstein e indica em pesquisas que acredita que a história completa dos crimes sexuais do financista e seu subsequente suicídio enquanto estava sob custódia federal ainda não veio à tona.\nO veto do presidente apenas adiou brevemente o inevitável, ao mesmo tempo que colocou Trump contra a opinião pública, alienou membros do seu próprio partido e deu aos democratas ainda mais motivação para se aprofundarem na controvérsia quando assumirem o poder em janeiro.\nMas quinta-feira não foi a primeira vez que Trump enfrentou oposição no Congresso. Ele tentou bloquear um projeto de lei para a liberação de outros arquivos do caso Epstein em 2025, antes de finalmente sancioná-lo. \nE, no início deste mês, Jensen Huang, o chefe da fabricante de chips de IA Nvidia, enfrentou um interrogatório bipartidário no Senado, apesar de ter o apoio irrestrito de Trump.\nEsses casos, no entanto, eram grandes exceções. Mas com os democratas assumindo o controle do Congresso em janeiro, esses impasses foram apenas uma amostra do que está por vir.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 72,
+      "publishedRaw": "Fri, 18 Dec 2026 12:01:22 -0000"
+    },
+    {
       "id": "767dc2a65552",
       "source": "G1 - Mundo",
       "tipo": "mainstream",
@@ -424,12 +527,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Economia",
+        "G1 - Política"
       ],
-      "score": 78,
+      "score": 72,
       "publishedRaw": "Thu, 17 Dec 2026 20:09:00 -0000"
     },
     {
@@ -445,144 +546,30 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Economia",
+        "G1 - Política"
       ],
-      "score": 78,
+      "score": 72,
       "publishedRaw": "Thu, 17 Dec 2026 18:23:21 -0000"
     },
     {
-      "id": "f2f471a233fe",
+      "id": "ed850bea2ef7",
       "source": "BBC Brasil",
       "tipo": "mainstream",
       "category": "Internacional",
-      "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Na Câmara dos Representantes, foram 415 votos a 5 para derrubar o veto de Trump ao projeto de lei que amplia acesso de vítimas e Estados aos arquivos de Epstein. No Senado, o placar foi 98 a 1.",
+      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
+      "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "CNN Brasil",
-        "Estadão",
+        "G1 - Economia",
         "G1 - Mundo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 78,
-      "publishedRaw": "Thu, 17 Dec 2026 20:43:26 GMT"
-    },
-    {
-      "id": "36bb80463cd8",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml",
-      "summary": "TSE suspende diplomação de Deltan Dallagnol como senador no Paraná\nO Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito Deltan Dallagnol (NOVO-PR) nesta quinta-feira (17), após o plenário da Corte Eleitoral formar maioria para rejeitar a candidatura do político.\nA decisão é do ministro Floriano de Azevedo Marques, atendendo a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. O senador foi diplomado pelo Tribunal Regional Eleitoral do estado (TRE-PR) em solenidade na tarde desta quinta.\nO ministro decidiu \"suspender os efeitos da diplomação de Deltan Martinazzo Dallagnol e de seus suplentes no cargo de Senador pelo Paraná, obstando as respectivas posses, até a conclusão do julgamento do presente recurso ordinário por esta Corte Superior.\"\nO julgamento do tema acabou suspenso por um pedido de vista do ministro André Mendonça. No entanto, um recurso apresentado à Corte foi acolhido e suspendeu a diplomação. \nDeltan Dallagnol ajoelha ao ser diplomado senador do Paraná\nQuatro ministros votaram contra a candidatura do ex-procurador: Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. Os votos também foram pela anulação dos votos recebidos por Dallagnol nas eleições de outubro.\nO pedido de vista apresentado por Mendonça permite que um ministro tenha mais tempo para analisar o processo. Com isso, a sessão desta quinta foi encerrada sem uma decisão definitiva sobre a validade da candidatura de Dallagnol. \nImpasse\nNa quarta (16), o ministro Flávio Dino determinou a suspensão da diplomação. Horas depois, Luiz Fux derrubou a decisão do colega e autorizou a realização da cerimônia.\nNa Primeira Turma do STF, já há maioria de votos para manter a decisão de Dino, mas o julgamento ainda não foi concluído.\nDiante do impasse, o presidente do STF, Edson Fachin, pediu que o TSE concluísse a análise da candidatura de Dallagnol.\nEx-procurador Deltan Dallagnol em foto de 2019\nFELIPE RAU/ESTADÃO\nNo início da sessão, o presidente do TSE, Kassio Nunes Marques, também se manifestou sobre as críticas à atuação da Corte após as decisões conflitantes no Supremo.\n\"Antes de indagar os senhores advogados, faço apenas um esclarecimento diante de algumas notícias que saíram de que a postura do TSE teria provocado algum tipo de guerra de liminares\", afirmou Nunes Marques.\n\"Na realidade, a postura do TSE é uma postura de pacificação e de respeito não só a toda a Justiça eleitoral, mas à sociedade brasileira, especialmente ao eleitor brasileiro\", concluiu.\nO que está em discussão\nA discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.\nNa ocasião, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa ao deixar o Ministério Público Federal (MPF) enquanto respondia a procedimentos internos que poderiam resultar em sua demissão.\nA legislação prevê restrições à candidatura de integrantes do Ministério Público que deixam o cargo para escapar de punições.\nApesar dessa decisão, Dallagnol voltou a disputar uma eleição em 2026, desta vez para o Senado pelo Paraná. O Tribunal Regional Eleitoral do Paraná (TRE-PR) autorizou sua candidatura por quatro votos a três.\nAdversários do ex-procurador recorreram ao TSE, argumentando que a decisão de 2023 ainda impediria sua candidatura.\nDurante o julgamento desta quinta, a defesa sustentou que a situação de elegibilidade deve ser reavaliada a cada eleição e que fatos posteriores à decisão de 2023 precisam ser considerados.\nA advogada Maria Cláudia Bucchianeri afirmou que procedimentos administrativos que pesaram contra Dallagnol tiveram desfechos favoráveis ao ex-procurador, incluindo arquivamentos e reconhecimento de ausência de elementos para responsabilização.\nSegundo a defesa, esses acontecimentos afastariam os fundamentos que levaram à perda do mandato em 2023.",
-      "tags": [
-        "candidatura",
-        "TSE"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão"
-      ],
-      "score": 74,
-      "publishedRaw": "Thu, 17 Dec 2026 21:13:20 -0000"
-    },
-    {
-      "id": "c79981904a97",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
-      "summary": "O Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para negar o registro de candidatura de Deltan Dallagnol (Novo-PR), eleito senador pelo Paraná. O julgamento, no entanto, foi suspenso após um pedido de vista do ministro André Mendonça.\nQuatro ministros votaram contra a candidatura do ex-procurador: Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. Os votos também foram pela anulação dos votos recebidos por Dallagnol nas eleições de outubro.\nO ministro Dias Toffoli não apresentou voto, mas antecipou que acompanha o entendimento de Floriano de Azevedo Marques. Com isso, o placar permaneceu em 4 a 0.\nO pedido de vista permite que um ministro tenha mais tempo para analisar o processo. Com isso, a sessão desta quinta foi encerrada sem uma decisão definitiva sobre a validade da candidatura de Dallagnol (leia mais abaixo).\nTSE julga registro de candidatura de Deltan Dallagnol\nAo justificar o pedido de vista, Mendonça afirmou que o caso é complexo e que não teve tempo suficiente para estudar o processo, incluído na pauta na quarta (16). O ministro destacou que o voto do relator tem 111 páginas e disse que a situação do julgamento é \"muito atípica\".\nO Tribunal Regional Eleitoral do Paraná (TRE-PR) confirmou a diplomação de Dallagnol, marcada para esta quinta-feira (17), apesar das decisões conflitantes no Supremo Tribunal Federal (STF).\nNa quarta (16), o ministro Flávio Dino determinou a suspensão da diplomação. Horas depois, Luiz Fux derrubou a decisão do colega e autorizou a realização da cerimônia.\nNa Primeira Turma do STF, já há maioria de votos para manter a decisão de Dino, mas o julgamento ainda não foi concluído.\nA confirmação da diplomação, no entanto, não encerra a disputa judicial. Mesmo que seja diplomado, Dallagnol ainda poderá ter o registro de candidatura negado e o diploma anulado caso o TSE conclua o julgamento contra ele.\nDiante do impasse, o presidente do STF, Edson Fachin, pediu que o TSE concluísse a análise da candidatura de Dallagnol.\nNo início da sessão, o presidente do TSE, Kassio Nunes Marques, também se manifestou sobre as críticas à atuação da Corte após as decisões conflitantes no Supremo.\n\"Antes de indagar os senhores advogados, faço apenas um esclarecimento diante de algumas notícias que saíram de que a postura do TSE teria provocado algum tipo de guerra de liminares\", afirmou Nunes Marques.\n\"Na realidade, a postura do TSE é uma postura de pacificação e de respeito não só a toda a Justiça eleitoral, mas à sociedade brasileira, especialmente ao eleitor brasileiro\", concluiu.\nCaso de Deltan Dallagnol é marcado por decisões judiciais\nFoto: Pablo Valadares/ Câmara dos Deputados\nO que está em discussão\nA discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.\nNa ocasião, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa ao deixar o Ministério Público Federal (MPF) enquanto respondia a procedimentos internos que poderiam resultar em sua demissão.\nA legislação prevê restrições à candidatura de integrantes do Ministério Público que deixam o cargo para escapar de punições.\nApesar dessa decisão, Dallagnol voltou a disputar uma eleição em 2026, desta vez para o Senado pelo Paraná. O Tribunal Regional Eleitoral do Paraná (TRE-PR) autorizou sua candidatura por quatro votos a três.\nAdversários do ex-procurador recorreram ao TSE, argumentando que a decisão de 2023 ainda impediria sua candidatura.\nDurante o julgamento desta quinta, a defesa sustentou que a situação de elegibilidade deve ser reavaliada a cada eleição e que fatos posteriores à decisão de 2023 precisam ser considerados.\nA advogada Maria Cláudia Bucchianeri afirmou que procedimentos administrativos que pesaram contra Dallagnol tiveram desfechos favoráveis ao ex-procurador, incluindo arquivamentos e reconhecimento de ausência de elementos para responsabilização.\nSegundo a defesa, esses acontecimentos afastariam os fundamentos que levaram à perda do mandato em 2023.\nO relator, Floriano de Azevedo Marques, rejeitou esse argumento. Segundo ele, a decisão de 2023 considerou que Dallagnol cometeu fraude à Lei da Ficha Limpa ao deixar o Ministério Público para evitar possíveis punições, independentemente do resultado dos procedimentos administrativos.\nFloriano afirmou ainda que não houve mudança nos fatos ou na legislação que justificasse uma decisão diferente. Para o ministro, a Justiça Eleitoral não pode adotar entendimentos contraditórios sobre o mesmo candidato e os mesmos fatos.\nO que acontece agora?\nCom o pedido de vista de André Mendonça, o julgamento fica interrompido até que o ministro devolva o processo para análise.\nA decisão definitiva do TSE é importante porque Dallagnol foi eleito senador pelo Paraná com mais de 2,9 milhões de votos.\nCaso o tribunal conclua que ele estava inelegível, o registro da candidatura poderá ser negado e os votos recebidos pela chapa poderão ser anulados. Nesse cenário, o Paraná poderá ter uma nova eleição para o Senado.\nPor outro lado, se o TSE validar o registro, Dallagnol poderá manter a vaga conquistada nas urnas.",
-      "tags": [
-        "candidatura",
-        "TSE"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão"
-      ],
-      "score": 74,
-      "publishedRaw": "Thu, 17 Dec 2026 16:08:48 -0000"
-    },
-    {
-      "id": "6c8fc22d5457",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
-      "summary": "Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol\nO ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu na noite desta quinta-feira (17) restabelecer a validade da diplomação do senador eleito Deltan Dallagnol (Novo-PR). \nFux determinou que a decisão do ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE) – que havia suspendido os efeitos da etapa que formaliza o resultado das urnas e permite a posse – não se aplique ao parlamentar até a conclusão do julgamento de sua candidatura pelo TSE. A análise do registro de Dallagnol, iniciada nesta quinta, foi suspensa após pedido de vista do ministro André Mendonça.\nA entrega do diploma a Dallagnol, realizada no Tribunal Regional Eleitoral do Paraná (TRE-PR), ocorreu horas depois da sessão do TSE e em meio a um impasse causado por decisões individuais de ministros do STF e da Justiça Eleitoral sobre o tema.  \nForam quatro entendimentos conflitantes sobre o assunto em menos de 48 horas.  \nDeltan Dallagnol ajoelha ao ser diplomado senador do Paraná\nApós a solenidade, o ministro do STF Flávio Dino, relator de uma das decisões sobre o assunto, pediu esclarecimentos do TRE-PR sobre a entrega do documento.\nNa nova decisão desta quinta-feira, Fux também determinou que o tribunal paranaense não precisa atender à ordem de Dino e que a diplomação não pode gerar responsabilização a nenhum dos envolvidos.\nMaioria\nA decisão de Floriano Azevedo Marques havia ocorrido após o TSE formar maioria para negar o registro de candidatura de Dallagnol em sessão realizada na manhã desta quinta. O julgamento, no entanto, foi suspenso após um pedido de vista do ministro André Mendonça.\nQuatro ministros votaram contra a candidatura do ex-procurador: Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva. Os votos também foram pela anulação dos votos recebidos por Dallagnol nas eleições de outubro.\nO pedido de vista apresentado por Mendonça permite que um ministro tenha mais tempo para analisar o processo. Com isso, a sessão desta quinta foi encerrada sem uma decisão definitiva sobre a validade da candidatura de Dallagnol.\nSessão do TSE desta quinta-feira (17)\nAntonio Augusto/TSE\nImpasse\nNa quarta (16), o ministro Flávio Dino determinou a suspensão da diplomação. Horas depois, Fux derrubou a decisão do colega e autorizou a realização da cerimônia.\nDeste então, a Primeira Turma do STF aprovou por unanimidade a decisão de Dino – e a decisão foi encaminhada ao TRE paranaense.\nDiante do impasse, o presidente da Suprema Corte, Edson Fachin, pediu que o TSE concluísse a análise da candidatura de Dallagnol.\nNesta quinta, em meio às decisões sobre o assunto, o ministro do STF Gilmar Mendes pediu que Fachin marque uma sessão extraordinária para debater regras que evitem decisões individuais conflitantes.\nO que está em discussão\nA discussão sobre a candidatura de Deltan Dallagnol começou nas eleições de 2022. Em 2023, o TSE cassou o registro do ex-procurador, o que levou à perda de seu mandato de deputado federal.\nNa ocasião, os ministros entenderam que Dallagnol havia cometido fraude à Lei da Ficha Limpa ao deixar o Ministério Público Federal (MPF) enquanto respondia a procedimentos internos que poderiam resultar em sua demissão.\nA legislação prevê restrições à candidatura de integrantes do Ministério Público que deixam o cargo para escapar de punições.\nApesar dessa decisão, Dallagnol voltou a disputar uma eleição em 2026, desta vez para o Senado pelo Paraná. O Tribunal Regional Eleitoral do Paraná (TRE-PR) autorizou sua candidatura por quatro votos a três.\nEx-procurador Deltan Dallagnol em foto de 2019\nFELIPE RAU/ESTADÃO\nAdversários do ex-procurador recorreram ao TSE, argumentando que a decisão de 2023 ainda impediria sua candidatura.\nDurante o julgamento desta quinta, a defesa sustentou que a situação de elegibilidade deve ser reavaliada a cada eleição e que fatos posteriores à decisão de 2023 precisam ser considerados.\nA advogada Maria Cláudia Bucchianeri afirmou que procedimentos administrativos que pesaram contra Dallagnol tiveram desfechos favoráveis ao ex-procurador, incluindo arquivamentos e reconhecimento de ausência de elementos para responsabilização.\nSegundo a defesa, esses acontecimentos afastariam os fundamentos que levaram à perda do mandato em 2023.",
-      "tags": [
-        "TSE"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão"
-      ],
-      "score": 73,
-      "publishedRaw": "Thu, 17 Dec 2026 23:55:06 -0000"
-    },
-    {
-      "id": "1280ad5c71db",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Fux suspende decisão de ministro do TSE e restabelece diplomação de Deltan",
-      "link": "https://www.cnnbrasil.com.br/politica/fux-suspende-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/",
-      "summary": "Ministro do STF alega que relator do caso na Corte Eleitoral não poderia suspender efeitos do diploma antes da conclusão do julgamento sobre a candidatura do senador eleito",
-      "tags": [
-        "TSE"
-      ],
-      "crossOutlets": [
-        "Estadão",
         "G1 - Política"
       ],
-      "score": 73,
-      "publishedRaw": "Fri, 18 Dec 2026 00:05:05 +0000"
-    },
-    {
-      "id": "c7b54708112c",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Fux derruba decisão de ministro do TSE que suspendia diplomação de Dallagnol",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-derruba-decisao-de-ministro-do-tse-que-suspendia-diplomacao-de-dallagnol/",
-      "summary": "",
-      "tags": [
-        "TSE"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "G1 - Política"
-      ],
-      "score": 73,
-      "publishedRaw": "Fri, 18 Dec 2026 00:11:21 +0000"
-    },
-    {
-      "id": "3b351de27ddf",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol/",
-      "summary": "",
-      "tags": [
-        "TSE"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "G1 - Política"
-      ],
-      "score": 73,
-      "publishedRaw": "Thu, 17 Dec 2026 21:26:47 +0000"
+      "score": 72,
+      "publishedRaw": "Fri, 18 Dec 2026 11:25:23 GMT"
     },
     {
       "id": "a85d0eb72ce0",
@@ -600,19 +587,22 @@
       "publishedRaw": "Thu, 17 Dec 2026 21:48:04 +0000"
     },
     {
-      "id": "36f791c87099",
-      "source": "CNN Brasil",
+      "id": "7b455e66d75b",
+      "source": "G1 - Mundo",
       "tipo": "mainstream",
-      "category": "Política",
-      "title": "Taxas de cartórios no ES podem triplicar após decisão da Assembleia",
-      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/es/taxas-de-cartorios-no-es-podem-triplicar-apos-decisao-da-assembleia/",
-      "summary": "Dez entidades empresariais e civis se mobilizam para manter veto de governador a projeto de lei que reajusta valores de serviços",
+      "category": "Internacional",
+      "title": "Congresso dos EUA aprova proibição da importação de carros chineses",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/18/congresso-dos-eua-aprova-proibicao-da-importacao-de-automoveis-chineses-china-protesta.ghtml",
+      "summary": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP)\nMarcel Scinocca/g1\nA Câmara dos Representantes dos Estados Unidos aprovou na quinta-feira (17) um projeto de lei para proibir a importação de automóveis chineses, com amplo apoio dos democratas e republicanos. O texto, que já passou pelo Senado, foi encaminhado para a sanção do presidente Donald Trump. \n🗒️Tem alguma sugestão de reportagem? Envie para o g1 \nO projeto prevê proibir por pelo menos 15 anos a importação, a fabricação e a venda de veículos ligados à China e de tecnologias automotivas relacionadas ao país.\nOs defensores da proposta argumentam que os subsídios do governo chinês dificultam a competição das montadoras americanas com as chinesas. Toyota, GM e Volkswagen, por exemplo, estão entre as empresas que pressionaram pelo banimento.\nAgora no g1\nA deputada democrata Debbie Dingell, de Michigan, celebrou o que chamou de \"dia histórico\" para os trabalhadores do setor. O estado é um dos principais polos da indústria automobilística dos Estados Unidos.\nJá o governo chinês protestou contra a medida. \n\"A China pede aos Estados Unidos que respeitem os princípios da economia de mercado\" e parem de \"politizar ou usar como arma as questões comerciais\", disse Guo Jiakun, porta-voz do Ministério das Relações Exteriores da China, em entrevista coletiva.\nO projeto de lei superou a oposição inicial do senador republicano Rand Paul após uma revisão das regras de isenção. A partir de 2030, montadoras com até 20% de participação de entidades chinesas poderão se beneficiar da isenção. Antes da alteração, o limite previsto era de 15%, informou a agência de notícias Associated Press.\nA mudança beneficia a Mercedes-Benz, na qual investidores chineses têm cerca de 20% do capital.",
       "tags": [
-        "MBL"
+        "Congresso"
       ],
-      "crossOutlets": [],
-      "score": 58,
-      "publishedRaw": "Fri, 18 Dec 2026 00:18:19 +0000"
+      "crossOutlets": [
+        "BBC Brasil",
+        "G1 - Política"
+      ],
+      "score": 68,
+      "publishedRaw": "Fri, 18 Dec 2026 09:40:23 -0000"
     }
   ]
 }
