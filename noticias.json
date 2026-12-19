@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:15:39.697782+00:00",
+  "generated_at": "2026-12-19T21:36:52.584378+00:00",
   "items": [
     {
       "id": "f94572594226",
@@ -16,7 +16,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Poder360"
+        "Folha de São Paulo"
       ],
       "score": 89,
       "publishedRaw": "Fri, 18 Dec 2026 13:58:15 -0000"
@@ -36,30 +36,50 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Poder360"
+        "Folha de São Paulo"
       ],
       "score": 89,
       "publishedRaw": "Fri, 18 Dec 2026 13:25:49 -0000"
     },
     {
-      "id": "17ef300158f8",
+      "id": "216ed2a7317c",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+      "summary": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), revisou mais 40 penas, referentes às mudanças da Lei da Dosimetria, impostas aos condenados do 8 de Janeiro por crimes contra o Estado democrático de Direito. Com isso, até o momento foram 107 casos reanalisados.\nLeia mais (12/19/2026 - 15h53)",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 89,
+      "publishedRaw": "19 Dec 2026 15:53:00 -0300"
+    },
+    {
+      "id": "efd362b706ed",
       "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
-      "link": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
-      "summary": "Com a condenação, Eduardo Tagliaferro, que está na Itália, passa a ser considerado foragido; ele foi assessor de Alexandre de Moraes no Tribunal Superior Eleitoral",
+      "title": "TRE-PR diz que diplomou Deltan antes de receber comunicado sobre decisão da Primeira Turma do STF",
+      "link": "https://www.cnnbrasil.com.br/politica/tre-pr-diz-que-diplomou-deltan-antes-de-receber-comunicado-sobre-decisao-da-primeira-turma-do-stf/",
+      "summary": "Em resposta ao ministro Flávio Dino, presidente do tribunal eleitoral afirmou que a cerimônia já estava em andamento quando recebeu a comunicação do Supremo e que cumpriu determinação de Luiz Fux",
       "tags": [
         "STF"
       ],
       "crossOutlets": [
         "BBC Brasil",
         "Estadão",
-        "G1 - Política",
-        "Poder360"
+        "Folha de São Paulo",
+        "G1 - Política"
       ],
       "score": 89,
-      "publishedRaw": "Sat, 19 Dec 2026 16:27:00 +0000"
+      "publishedRaw": "Sat, 19 Dec 2026 19:13:48 +0000"
     },
     {
       "id": "4c004d6b03e3",
@@ -75,31 +95,11 @@
       "crossOutlets": [
         "CNN Brasil",
         "Estadão",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 89,
-      "publishedRaw": "Fri, 18 Dec 2026 19:41:21 GMT"
-    },
-    {
-      "id": "4da5c9ea0b2a",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
-      "link": "https://www.poder360.com.br/poder-justica/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desastre-fara-8-anos/",
-      "summary": "Gilmar marcou para 25 de janeiro audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
+        "Folha de São Paulo",
         "G1 - Política"
       ],
       "score": 89,
-      "publishedRaw": "Sat, 19 Dec 2026 17:17:41 +0000"
+      "publishedRaw": "Fri, 18 Dec 2026 19:41:21 GMT"
     },
     {
       "id": "2a99c99d5741",
@@ -116,8 +116,8 @@
       "crossOutlets": [
         "BBC Brasil",
         "CNN Brasil",
-        "G1 - Política",
-        "Poder360"
+        "Folha de São Paulo",
+        "G1 - Política"
       ],
       "score": 88,
       "publishedRaw": "Sat, 19 Dec 2026 15:49:06 +0000"
@@ -137,10 +137,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sat, 19 Dec 2026 00:34:44 -0000"
     },
     {
@@ -158,10 +157,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 22:57:44 -0000"
     },
     {
@@ -179,10 +177,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 20:55:59 -0000"
     },
     {
@@ -200,10 +197,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 18:58:58 -0000"
     },
     {
@@ -221,10 +217,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 16:21:14 -0000"
     },
     {
@@ -242,20 +237,19 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
-        "Poder360"
+        "G1 - Economia"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 15:45:25 -0000"
     },
     {
-      "id": "2c580f2c4450",
+      "id": "91b976c3466d",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
-      "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI, dona do ChatGPT.\nLeia mais (12/19/2026 - 15h00)",
+      "title": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+      "summary": "A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista no centro do Rio de Janeiro no início da tarde deste sábado (19). Ela participava ao vivo do telejornal SBT Notícias, que chegou a exibir imagens do rosto do ladrão.\nLeia mais (12/19/2026 - 18h18)",
       "tags": [
         "Lula"
       ],
@@ -263,20 +257,19 @@
         "BBC Brasil",
         "Estadão",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 85,
-      "publishedRaw": "19 Dec 2026 15:00:00 -0300"
+      "score": 84,
+      "publishedRaw": "19 Dec 2026 18:18:00 -0300"
     },
     {
-      "id": "81f9f81e7128",
+      "id": "f8c9ed52091e",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula blinda Rouanet de ajuste do plano Moretti com sanção de lei complementar",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml",
-      "summary": "O presidente Lula (PT) sancionou, na última sexta-feira (18), a Lei Complementar nº 242, que prevê benefícios tributários para o fomento cultural, além de outras áreas, como as Parcerias para o Desenvolvimento Produtivo (PDP) do SUS e a Copa do Mundo Feminina da Fifa de 2027. Com isso, mecanismos como a Lei Rouanet e Lei do Audiovisual não sofrerão cortes ligados ao pacote de ajuste fiscal do chamado plano Moretti, aprovado pela Câmara dos Deputados no final de novembro.\nLeia mais (12/19/2026 - 14h34)",
+      "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+      "summary": "O governo de Luiz Inácio Lula da Silva (PT) publicou neste sábado (19) uma medida provisória instituindo o regime jurídico para executar o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de Brasília), após o rombo provocado por operações fraudulentas com o Banco Master, de Daniel Vorcaro.\nLeia mais (12/19/2026 - 18h06)",
       "tags": [
         "Lula"
       ],
@@ -284,11 +277,10 @@
         "BBC Brasil",
         "Estadão",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 85,
-      "publishedRaw": "19 Dec 2026 14:34:00 -0300"
+      "score": 84,
+      "publishedRaw": "19 Dec 2026 18:06:00 -0300"
     },
     {
       "id": "f0a59b2b3ecf",
@@ -305,10 +297,9 @@
         "BBC Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sat, 19 Dec 2026 01:12:44 +0000"
     },
     {
@@ -326,10 +317,9 @@
         "BBC Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sat, 19 Dec 2026 00:56:25 +0000"
     },
     {
@@ -347,41 +337,19 @@
         "BBC Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 85,
+      "score": 84,
       "publishedRaw": "Sat, 19 Dec 2026 00:30:01 +0000"
     },
     {
-      "id": "39428f2caffc",
-      "source": "Estadão",
+      "id": "6b74db170398",
+      "source": "G1 - Economia",
       "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula promete prótese dentária, e mulher diz que já ouviu a mesma oferta do presidente em 2005",
-      "link": "https://www.estadao.com.br/politica/lula-promete-implante-dentario-e-mulher-responde-em-2005-o-senhor-falou-a-mesma-coisa-para-mim-nprp/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Fri, 18 Dec 2026 20:24:38 +0000"
-    },
-    {
-      "id": "531e0c2f067f",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-      "link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-10/",
-      "summary": "Petista confirmou 4 nomes para a Esplanada a partir de janeiro de 2027; Padilha continuará na Saúde e Elias Rosa assumirá a Defesa",
+      "category": "Economia",
+      "title": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
+      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
+      "summary": "O presidente Luiz Inácio Lula da Silva assinou neste sábado (19) uma Medida Provisória que dá as garantias jurídicas para o acordo que busca salvar o Banco de Brasília (BRB) do rombo aberto pelas negociações malsucedidas com o Banco Master, de Daniel Vorcaro.\nA Medida Provisória foi publicada em edição extra do \"Diário Oficial da União\" um dia após o ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologar uma nova proposta de acordo entre o governo do Distrito Federal, acionista controlador do BRB, o governo federal e a Caixa Econômica Federal.\nA Caixa emprestará R$ 3 bilhões ao governo do DF. O valor deverá ser quitado em 10 anos.\n\"Homologado o acordo e realizada a adesão ao regime transitório instituído por esta Medida Provisória, a Caixa Econômica Federal ficará autorizada a conceder linha de liquidez para o BRB no montante de R$ 3.000.000.000,00 (três bilhões de reais)\", diz o texto publicado neste sábado.\nSedes da Caixa e do BRB, em Brasília\nLeonardo Sá/Agência Senado e Paulo H. Carvalho/Agência Brasília\nA Medida Provisória afirma expressamente que a operação não representa concessão de garantia pela União nem transferência de responsabilidades financeiras do DF ou do BRB para o governo federal.\n\"A garantia da linha de liquidez deverá ser realizada mediante cessão de direitos creditórios ou outros ativos financeiros de titularidade do Distrito Federal\", destaca o texto.\n\"A adoção das medidas previstas nesta Medida Provisória não implicará concessão de garantia pela União, nem assunção, direta ou indireta, de obrigações financeiras, patrimoniais ou creditícias do Distrito Federal, do BRB, ou da empresa pública\" que será criada para gerir depósitos judiciais e precatórios que sairão do BRB.\nDois conjuntos de ativos sensíveis deixarão o BRB:\nos ativos negociados entre o Banco de Brasília e o Master — incluindo dezenas de bilhões de reais em carteiras com suspeitas de irregularidades e fraudes, que podem nem sequer ter algum valor real;\nos depósitos judiciais de cinco Tribunais de Justiça (Bahia, Alagoas, Maranhão, Paraíba e DF) — que também somam dezenas de bilhões de reais e colocariam o Poder Judiciário em risco de insolvência se o BRB fosse liquidado pelo Banco Central.\nPelo acordo, os valores dos depósitos judiciais passarão a ser administrados por uma nova empresa pública que a governadora do Distrito Federal, Celina Leão (PP), terá de criar nas próximas semanas.\nPara isso, os cinco Tribunais de Justiça que têm contratos com o BRB precisam aderir ao plano.\nNesse caso, os tribunais terão ainda que celebrar seus novos contratos para administração de depósitos judiciais com a Caixa. Esses contratos terão prazo mínimo de 15 anos e remuneração máxima de 75% da taxa Selic.",
       "tags": [
         "Lula"
       ],
@@ -389,54 +357,10 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia",
         "G1 - Política"
       ],
-      "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 17:32:43 +0000"
-    },
-    {
-      "id": "7f38728aaf8e",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula passou 173 dias fora do Brasil em 4 anos do 3º mandato",
-      "link": "https://www.poder360.com.br/poder-governo/lula-passou-173-dias-fora-do-brasil-em-4-anos-do-3o-mandato/",
-      "summary": "Presidente fez 52 viagens a 43 países desde 2023, ano que concentrou o maior tempo no exterior",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 17:30:07 +0000"
-    },
-    {
-      "id": "e633d18d45c6",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml",
-      "summary": "Depois de acenar para fora da esquerda ao confirmar Luiz Carlos Trabuco como ministro da Fazenda e Geraldo Alckmin (PSB) como chefe da Segurança Pública, o presidente Lula (PT) deve aumentar o número de petistas no primeiro escalão de seu próximo mandato em relação ao início de seu atual governo, em 2023.\nLeia mais (12/19/2026 - 12h03)",
-      "tags": [
-        "esquerda",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "19 Dec 2026 12:03:00 -0300"
+      "score": 81,
+      "publishedRaw": "Sat, 19 Dec 2026 21:10:21 -0000"
     },
     {
       "id": "a4222f8028f4",
@@ -453,10 +377,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 82,
+      "score": 81,
       "publishedRaw": "Fri, 18 Dec 2026 16:21:14 -0000"
     },
     {
@@ -474,10 +397,9 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 82,
+      "score": 81,
       "publishedRaw": "Fri, 18 Dec 2026 15:45:25 -0000"
     },
     {
@@ -495,10 +417,9 @@
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 82,
+      "score": 81,
       "publishedRaw": "Sat, 19 Dec 2026 10:40:03 GMT"
     },
     {
@@ -516,50 +437,10 @@
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Thu, 17 Dec 2026 16:42:16 GMT"
-    },
-    {
-      "id": "73c617cab595",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Governo Trump dribla Congresso para vender quase US$ 7 bilhões em armamentos para Israel",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-dribla-congresso-para-vender-quase-us-7-bilhoes-em-armamentos-para-israel.shtml",
-      "summary": "O governo do presidente dos Estados Unidos, Donald Trump, tomou medidas, nesta sexta-feira (18), para viabilizar a venda de quase US$ 7 bilhões em armamentos ofensivos para Israel, apesar da oposição de importantes parlamentares democratas.\nLeia mais (12/19/2026 - 12h33)",
-      "tags": [
-        "Congresso",
-        "armamento"
-      ],
-      "crossOutlets": [
-        "G1 - Economia",
-        "G1 - Mundo",
         "G1 - Política"
       ],
-      "score": 78,
-      "publishedRaw": "19 Dec 2026 12:33:00 -0300"
-    },
-    {
-      "id": "ad3d606123b1",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
-      "summary": "Valdo: Congresso joga contra ajuste fiscal que ele mesmo aprovou\nO Congresso Nacional jogou contra o mesmo ajuste fiscal ao aprovar o Orçamento Geral da União de 2027 e derrubar vetos do presidente Lula. \nResistiu ao corte de emendas parlamentares de 30% proposto pelo governo, aceitou 10%, mas na prática não vai ter corte de verdade nas verbas que deputados e senadores destinam para suas bases eleitorais.\nAlém disso, a PEC do Ajuste Fiscal aprovada na semana passada prevê que não devem ser concedidos reajustes salariais acima da inflação enquanto a dívida pública bruta estiver em alta. E ela está. \nPois bem, o Congresso que aprovou uma coisa na semana passada, acabou fazendo exatamente o contrário ao derrubar vetos do presidente Lula a reajustes salariais concedidos irregularmente no apagar das luzes do governo Bolsonaro.\nSessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nEm resumo, o mesmo Congresso que acelerou o passo para ajudar o governo a equilibrar suas contas públicas, dando um belo exemplo, mudou de lado nesta semana e deu um baita de mau exemplo. \nAprovou um Orçamento Geral da União com um recorde de mais de R$ 68,7 bilhões de emendas e uma nova modalidade de emenda. \nCom isso, na prática, se o governo fizer o corte de 10% nas emendas, elas vão ficar num patamar acima do que o Congresso recebeu neste ano, na casa de R$ 60 bilhões.\nTraduzindo, em vez de cortar, os deputados e senadores aumentaram suas verbas. E isso para um ano que não tem eleição, quando os parlamentares bem que poderiam dar um bom exemplo e mostrar para os brasileiros que eles estão, de fato, contribuindo para combater o desequilíbrio das contas públicas. \nSem um ajuste fiscal que de fato segure o aumento da dívida pública, os juros não vão cair, a economia vai continuar desacelerando e quem pagará a conta é o brasileiro.\nEm relação ao veto do presidente Lula derrubado pelo Congresso, que vai garantir o aumento de salários do Judiciário e Legislativo, a conta extra será de R$ 3,7 bilhões. Sem que os parlamentares digam de onde sairá o dinheiro para bancar a conta. \nOs servidores merecem aumento salarial, com certeza, mas não deveriam obter reajuste real em tempo de crise nas contas públicas.\nOu seja, o Congresso vai terminando o ano prestando um desserviço ao país. Deveria ter ficado no ritmo da semana passada, quando, de fato, ajudou o país. \nAgora, quem vai ter mais trabalho será o futuro ministro da Fazenda, Luiz Carlos Trabuco, que terá de fazer correções de rumo ao longo do próximo ano, que será mais difícil do que este. \nUm sinal disso foi a revisão do crescimento econômico de 2027 feito pelo Banco Central: caiu de 1,4% para 0,7% do PIB.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Mundo"
-      ],
-      "score": 77,
-      "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
+      "score": 81,
+      "publishedRaw": "Thu, 17 Dec 2026 16:42:16 GMT"
     },
     {
       "id": "5990b6b008c0",
@@ -574,9 +455,10 @@
         "Michelle Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 76,
+      "score": 80,
       "publishedRaw": "Sat, 19 Dec 2026 00:47:19 +0000"
     },
     {
@@ -591,10 +473,29 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "Estadão"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 16:58:31 -0000"
+    },
+    {
+      "id": "544f61491aba",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Moraes autoriza Bolsonaro a receber familiares em casa na véspera de Natal",
+      "link": "https://www.cnnbrasil.com.br/politica/moraes-autoriza-bolsonaro-a-receber-familiares-em-casa-na-vespera-de-natal/",
+      "summary": "Ministro do STF autorizou a visita de nove familiares na noite do dia 24 de dezembro, entre eles Jair Renan e os pais de Michelle Bolsonaro",
+      "tags": [
+        "Bolsonaro"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 79,
+      "publishedRaw": "Sat, 19 Dec 2026 18:37:57 +0000"
     },
     {
       "id": "10a7c731c559",
@@ -608,9 +509,10 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 18:38:34 +0000"
     },
     {
@@ -625,48 +527,60 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 15:50:59 +0000"
     },
     {
-      "id": "7063b8bd9c95",
-      "source": "G1 - Economia",
+      "id": "17658f731dc2",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
-      "category": "Economia",
-      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
-      "summary": "BYD celebra a produção de 1 milhão de unidades do Dolphin na China.\nDivulgação / BYD\nA Câmara dos Representantes dos Estados Unidos deu na quinta-feira (17) a aprovação final a uma legislação que proíbe a importação de automóveis chineses por um período de ao menos 15 anos. Pouco antes, a medida havia sido aprovada pelo Senado americano.\nA lei, que recebeu amplo apoio entre republicanos e democratas, barra a importação, a fabricação e a venda de veículos, bem como de determinados softwares e hardwares automotivos, vinculados à China, Rússia, Irã ou Coreia do Norte.\n✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp\nO foco da proposta, no entanto, seria a indústria automobilística chinesa, que começou a rivalizar com a dos Estados Unidos.\nAs montadoras chinesas têm obtido sucesso notável no setor de veículos elétricos, produzindo modelos relativamente acessíveis que ganharam espaço em mercados ao redor do mundo.\nVocê usa pouco o carro? Veja quanto paga por cada saída da garagem\nEm janeiro de 2025, o governo do então presidente Joe Biden finalizou uma norma que restringia a venda e a importação de veículos e de determinadas tecnologias automotivas ligadas à China e à Rússia, sob a justificativa de preocupações com a segurança nacional.\nA nova legislação formaliza e amplia essas restrições, ao estendê-las também ao Irã e à Coreia do Norte.\nA aprovação da lei é vista como uma vitória significativa para as montadoras e os sindicatos americanos, além de, segundo os defensores da medida, também reforçar a segurança nacional.\nO projeto, intitulado Lei de Segurança de Veículos Conectados de 2026, foi encaminhado para a sanção do presidente Donald Trump.\nOs promotores da legislação a consideram uma medida defensiva, que dá às empresas americanas tempo para recuperar terreno na competição contra as montadoras chinesas, em meio a preocupações de que estas últimas possam obter uma vantagem injusta por meio de subsídios governamentais.\nOs apoiadores argumentam, ainda, que a conquista de uma parcela significativa do mercado automotivo dos EUA, o local mais lucrativo do mundo para a venda de veículos, por parte de empresas chinesas representaria um risco à segurança nacional, uma vez que esses automóveis poderiam coletar dados de motoristas americanos.\nEm outubro, a chinesa Geely anunciou sua chegada ao mercado Canadense.\nDivulgação / Geely\nRecado a Pequim após escândalo da Nvidia\nA legislação, que recebeu críticas de alguns ambientalistas, também foi impulsionada pelo forte desejo, em Washington, de enviar um recado claro à China, após o escândalo envolvendo a gigante da tecnologia Nvidia e o desvio de chips semicondutores para a China, que se tornaram alvo de investigações em comitês do Congresso americano.\nCríticos do projeto de lei ressaltam que ele impedirá a chegada de veículos elétricos de baixo custo e alta qualidade, em um momento em que empresas americanas estão atrás no lançamento de modelos de veículos elétricos.\nAutomóveis importados da China já estão, na prática, impedidos de serem vendidos nos Estados Unidos devido às pesadas tarifas impostas pelo governo Trump.\nContudo, legisladores de Michigan e de outros estados com forte presença da indústria automotiva descreveram a possível chegada de veículos chineses como uma ameaça existencial.\n\"Este é um dia histórico para os trabalhadores do setor automotivo americano e para o futuro da nossa indústria automobilística nacional\", afirmou a congressista democrata americana Debbie Dingell, do estado de Michigan.\n\"Demos um passo fundamental para garantir que a próxima geração de veículos seja fabricada aqui, nos Estados Unidos, por trabalhadores americanos\", acrescentou.\n\"Temos as melhores montadoras do mundo, e os trabalhadores americanos do setor automotivo podem competir com qualquer um no cenário global, desde que tenhamos condições de concorrência justas.\"\nSenadora norte-americana pelo estado de Michigan, Elissa Slotkin diz que indústria automotiva dos EUA tem de aproveitar a oportunidade.\nREUTERS / Nathan Howard\n\"Nossa indústria automobilística recebeu uma grande responsabilidade com esta legislação, e eles não podem desperdiçar essa oportunidade\", afirmou a senadora por Michigan, Elissa Slotkin, uma das patrocinadoras democratas do projeto.\nShawn Fain, presidente do sindicato trabalhista United Auto Workers, declarou que a organização \"trabalhou durante meses para garantir que este projeto de lei não apenas proteja os trabalhadores americanos, mas também prepare o terreno para uma indústria automotiva que atenda aos interesses da classe trabalhadora\".\nCraig Singleton, pesquisador sênior da Foundation for Defense of Democracies, de Washington, avaliou que o Congresso agiu antes que a tecnologia automotiva chinesa pudesse se consolidar nos EUA. Afinal, \"é muito mais fácil prevenir uma dependência perigosa do que desmantelá-la\", afirmou.\nChina critica \"politização\" de questões comerciais\nAntes da aprovação final da medida na Câmara, o Ministério do Exterior chinês declarou que as autoridades do país \"acompanhariam de perto os desdobramentos e tomariam medidas para salvaguardar, de forma resoluta, os direitos e interesses legítimos e legais das empresas chinesas\".\n\"A China insta os Estados Unidos a respeitarem os princípios da economia de mercado\" e a pararem de \"politizar ou transformar questões comerciais em armas\", disse o porta-voz do Ministério Guo Jiakun nesta quinta-feira.\nO projeto de lei já havia sido aprovado pela Câmara na semana passada, antes de passar pelo Senado, onde sofreu algumas alterações.\nO senador republicano Bernie Moreno, de Ohio, afirmou que o projeto foi modificado para aumentar o limite de participação que entidades chinesas podem deter em ativos nos EUA para se qualificarem a uma isenção.\nA nova lei estabelece que, até 1º de janeiro de 2030, as montadoras não poderão ter mais de 20% de participação, o que representa um aumento de cinco pontos percentuais em relação ao patamar original.\nA mudança ajuda a proteger a Mercedes-Benz, na qual interesses chineses detêm, atualmente, uma participação de quase 20%.",
+      "category": "Política",
+      "title": "Desempenho nas eleições e escândalo do INSS fazem PDT perder espaço no governo",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml",
+      "summary": "Interlocutores do presidente Lula (PT) afirmam que o PDT deve, de fato, ficar de fora do primeiro escalão no novo mandato do petista, apesar da aliança com o partido.\nLeia mais (12/19/2026 - 18h00)",
       "tags": [
-        "Congresso"
+        "eleições"
       ],
-      "crossOutlets": [
-        "Folha de São Paulo",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 72,
-      "publishedRaw": "Sat, 19 Dec 2026 06:00:00 -0000"
+      "crossOutlets": [],
+      "score": 69,
+      "publishedRaw": "19 Dec 2026 18:00:00 -0300"
     },
     {
-      "id": "0915cea43f30",
-      "source": "G1 - Mundo",
+      "id": "ad3d606123b1",
+      "source": "G1 - Política",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/analise-oposicao-a-trump-apos-veto-a-documentos-do-caso-epstein-e-previa-do-que-ele-enfrentara-no-congresso.ghtml",
-      "summary": "Donald Trump\nGetty Images via BBC\nDonald Trump acaba de ter uma amostra do que será conviver com um Congresso dominado pela oposição. \nDurante quase dois anos, os republicanos na Câmara dos Representantes e no Senado trabalharam arduamente para promover a agenda política do presidente dos EUA — cortando impostos, aumentando drasticamente o financiamento para a fiscalização da imigração e aprovando seus indicados para o governo e para o Judiciário.\nOs correligionários conservadores de Trump também demonstravam uma postura branda em relação à supervisão legislativa. Quando funcionários do governo prestavam depoimento perante comissões do Congresso, geralmente podiam contar com uma recepção amigável da maioria republicana.\nTudo isso desmoronou na quinta-feira (18).\nEm depoimento perante o Comitê Bancário do Senado, o secretário de Comércio, Howard Lutnick — um dos amigos e aliados mais próximos de Trump — foi questionado por democratas e republicanos sobre sua gestão das exportações americanas de chips de computador avançados.\n\"Acho, Sr. Secretário, que o senhor está prejudicando seriamente o presidente dos Estados Unidos e, principalmente, o seu país\", disse o senador republicano John Kennedy, da Louisiana, a Lutnick.\nQuando o secretário de Comércio afirmou que outros funcionários do governo Trump eram responsáveis por definir a política dos EUA sobre exportações de chips, o senador Tim Scott, da Carolina do Sul, principal republicano na comissão, disse que também os convocaria para depor.\nCongresso dos EUA derruba veto de Trump para divulgação de arquivos do caso Epstein\nQuase ao mesmo tempo em que Lutnick trocava farpas com os senadores, republicanos e democratas se uniam de forma histórica para derrubar um veto presidencial, no final da noite, a um projeto de lei que obrigava as autoridades a divulgar mais arquivos governamentais relacionados ao falecido criminoso sexual condenado Jeffrey Epstein.\nNa Câmara dos Representantes, todos os republicanos, com exceção de quatro, juntaram-se a todos os democratas para revogar o veto de Trump. \nNo Senado, a votação foi de 98 votos contra 1. Ambas as casas superaram facilmente a maioria de dois terços exigida pela Constituição dos EUA, estabelecendo um novo recorde em termos de magnitude e rapidez para tais reversões.\nApós a derrubada do seu veto, Trump disse que \"não tem nada a esconder\" e argumentou que o projeto de lei colocava em risco a privacidade das vítimas de Epstein e exporia autoridades dos EUA à possibilidade de um \"ataque\" jurídico.\nEle classificou a derrubada do veto como \"nada surpreendente\", enquanto seu advogado, Todd Blanche, indicou que medidas judiciais poderiam ser adotadas para impedir a sua implementação.\nFalando pouco antes da votação na Câmara, a republicana Nancy Mace chamou o veto de Trump de \"covarde\" e disse que os parlamentares estavam lá para lutar em nome das vítimas de Epstein e para \"derrubar esse veto\".\n\"Se isso tivesse acontecido com um dos filhos do presidente, sua filha Ivanka, o presidente estaria incendiando o prédio do Departamento de Justiça\", disse ela. \"Acho que ele está recebendo conselhos muito ruins, de pessoas muito ruins.\"\nNancy Mace, republicana da Carolina do Sul (à esquerda), e o deputado Brian Fitzpatrick, republicano da Pensilvânia, durante coletiva de imprensa sobre os arquivos do caso Epstein\nGetty Images via BBC\nO democrata Jamie Raskin acusou o presidente de estar \"do lado da imunidade e da impunidade\". Ele liderará as investigações do partido sobre o governo Trump no próximo ano e afirma que o Departamento de Justiça está retendo 3 milhões de arquivos relacionados a Epstein.\nÀ primeira vista, é difícil entender por que, pelo menos do ponto de vista político, Trump se expôs a uma repreensão tão drástica. Parece inevitável que isso levante questões sobre as motivações do presidente, ainda que apenas pela natureza repentina de sua decisão.\nQuestionado sobre o motivo pelo qual acreditava que Trump havia vetado o projeto de lei, o senador democrata Mark Warner disse à BBC: \"Por que ele vetaria isso, a menos que tenha um medo real do que esses arquivos contêm?\"\nFaltando dois anos para o fim de seu segundo mandato, e logo após uma derrota acachapante nas eleições de meio de mandato de novembro, este já era um momento em que a autoridade política de Trump certamente começaria a diminuir. \nSeu veto ao projeto sobre os arquivos de Epstein e a reação do Congresso a ele podem deixar em forte evidência a mudança no equilíbrio de poder em Washington.\nA opinião pública, incluindo muitos apoiadores de Trump, tem defendido a divulgação de novas informações relacionadas a Epstein e indica em pesquisas que acredita que a história completa dos crimes sexuais do financista e seu subsequente suicídio enquanto estava sob custódia federal ainda não veio à tona.\nO veto do presidente apenas adiou brevemente o inevitável, ao mesmo tempo que colocou Trump contra a opinião pública, alienou membros do seu próprio partido e deu aos democratas ainda mais motivação para se aprofundarem na controvérsia quando assumirem o poder em janeiro.\nMas quinta-feira não foi a primeira vez que Trump enfrentou oposição no Congresso. Ele tentou bloquear um projeto de lei para a liberação de outros arquivos do caso Epstein em 2025, antes de finalmente sancioná-lo. \nE, no início deste mês, Jensen Huang, o chefe da fabricante de chips de IA Nvidia, enfrentou um interrogatório bipartidário no Senado, apesar de ter o apoio irrestrito de Trump.\nEsses casos, no entanto, eram grandes exceções. Mas com os democratas assumindo o controle do Congresso em janeiro, esses impasses foram apenas uma amostra do que está por vir.",
+      "category": "Política",
+      "title": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
+      "summary": "Valdo: Congresso joga contra ajuste fiscal que ele mesmo aprovou\nO Congresso Nacional jogou contra o mesmo ajuste fiscal ao aprovar o Orçamento Geral da União de 2027 e derrubar vetos do presidente Lula. \nResistiu ao corte de emendas parlamentares de 30% proposto pelo governo, aceitou 10%, mas na prática não vai ter corte de verdade nas verbas que deputados e senadores destinam para suas bases eleitorais.\nAlém disso, a PEC do Ajuste Fiscal aprovada na semana passada prevê que não devem ser concedidos reajustes salariais acima da inflação enquanto a dívida pública bruta estiver em alta. E ela está. \nPois bem, o Congresso que aprovou uma coisa na semana passada, acabou fazendo exatamente o contrário ao derrubar vetos do presidente Lula a reajustes salariais concedidos irregularmente no apagar das luzes do governo Bolsonaro.\nSessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nEm resumo, o mesmo Congresso que acelerou o passo para ajudar o governo a equilibrar suas contas públicas, dando um belo exemplo, mudou de lado nesta semana e deu um baita de mau exemplo. \nAprovou um Orçamento Geral da União com um recorde de mais de R$ 68,7 bilhões de emendas e uma nova modalidade de emenda. \nCom isso, na prática, se o governo fizer o corte de 10% nas emendas, elas vão ficar num patamar acima do que o Congresso recebeu neste ano, na casa de R$ 60 bilhões.\nTraduzindo, em vez de cortar, os deputados e senadores aumentaram suas verbas. E isso para um ano que não tem eleição, quando os parlamentares bem que poderiam dar um bom exemplo e mostrar para os brasileiros que eles estão, de fato, contribuindo para combater o desequilíbrio das contas públicas. \nSem um ajuste fiscal que de fato segure o aumento da dívida pública, os juros não vão cair, a economia vai continuar desacelerando e quem pagará a conta é o brasileiro.\nEm relação ao veto do presidente Lula derrubado pelo Congresso, que vai garantir o aumento de salários do Judiciário e Legislativo, a conta extra será de R$ 3,7 bilhões. Sem que os parlamentares digam de onde sairá o dinheiro para bancar a conta. \nOs servidores merecem aumento salarial, com certeza, mas não deveriam obter reajuste real em tempo de crise nas contas públicas.\nOu seja, o Congresso vai terminando o ano prestando um desserviço ao país. Deveria ter ficado no ritmo da semana passada, quando, de fato, ajudou o país. \nAgora, quem vai ter mais trabalho será o futuro ministro da Fazenda, Luiz Carlos Trabuco, que terá de fazer correções de rumo ao longo do próximo ano, que será mais difícil do que este. \nUm sinal disso foi a revisão do crescimento econômico de 2027 feito pelo Banco Central: caiu de 1,4% para 0,7% do PIB.",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política"
+        "G1 - Economia"
       ],
-      "score": 72,
-      "publishedRaw": "Fri, 18 Dec 2026 12:01:22 -0000"
+      "score": 68,
+      "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
+    },
+    {
+      "id": "14e6d717c104",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Dino vota para manter norma do TSE que proíbe redes sociais de recomendar por algoritmo perfis oficiais de campanha",
+      "link": "https://www.cnnbrasil.com.br/politica/dino-vota-para-manter-norma-do-tse-que-proibe-redes-sociais-de-recomendar-por-algoritmo-perfis-oficiais-de-campanha/",
+      "summary": "Medida é questionada pelo Partido Missão, que alega prejuízo a candidatos menos conhecidos e a legendas com menos recursos para financiar campanhas eleitorais",
+      "tags": [
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Estadão"
+      ],
+      "score": 68,
+      "publishedRaw": "Sat, 19 Dec 2026 21:00:09 +0000"
     },
     {
       "id": "60ab03c83e98",
@@ -682,6 +596,68 @@
       "crossOutlets": [],
       "score": 68,
       "publishedRaw": "Sat, 19 Dec 2026 08:30:00 +0000"
+    },
+    {
+      "id": "7063b8bd9c95",
+      "source": "G1 - Economia",
+      "tipo": "mainstream",
+      "category": "Economia",
+      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
+      "summary": "BYD celebra a produção de 1 milhão de unidades do Dolphin na China.\nDivulgação / BYD\nA Câmara dos Representantes dos Estados Unidos deu na quinta-feira (17) a aprovação final a uma legislação que proíbe a importação de automóveis chineses por um período de ao menos 15 anos. Pouco antes, a medida havia sido aprovada pelo Senado americano.\nA lei, que recebeu amplo apoio entre republicanos e democratas, barra a importação, a fabricação e a venda de veículos, bem como de determinados softwares e hardwares automotivos, vinculados à China, Rússia, Irã ou Coreia do Norte.\n✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp\nO foco da proposta, no entanto, seria a indústria automobilística chinesa, que começou a rivalizar com a dos Estados Unidos.\nAs montadoras chinesas têm obtido sucesso notável no setor de veículos elétricos, produzindo modelos relativamente acessíveis que ganharam espaço em mercados ao redor do mundo.\nVocê usa pouco o carro? Veja quanto paga por cada saída da garagem\nEm janeiro de 2025, o governo do então presidente Joe Biden finalizou uma norma que restringia a venda e a importação de veículos e de determinadas tecnologias automotivas ligadas à China e à Rússia, sob a justificativa de preocupações com a segurança nacional.\nA nova legislação formaliza e amplia essas restrições, ao estendê-las também ao Irã e à Coreia do Norte.\nA aprovação da lei é vista como uma vitória significativa para as montadoras e os sindicatos americanos, além de, segundo os defensores da medida, também reforçar a segurança nacional.\nO projeto, intitulado Lei de Segurança de Veículos Conectados de 2026, foi encaminhado para a sanção do presidente Donald Trump.\nOs promotores da legislação a consideram uma medida defensiva, que dá às empresas americanas tempo para recuperar terreno na competição contra as montadoras chinesas, em meio a preocupações de que estas últimas possam obter uma vantagem injusta por meio de subsídios governamentais.\nOs apoiadores argumentam, ainda, que a conquista de uma parcela significativa do mercado automotivo dos EUA, o local mais lucrativo do mundo para a venda de veículos, por parte de empresas chinesas representaria um risco à segurança nacional, uma vez que esses automóveis poderiam coletar dados de motoristas americanos.\nEm outubro, a chinesa Geely anunciou sua chegada ao mercado Canadense.\nDivulgação / Geely\nRecado a Pequim após escândalo da Nvidia\nA legislação, que recebeu críticas de alguns ambientalistas, também foi impulsionada pelo forte desejo, em Washington, de enviar um recado claro à China, após o escândalo envolvendo a gigante da tecnologia Nvidia e o desvio de chips semicondutores para a China, que se tornaram alvo de investigações em comitês do Congresso americano.\nCríticos do projeto de lei ressaltam que ele impedirá a chegada de veículos elétricos de baixo custo e alta qualidade, em um momento em que empresas americanas estão atrás no lançamento de modelos de veículos elétricos.\nAutomóveis importados da China já estão, na prática, impedidos de serem vendidos nos Estados Unidos devido às pesadas tarifas impostas pelo governo Trump.\nContudo, legisladores de Michigan e de outros estados com forte presença da indústria automotiva descreveram a possível chegada de veículos chineses como uma ameaça existencial.\n\"Este é um dia histórico para os trabalhadores do setor automotivo americano e para o futuro da nossa indústria automobilística nacional\", afirmou a congressista democrata americana Debbie Dingell, do estado de Michigan.\n\"Demos um passo fundamental para garantir que a próxima geração de veículos seja fabricada aqui, nos Estados Unidos, por trabalhadores americanos\", acrescentou.\n\"Temos as melhores montadoras do mundo, e os trabalhadores americanos do setor automotivo podem competir com qualquer um no cenário global, desde que tenhamos condições de concorrência justas.\"\nSenadora norte-americana pelo estado de Michigan, Elissa Slotkin diz que indústria automotiva dos EUA tem de aproveitar a oportunidade.\nREUTERS / Nathan Howard\n\"Nossa indústria automobilística recebeu uma grande responsabilidade com esta legislação, e eles não podem desperdiçar essa oportunidade\", afirmou a senadora por Michigan, Elissa Slotkin, uma das patrocinadoras democratas do projeto.\nShawn Fain, presidente do sindicato trabalhista United Auto Workers, declarou que a organização \"trabalhou durante meses para garantir que este projeto de lei não apenas proteja os trabalhadores americanos, mas também prepare o terreno para uma indústria automotiva que atenda aos interesses da classe trabalhadora\".\nCraig Singleton, pesquisador sênior da Foundation for Defense of Democracies, de Washington, avaliou que o Congresso agiu antes que a tecnologia automotiva chinesa pudesse se consolidar nos EUA. Afinal, \"é muito mais fácil prevenir uma dependência perigosa do que desmantelá-la\", afirmou.\nChina critica \"politização\" de questões comerciais\nAntes da aprovação final da medida na Câmara, o Ministério do Exterior chinês declarou que as autoridades do país \"acompanhariam de perto os desdobramentos e tomariam medidas para salvaguardar, de forma resoluta, os direitos e interesses legítimos e legais das empresas chinesas\".\n\"A China insta os Estados Unidos a respeitarem os princípios da economia de mercado\" e a pararem de \"politizar ou transformar questões comerciais em armas\", disse o porta-voz do Ministério Guo Jiakun nesta quinta-feira.\nO projeto de lei já havia sido aprovado pela Câmara na semana passada, antes de passar pelo Senado, onde sofreu algumas alterações.\nO senador republicano Bernie Moreno, de Ohio, afirmou que o projeto foi modificado para aumentar o limite de participação que entidades chinesas podem deter em ativos nos EUA para se qualificarem a uma isenção.\nA nova lei estabelece que, até 1º de janeiro de 2030, as montadoras não poderão ter mais de 20% de participação, o que representa um aumento de cinco pontos percentuais em relação ao patamar original.\nA mudança ajuda a proteger a Mercedes-Benz, na qual interesses chineses detêm, atualmente, uma participação de quase 20%.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "G1 - Política"
+      ],
+      "score": 63,
+      "publishedRaw": "Sat, 19 Dec 2026 06:00:00 -0000"
+    },
+    {
+      "id": "06fb3438719e",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "summary": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. \n\"Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS [com alíquota marginal] e do Imposto Seletivo\", informou o Ministério da Fazenda, por meio de nota. \n➡️O Ministério da Fazenda explicou que, caso o acordo seja aprovado e homologado pelo STF, os testes permanecerão nos meses de janeiro e fevereiro, com PIS, Cofins, IPI e IOF-Seguros permanecendo em vigor até 28 de fevereiro de 2027. \"Ou seja, o acordo não suspende a exigibilidade de tributos\", explicou o governo federal.\nSecretário da Receita fala sobre reforma tributária e combate a fraudes\n➡️Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano.\n🔎 Criado pela reforma tributária sobre o consumo, o \"imposto do pecado\" começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. (Veja mais abaixo como vai funcionar a tributação.)\nEntidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. \nElas citaram, entre outros fatores, regulamentação tardia e insegurança operacional. O pedido, porém, não foi aceito pelo STF, que determinou, nesta semana, o início da CBS logo em janeiro de 2027.\nAté então, o Ministério da Fazenda e a Receita Federal estavam relutantes em atender ao pedido das confederações para adiar o início dos novos tributos. A CBS estava prevista para janeiro e o imposto do pecado para fevereiro.\nO Ministério da Fazenda explicou que, até que o acordo seja eventualmente aprovado pelo Supremo, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027. \"As empresas portanto precisam continuar se preparando para essa data\", informou.\nApós o anúncio da proposta de prorrogação do prazo, as entidades que representam as empresas disseram que a medida \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário\". (Veja a nota na íntegra ao final do texto.)\n🔎A CBS substituirá o PIS, a Contribuição para Financiamento da Seguridade Social (Cofins) e, também, uma parte do Imposto Sobre Produtos Industrializados (IPI).\n🔎 Se o acordo for aceito, o PIS e a Cofins serão extintas em fevereiro 2026, enquanto o IPI permanecerá somente para itens produzidos na Zona Franca de Manaus (ZFM) — mas com tributação efetiva somente no resto do país.\n🔎Caso o acordo seja firmado, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano.\nSe confirmado o Acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, avaliou o Ministério da Fazenda.\n\"A União e o Comitê Gestor do IBS continuarão dando as bases para esta adaptação. Além disso, o Acordo reitera a posição já adotada pelo Fisco: em 2027 serão priorizadas a orientação e a regularização de inconsistências\", concluiu a pasta.\nImposto dos estados e municípios\nLula sanciona texto que regulamenta a reforma tributária\nRicardo Stuckert / PR\nAlém da CBS do governo federal, a reforma tributária também contempla a cobrança do IBS estadual e municipal, que terá uma alíquota marginal, de 0,1% em 2027 e em 2028.\nA partir de 2029, os estados e municípios começam a aumentar, gradualmente, a cobrança do IBS, até 2032. A cobrança integral começa em 2033.\nAssim que a alíquota cheia estiver sendo cobrada, estimativas apontam que o imposto sobre o consumo do governo federal, dos estados e dos municípios poderia ser maior do que 30% em 2033 — o primeiro ano com tributação cheia —, uma das maiores alíquotas do mundo.\n▶️Este cálculo, que considerou uma CBS de 11,3%, mostrava que a tributação sobre o consumo do Brasil ficaria acima do registrado nos países ricos.\n▶️Com a queda da alíquota para 10,5%, o valor total também recuaria, mas, ainda assim, o imposto brasileiro continuaria elevado.\nEsse será o nível necessário para manter a atual carga tributária sobre o consumo, ou seja, o peso dos impostos sobre essa base de tributação.\nTributos altos sobre o consumo, por sua vez, penalizam a população de baixa renda — uma vez que uma parte maior de sua renda é destinada aos impostos.\n➡️O governo federal, por sua vez, alega que, atualmente, os impostos cobrados sobre o consumo no país são ainda maiores, com tributação média de cerca de 34% – há dificuldade em calcular o peso dos impostos pois o sistema é muito complexo, há exceções, e os tributos incidem sobre si mesmos. Com a reforma tributária, eles passarão a ser cobrados por fora (aparecerão separados do valor do produto ou serviço).\nSistema não cumulativo\nCom a reforma tributária, os tributos sobre o consumo passarão a seguir o modelo de Imposto sobre Valor Agregado (IVA), adotado em grande parte do mundo, com cobrança não cumulativa.\nIsso significa que o imposto será recolhido em cada etapa da cadeia produtiva, mas as empresas poderão descontar os tributos pagos nas fases anteriores.\nPor exemplo: se o IVA for de 20%, um produto vendido ao consumidor final por R$ 100 terá imposto, que, ao fim da cadeia, totalizará R$ 20, após os mecanismos de crédito e compensação entre as diferentes empresas da produção e comercialização.\nEsse sistema não cumulativo será obrigatório nas empresas que realizam vendas de produtos e serviços para outras empresas (o business to business) do lucro real e presumido.\nO modelo não cumulativo, porém, não será obrigatório para as empresas do Simples Nacional, que poderão optar por permanecer no regime tradicional (\"Simples puro\") ou migrar para o modelo híbrido, aproveitando créditos dos tributos recolhidos nas etapas anteriores da cadeia.\nOs microempreendedores individuais (MEIs) e os nanoempreendedores, por sua vez, não terão essa opção. Eles permanecerão obrigatoriamente no Simples puro, pois atuam predominantemente em operações destinadas ao consumidor final.\nNota das entidades\nEm nota divulgada na tarde deste sábado (19), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação Nacional da Indústria (CNI), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) afirmaram que a decisão do governo federal \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário, especialmente para as pequenas e médias empresas\".\nVeja a nota na íntegra:\n\"A decisão demonstra sensibilidade às reivindicações do setor produtivo e disposição do governo federal para o diálogo. Nesse sentido, as confederações reafirmam o compromisso de contribuir para o desenvolvimento econômico e social do País e se colocam à disposição para aprofundar a interlocução com o governo, inclusive com o novo ministro da Fazenda, Luiz Trabuco.\nNa avaliação das entidades, a prorrogação do prazo contribui para mitigar riscos e evitar prejuízos às atividades econômicas já nos primeiros dias de 2027. Diante dos desafios enfrentados pelas empresas neste fim de ano, parte da cadeia produtiva não dispôs de tempo suficiente para promover as adaptações necessárias ao cumprimento das novas obrigações fiscais.\nEmbora as confederações tenham defendido o adiamento por seis meses, por considerá-lo mais adequado à realidade das empresas, a prorrogação por 60 dias amplia as condições para que o setor produtivo se ajuste às novas exigências tributárias.\nAs entidades reiteram o apoio à Reforma Tributária, fundamental para a simplificação do sistema tributário nacional e o aumento da competitividade da economia brasileira, e reforçam a importância de que sua implementação ocorra de forma gradual, com segurança jurídica e previsibilidade para as empresas.\"",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "Sat, 19 Dec 2026 18:35:06 -0000"
+    },
+    {
+      "id": "3ec2f5723915",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+      "summary": "Fazenda propõe ao STF prorrogar período de testes até 1º de março; mudança ainda depende de homologação da Corte, e calendário atual segue válido até decisão",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "Sat, 19 Dec 2026 19:11:47 +0000"
+    },
+    {
+      "id": "7eb5f0f2560a",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Confederações elogiam governo por propor adiar reforma tributária",
+      "link": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/",
+      "summary": "Para CNI, CNC, CNA e CNT, proposta é \"gesto responsável e de atenção às reivindicações do setor produtivo\"",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "Sat, 19 Dec 2026 19:29:13 +0000"
     }
   ]
 }
