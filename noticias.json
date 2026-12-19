@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:58:13.008043+00:00",
+  "generated_at": "2026-12-19T18:15:39.697782+00:00",
   "items": [
     {
       "id": "f94572594226",
@@ -14,8 +14,8 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "Poder360"
       ],
       "score": 89,
@@ -34,32 +34,32 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "Poder360"
       ],
       "score": 89,
       "publishedRaw": "Fri, 18 Dec 2026 13:25:49 -0000"
     },
     {
-      "id": "9c5123040aa8",
-      "source": "Estadão",
+      "id": "17ef300158f8",
+      "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Holding familiar sem ITBI: o que muda no planejamento patrimonial após a decisão do STF?",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/holding-familiar-sem-itbi-o-que-muda-no-planejamento-patrimonial-apos-a-decisao-do-stf/",
-      "summary": "",
+      "title": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
+      "link": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
+      "summary": "Com a condenação, Eduardo Tagliaferro, que está na Itália, passa a ser considerado foragido; ele foi assessor de Alexandre de Moraes no Tribunal Superior Eleitoral",
       "tags": [
         "STF"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
+        "Estadão",
         "G1 - Política",
         "Poder360"
       ],
       "score": 89,
-      "publishedRaw": "Fri, 18 Dec 2026 21:00:00 +0000"
+      "publishedRaw": "Sat, 19 Dec 2026 16:27:00 +0000"
     },
     {
       "id": "4c004d6b03e3",
@@ -73,8 +73,8 @@
         "STF"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Política",
         "Poder360"
       ],
@@ -82,45 +82,45 @@
       "publishedRaw": "Fri, 18 Dec 2026 19:41:21 GMT"
     },
     {
-      "id": "995666c2ceea",
+      "id": "4da5c9ea0b2a",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
-      "link": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/",
-      "summary": "Julgamento estava em plenário virtual desde 11 de dezembro; o governo federal defendeu regras apresentadas por ministro",
+      "title": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+      "link": "https://www.poder360.com.br/poder-justica/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desastre-fara-8-anos/",
+      "summary": "Gilmar marcou para 25 de janeiro audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale",
       "tags": [
         "STF"
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Política"
       ],
       "score": 89,
-      "publishedRaw": "Sat, 19 Dec 2026 12:10:31 +0000"
+      "publishedRaw": "Sat, 19 Dec 2026 17:17:41 +0000"
     },
     {
-      "id": "b7b646e173d6",
-      "source": "Folha de São Paulo",
+      "id": "2a99c99d5741",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
-      "summary": "A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de mensagens de integrantes do gabinete do ministro Alexandre de Moraes e por obstrução das investigações sobre a trama golpista.\nLeia mais (12/19/2026 - 10h12)",
+      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
+      "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+      "summary": "",
       "tags": [
         "STF",
         "TSE"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
+        "CNN Brasil",
         "G1 - Política",
         "Poder360"
       ],
       "score": 88,
-      "publishedRaw": "19 Dec 2026 10:12:00 -0300"
+      "publishedRaw": "Sat, 19 Dec 2026 15:49:06 +0000"
     },
     {
       "id": "458b0a08cfe9",
@@ -129,7 +129,7 @@
       "category": "Política",
       "title": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
-      "summary": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista\nJoão de Mari/g1\nO presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. \nO presidente fez a declaração no evento de filiação do ministro Guilherme Boulos e da deputada Erika Hilton ao Partido dos Trabalhadores (PT), em São Bernardo do Campo, na Grande São Paulo.\n\"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões em emendas. Como é que é possível governar esse país? É o Congresso tendo mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar. Quando voltar, vou conversar com as lideranças do PT para saber o que aconteceu. A gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado pra R$ 68 bilhões. Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões em emendas. É quase que um assalto\".  \nNa quinta-feira (17), o Orçamento do ano que vem foi aprovado com um valor recorde de recursos que ficarão sob a influência de deputados e senadores: R$ 68,7 bilhões. \nEm 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões.\nSerão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar, 28% mais do que a proposta inicial do governo, que era de R$ 44,8 bilhões.\nAlém dos valores enviados diretamente para emendas, os parlamentares ainda poderão negociar verbas que totalizam R$ 11,3 bilhões do Orçamento.\nLEIA TAMBÉM: Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos\nPacote fiscal mirou emendas parlamentares \nA aprovação do Orçamento ocorreu depois de o governo aprovar no Congresso um pacote de medidas para reequilibrar as contas públicas.\nCom as mudanças, o governo terá novos mecanismos para reduzir despesas, como as emendas parlamentares.\nEm caso de aumento da dívida pública, a emenda constitucional do ajuste fiscal estabeleceu um corte de 10% nas emendas parlamentares. O governo chegou a propor uma redução de 30%.  \n\"A gente não pode aceitar isso. Não pode aceitar. Essa pode ser a primeira briga nossa no novo mandato. Eu quero trabalhar bem com o Senado, quero trabalhar bem com a Câmara, mas eu quero ser presidente da República no regime presidencialista, onde quem governa é o governo, quem legisla é o Poder Legislativo e quem julga é o Judiciário\", afirmou Lula.  \nCrítica ao Judiciário\nSem dar detalhes sobre o que ou a quem se referia, o presidente Lula também fez críticas ao Poder Judiciário. \n\"O Judiciário também precisa dar um jeito na vida porque não pode continuar a bagunça que está acontecendo. Então, estou dizendo isso para vocês se prepararem, se prepararem porque vai ter muito combate neste país. Ou nós moralizamos o país. Ou nós ficamos desmoralizados. Ou nós estabelecemos regras para cada um fazer o seu papel. Ou nós ficaremos desmoralizados\".",
+      "summary": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista\nJoão de Mari/g1\nO presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. \n\"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões em emendas. Como é que é possível governar esse país? É o Congresso tendo mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar. Quando voltar, vou conversar com as lideranças do PT para saber o que aconteceu. A gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado pra R$ 68 bilhões. Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões em emendas. É quase um assalto\".  \nO presidente fez a declaração no evento de filiação do ministro da Secretaria-Geral da Presidência, Guilherme Boulos, e da deputada Erika Hilton ao Partido dos Trabalhadores (PT), em São Bernardo do Campo, na Grande São Paulo.\nO orçamento do ano que vem foi aprovado na última quinta-feira (17) com um valor recorde de recursos que ficarão sob a influência de deputados e senadores: R$ 68,7 bilhões. \nEm 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões.\nSerão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar, 28% mais do que a proposta inicial do governo, que era de R$ 44,8 bilhões.\nAlém dos valores enviados diretamente para emendas, os parlamentares ainda poderão negociar verbas que totalizam R$ 11,3 bilhões do Orçamento.\nPacote fiscal mirou emendas parlamentares \nA aprovação do Orçamento ocorreu dias depois de o governo aprovar no Congresso um pacote de medidas para reequilibrar as contas públicas.\nCom as mudanças, o governo passará a contar com novos mecanismos para reduzir despesas, como as emendas parlamentares.\nEm caso de aumento da dívida pública, o texto do ajuste fiscal estabeleceu um corte de 10% nas emendas parlamentares. O governo chegou a propor uma redução de 30%.  \n\"A gente não pode aceitar isso. Não pode aceitar. Essa pode ser a primeira briga nossa no novo mandato. Eu quero trabalhar bem com o Senado, quero trabalhar bem com a Câmara, mas eu quero ser presidente da República no regime presidencialista, onde quem governa é o governo, quem legisla é o Poder Legislativo e quem julga é o Judiciário\", afirmou Lula.  \nLEIA TAMBÉM: Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos\nCongresso dribla ajuste e aprova Orçamento com recorde de emendas\nCrítica ao Judiciário\nSem dar detalhes sobre o que ou a quem se referia, o presidente Lula também fez críticas ao Poder Judiciário. \n\"O Judiciário também precisa dar um jeito na vida porque não pode continuar a bagunça que está acontecendo. Então, estou dizendo isso para vocês se prepararem, se prepararem porque vai ter muito combate neste país. Ou nós moralizamos o país. Ou nós ficamos desmoralizados. Ou nós estabelecemos regras para cada um fazer o seu papel. Ou nós ficaremos desmoralizados\".",
       "tags": [
         "Lula"
       ],
@@ -171,7 +171,7 @@
       "category": "Política",
       "title": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
-      "summary": "Sem citar Tarcísio, Lula diz que governador é 'plagiador de projetos'\nO presidente Luiz Inácio Lula da Silva (PT) criticou governadores que inauguram moradias financiadas pelo governo federal sem mencionar a participação da União nos projetos. A fala foi feita durante entrega de casas em São Bernardo do Campo, em São Paulo. \nSem citar o nome de Tarcísio de Freitas (Republicanos-SP), governador de São Paulo, Lula disse que o projeto de moradia tem recursos do governo federal e uma pequena parte do governo estadual e chamou o governador de “plagiador de projetos\".\n“Normalmente o governo não oferece casa. Aqui tem uma parte do governo federal, uma pequena parte do governo do estado – que inaugura casa que nós fazemos como se fosse dele. Plagiador de projetos”, afirmou.\nEm nota, a Secretaria de Desenvolvimento Urbano e Habitação do governo de São Paulo afirmou que foi Lula \"quem omitiu a participação estadual, enquanto acusava o Estado dessa prática\". \n\"O empreendimento Silvina Audi, entregue em São Bernardo do Campo, contou com investimento tripartite, totalizando R$ 47,2 milhões. O programa Casa Paulista aportou R$ 15 milhões, equivalentes a 32% do empreendimento. A União aportou R$ 21 milhões e a Prefeitura de São Bernardo R$ 10 milhões\", diz o texto (leia a íntegra da nota).\nO presidente também reclamou que a participação federal nas entregas não é citada em algumas ocasiões e fez uma referência às eleições.\n“Ou seja, na verdade, a gente financia a casa, dá mais dinheiro, e muitas vezes o governador inaugura e muitas vezes nem cita o governo federal para agradecer. Isso não tem importância porque eles perderam as eleições e eu vou ter mais quatro anos de mandato nesse país”, declarou.\nLula de óculos escuros é diplomado pelo TSE\nReprodução\nNo ano passado, Lula chegou a adotar a estratégia de carimbar Tarcísio de Freitas, aliado da família Bolsonaro, como seu possível oponente na disputa pela Presidência da República depois que o governador de São Paulo fez ataques públicos ao seu governo. \nSegundo interlocutores do presidente, naquele momento, Lula percebeu que Tarcísio começava a se colocar como um nome ao Palácio do Planalto, inclusive, com um discurso precoce de pré-candidato.\nDepois, o governador de São Paulo passou a demonstrar forte convicção de que ficaria fora da corrida presidencial diante de um cenário de fragmentação da direita.\nTarcísio foi reeleito governador de São Paulo ao derrotar Fernando Haddad (PT) pela segunda vez consecutiva em uma eleição estadual. \nCom 62,65% dos votos válidos, contra 36,42% de Haddad, o governador manteve o comando do estado mais populoso do país para um novo mandato.\nLeia a íntegra da nota da Secretaria de Desenvolvimento Urbano e Habitação:\n\n\"A Secretaria de Desenvolvimento Urbano e Habitação esclarece que, no evento desta sexta-feira (18), o presidente Lula foi quem omitiu a participação estadual, enquanto acusava o Estado dessa prática. O empreendimento Silvina Audi, entregue em São Bernardo do Campo, contou com investimento tripartite, totalizando R$ 47,2 milhões. O programa Casa Paulista aportou R$ 15 milhões, equivalentes a 32% do empreendimento. A União aportou R$ 21 milhões e a Prefeitura de São Bernardo R$ 10 milhões.\nOs aportes do Casa Paulista aos programas federais são decisivos para viabilizar os atendimentos habitacionais. As famílias do Faixa 1 do Minha Casa, Minha Vida somente são atendidas quando há aportes do Estado, uma vez que o teto do programa não é suficiente para cobrir os custos dos empreendimentos em São Paulo. Tanto que mais de 80% dos empreendimentos contam com aportes estaduais, a fundo perdido.\nNunca houve omissão de participação federal ou de qualquer outro ente federativo nas entregas em que houve representantes do estado. Muito pelo contrário, a parceria com a Caixa Econômica Federal sempre foi exaltada como uma união de forças para melhor atender a famílias que mais precisam, sendo um importante pilar na política habitacional do Estado.\"",
+      "summary": "Sem citar Tarcísio, Lula diz que governador é 'plagiador de projetos'\nO presidente Luiz Inácio Lula da Silva (PT) criticou governadores que inauguram moradias financiadas pelo governo federal sem mencionar a participação da União nos projetos. A fala foi feita durante entrega de casas em São Bernardo do Campo, em São Paulo. \nSem citar o nome de Tarcísio de Freitas (Republicanos-SP), governador de São Paulo, Lula disse que o projeto de moradia tem recursos do governo federal e uma pequena parte do governo estadual e chamou o governador de “plagiador de projetos\".\n“Normalmente o governo não oferece casa. Aqui tem uma parte do governo federal, uma pequena parte do governo do estado – que inaugura casa que nós fazemos como se fosse dele. Plagiador de projetos”, afirmou.\nEm nota, a Secretaria de Desenvolvimento Urbano e Habitação do governo de São Paulo afirmou que foi Lula \"quem omitiu a participação estadual, enquanto acusava o Estado dessa prática\". \n\"O empreendimento Silvina Audi, entregue em São Bernardo do Campo, contou com investimento tripartite, totalizando R$ 47,2 milhões. O programa Casa Paulista aportou R$ 15 milhões, equivalentes a 32% do empreendimento. A União aportou R$ 21 milhões e a Prefeitura de São Bernardo R$ 10 milhões\", diz o texto (leia a íntegra da nota).\nA secretaria afirmou ainda que:\nOs aportes do Casa Paulista aos programas federais são decisivos para viabilizar os empreendimentos habitacionais. \nAs famílias do Faixa 1 do Minha Casa, Minha Vida somente são atendidas quando há aportes do governo estadual porque o teto do programa não é suficiente para cobrir os custos dos empreendimentos no estado.\nQue 80% dos empreendimentos dessa faixa contam com aportes estaduais, a fundo perdido.\nO presidente também reclamou que a participação federal nas entregas não é citada em algumas ocasiões e fez uma referência às eleições.\n“Ou seja, na verdade, a gente financia a casa, dá mais dinheiro, e muitas vezes o governador inaugura e muitas vezes nem cita o governo federal para agradecer. Isso não tem importância porque eles perderam as eleições e eu vou ter mais quatro anos de mandato nesse país”, declarou.\nLula de óculos escuros é diplomado pelo TSE\nReprodução\nNo ano passado, Lula chegou a adotar a estratégia de carimbar Tarcísio de Freitas, aliado da família Bolsonaro, como seu possível oponente na disputa pela Presidência da República depois que o governador de São Paulo fez ataques públicos ao seu governo. \nSegundo interlocutores do presidente, naquele momento, Lula percebeu que Tarcísio começava a se colocar como um nome ao Palácio do Planalto, inclusive, com um discurso precoce de pré-candidato.\nDepois, o governador de São Paulo passou a demonstrar forte convicção de que ficaria fora da corrida presidencial diante de um cenário de fragmentação da direita.\nTarcísio foi reeleito governador de São Paulo ao derrotar Fernando Haddad (PT) pela segunda vez consecutiva em uma eleição estadual. \nCom 62,65% dos votos válidos, contra 36,42% de Haddad, o governador manteve o comando do estado mais populoso do país para um novo mandato.\nLeia a íntegra da nota da Secretaria de Desenvolvimento Urbano e Habitação:\n\n\"A Secretaria de Desenvolvimento Urbano e Habitação esclarece que, no evento desta sexta-feira (18), o presidente Lula foi quem omitiu a participação estadual, enquanto acusava o Estado dessa prática. O empreendimento Silvina Audi, entregue em São Bernardo do Campo, contou com investimento tripartite, totalizando R$ 47,2 milhões. O programa Casa Paulista aportou R$ 15 milhões, equivalentes a 32% do empreendimento. A União aportou R$ 21 milhões e a Prefeitura de São Bernardo R$ 10 milhões.\nOs aportes do Casa Paulista aos programas federais são decisivos para viabilizar os atendimentos habitacionais. As famílias do Faixa 1 do Minha Casa, Minha Vida somente são atendidas quando há aportes do Estado, uma vez que o teto do programa não é suficiente para cobrir os custos dos empreendimentos em São Paulo. Tanto que mais de 80% dos empreendimentos contam com aportes estaduais, a fundo perdido.\nNunca houve omissão de participação federal ou de qualquer outro ente federativo nas entregas em que houve representantes do estado. Muito pelo contrário, a parceria com a Caixa Econômica Federal sempre foi exaltada como uma união de forças para melhor atender a famílias que mais precisam, sendo um importante pilar na política habitacional do Estado.\"",
       "tags": [
         "Lula"
       ],
@@ -249,13 +249,13 @@
       "publishedRaw": "Fri, 18 Dec 2026 15:45:25 -0000"
     },
     {
-      "id": "377deb8720b3",
+      "id": "2c580f2c4450",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/fabricio-carpinejar-ha-pessoas-mais-casadas-com-o-celular-do-que-com-o-outro-sentem-mais-a-perda-dele-do-que-o-fim-do-relacionamento.shtml",
-      "summary": "Internet discada, fita cassete, ioiô, papel de carta. Coisas que já foram banais hoje despertam desejo até em quem não viveu as décadas em que eram comuns no dia a dia. Câmeras analógicas e vitrolas voltaram às prateleiras, e há brechós que cobram mais caro do que lojas de roupa nova.\nLeia mais (12/19/2026 - 09h46)",
+      "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
+      "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI, dona do ChatGPT.\nLeia mais (12/19/2026 - 15h00)",
       "tags": [
         "Lula"
       ],
@@ -267,16 +267,16 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "19 Dec 2026 09:46:00 -0300"
+      "publishedRaw": "19 Dec 2026 15:00:00 -0300"
     },
     {
-      "id": "756749817cbc",
+      "id": "81f9f81e7128",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Artistas passam a proibir celulares em shows para público viver o momento",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/artistas-passam-a-proibir-celulares-em-shows-para-publico-viver-o-momento.shtml",
-      "summary": "Capturar lembranças ou viver o momento? Levantar o celular em um show para tirar fotos e gravar vídeos tornou-se um reflexo social, mas a prática incomoda alguns espectadores e artistas. Em certo casos, esse incômodo tem levado à proibição do uso de telas.\nLeia mais (12/19/2026 - 08h45)",
+      "title": "Lula blinda Rouanet de ajuste do plano Moretti com sanção de lei complementar",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml",
+      "summary": "O presidente Lula (PT) sancionou, na última sexta-feira (18), a Lei Complementar nº 242, que prevê benefícios tributários para o fomento cultural, além de outras áreas, como as Parcerias para o Desenvolvimento Produtivo (PDP) do SUS e a Copa do Mundo Feminina da Fifa de 2027. Com isso, mecanismos como a Lei Rouanet e Lei do Audiovisual não sofrerão cortes ligados ao pacote de ajuste fiscal do chamado plano Moretti, aprovado pela Câmara dos Deputados no final de novembro.\nLeia mais (12/19/2026 - 14h34)",
       "tags": [
         "Lula"
       ],
@@ -288,28 +288,7 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "19 Dec 2026 08:45:00 -0300"
-    },
-    {
-      "id": "3f233d781a5f",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 00:56:25 +0000"
+      "publishedRaw": "19 Dec 2026 14:34:00 -0300"
     },
     {
       "id": "f0a59b2b3ecf",
@@ -331,6 +310,27 @@
       ],
       "score": 85,
       "publishedRaw": "Sat, 19 Dec 2026 01:12:44 +0000"
+    },
+    {
+      "id": "3f233d781a5f",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
+      "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 85,
+      "publishedRaw": "Sat, 19 Dec 2026 00:56:25 +0000"
     },
     {
       "id": "dc01b52b3b82",
@@ -375,13 +375,13 @@
       "publishedRaw": "Fri, 18 Dec 2026 20:24:38 +0000"
     },
     {
-      "id": "04b80b6a315f",
+      "id": "531e0c2f067f",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "R$ 68,7 bilhões de emendas é quase um assalto, diz Lula",
-      "link": "https://www.poder360.com.br/poder-governo/r-687-bilhoes-de-emendas-e-quase-um-assalto-diz-lula/",
-      "summary": "Presidente critica Orçamento aprovado pelo Congresso e diz que tema pode ser a 1ª disputa do novo mandato",
+      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+      "link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-10/",
+      "summary": "Petista confirmou 4 nomes para a Esplanada a partir de janeiro de 2027; Padilha continuará na Saúde e Elias Rosa assumirá a Defesa",
       "tags": [
         "Lula"
       ],
@@ -393,16 +393,16 @@
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 13:17:00 +0000"
+      "publishedRaw": "Sat, 19 Dec 2026 17:32:43 +0000"
     },
     {
-      "id": "2f38e373c64f",
+      "id": "7f38728aaf8e",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Pessimismo com o futuro quase dobra ao longo de Lula 3",
-      "link": "https://www.poder360.com.br/poderdata/pessimismo-com-o-futuro-quase-dobra-ao-longo-de-lula-3/",
-      "summary": "Taxa dos que esperam uma piora na própria vida nos próximos 6 meses passou de 19% para 37%; percentual de otimistas caiu de 46% para 33%",
+      "title": "Lula passou 173 dias fora do Brasil em 4 anos do 3º mandato",
+      "link": "https://www.poder360.com.br/poder-governo/lula-passou-173-dias-fora-do-brasil-em-4-anos-do-3o-mandato/",
+      "summary": "Presidente fez 52 viagens a 43 países desde 2023, ano que concentrou o maior tempo no exterior",
       "tags": [
         "Lula"
       ],
@@ -414,7 +414,29 @@
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 13:00:05 +0000"
+      "publishedRaw": "Sat, 19 Dec 2026 17:30:07 +0000"
+    },
+    {
+      "id": "e633d18d45c6",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml",
+      "summary": "Depois de acenar para fora da esquerda ao confirmar Luiz Carlos Trabuco como ministro da Fazenda e Geraldo Alckmin (PSB) como chefe da Segurança Pública, o presidente Lula (PT) deve aumentar o número de petistas no primeiro escalão de seu próximo mandato em relação ao início de seu atual governo, em 2023.\nLeia mais (12/19/2026 - 12h03)",
+      "tags": [
+        "esquerda",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "G1 - Economia",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "19 Dec 2026 12:03:00 -0300"
     },
     {
       "id": "a4222f8028f4",
@@ -501,6 +523,45 @@
       "publishedRaw": "Thu, 17 Dec 2026 16:42:16 GMT"
     },
     {
+      "id": "73c617cab595",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Governo Trump dribla Congresso para vender quase US$ 7 bilhões em armamentos para Israel",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-dribla-congresso-para-vender-quase-us-7-bilhoes-em-armamentos-para-israel.shtml",
+      "summary": "O governo do presidente dos Estados Unidos, Donald Trump, tomou medidas, nesta sexta-feira (18), para viabilizar a venda de quase US$ 7 bilhões em armamentos ofensivos para Israel, apesar da oposição de importantes parlamentares democratas.\nLeia mais (12/19/2026 - 12h33)",
+      "tags": [
+        "Congresso",
+        "armamento"
+      ],
+      "crossOutlets": [
+        "G1 - Economia",
+        "G1 - Mundo",
+        "G1 - Política"
+      ],
+      "score": 78,
+      "publishedRaw": "19 Dec 2026 12:33:00 -0300"
+    },
+    {
+      "id": "ad3d606123b1",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
+      "summary": "Valdo: Congresso joga contra ajuste fiscal que ele mesmo aprovou\nO Congresso Nacional jogou contra o mesmo ajuste fiscal ao aprovar o Orçamento Geral da União de 2027 e derrubar vetos do presidente Lula. \nResistiu ao corte de emendas parlamentares de 30% proposto pelo governo, aceitou 10%, mas na prática não vai ter corte de verdade nas verbas que deputados e senadores destinam para suas bases eleitorais.\nAlém disso, a PEC do Ajuste Fiscal aprovada na semana passada prevê que não devem ser concedidos reajustes salariais acima da inflação enquanto a dívida pública bruta estiver em alta. E ela está. \nPois bem, o Congresso que aprovou uma coisa na semana passada, acabou fazendo exatamente o contrário ao derrubar vetos do presidente Lula a reajustes salariais concedidos irregularmente no apagar das luzes do governo Bolsonaro.\nSessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nEm resumo, o mesmo Congresso que acelerou o passo para ajudar o governo a equilibrar suas contas públicas, dando um belo exemplo, mudou de lado nesta semana e deu um baita de mau exemplo. \nAprovou um Orçamento Geral da União com um recorde de mais de R$ 68,7 bilhões de emendas e uma nova modalidade de emenda. \nCom isso, na prática, se o governo fizer o corte de 10% nas emendas, elas vão ficar num patamar acima do que o Congresso recebeu neste ano, na casa de R$ 60 bilhões.\nTraduzindo, em vez de cortar, os deputados e senadores aumentaram suas verbas. E isso para um ano que não tem eleição, quando os parlamentares bem que poderiam dar um bom exemplo e mostrar para os brasileiros que eles estão, de fato, contribuindo para combater o desequilíbrio das contas públicas. \nSem um ajuste fiscal que de fato segure o aumento da dívida pública, os juros não vão cair, a economia vai continuar desacelerando e quem pagará a conta é o brasileiro.\nEm relação ao veto do presidente Lula derrubado pelo Congresso, que vai garantir o aumento de salários do Judiciário e Legislativo, a conta extra será de R$ 3,7 bilhões. Sem que os parlamentares digam de onde sairá o dinheiro para bancar a conta. \nOs servidores merecem aumento salarial, com certeza, mas não deveriam obter reajuste real em tempo de crise nas contas públicas.\nOu seja, o Congresso vai terminando o ano prestando um desserviço ao país. Deveria ter ficado no ritmo da semana passada, quando, de fato, ajudou o país. \nAgora, quem vai ter mais trabalho será o futuro ministro da Fazenda, Luiz Carlos Trabuco, que terá de fazer correções de rumo ao longo do próximo ano, que será mais difícil do que este. \nUm sinal disso foi a revisão do crescimento econômico de 2027 feito pelo Banco Central: caiu de 1,4% para 0,7% do PIB.",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Mundo"
+      ],
+      "score": 77,
+      "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
+    },
+    {
       "id": "5990b6b008c0",
       "source": "Estadão",
       "tipo": "mainstream",
@@ -513,10 +574,9 @@
         "Michelle Bolsonaro"
       ],
       "crossOutlets": [
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 80,
+      "score": 76,
       "publishedRaw": "Sat, 19 Dec 2026 00:47:19 +0000"
     },
     {
@@ -531,10 +591,9 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
-        "Estadão",
-        "Poder360"
+        "Estadão"
       ],
-      "score": 79,
+      "score": 74,
       "publishedRaw": "Fri, 18 Dec 2026 16:58:31 -0000"
     },
     {
@@ -549,10 +608,9 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 79,
+      "score": 74,
       "publishedRaw": "Fri, 18 Dec 2026 18:38:34 +0000"
     },
     {
@@ -567,83 +625,10 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 79,
-      "publishedRaw": "Fri, 18 Dec 2026 15:50:59 +0000"
-    },
-    {
-      "id": "ad3d606123b1",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
-      "summary": "Valdo: Congresso joga contra ajuste fiscal que ele mesmo aprovou\nO Congresso Nacional jogou contra o mesmo ajuste fiscal ao aprovar o Orçamento Geral da União de 2027 e derrubar vetos do presidente Lula. \nResistiu ao corte de emendas parlamentares de 30% proposto pelo governo, aceitou 10%, mas na prática não vai ter corte de verdade nas verbas que deputados e senadores destinam para suas bases eleitorais.\nAlém disso, a PEC do Ajuste Fiscal aprovada na semana passada prevê que não devem ser concedidos reajustes salariais acima da inflação enquanto a dívida pública bruta estiver em alta. E ela está. \nPois bem, o Congresso que aprovou uma coisa na semana passada, acabou fazendo exatamente o contrário ao derrubar vetos do presidente Lula a reajustes salariais concedidos irregularmente no apagar das luzes do governo Bolsonaro.\nSessão do Congresso votou vetos presidenciais nesta quinta-feira (17)\nVinicius Loures/Câmara dos Deputados\nEm resumo, o mesmo Congresso que acelerou o passo para ajudar o governo a equilibrar suas contas públicas, dando um belo exemplo, mudou de lado nesta semana e deu um baita de mau exemplo. \nAprovou um Orçamento Geral da União com um recorde de mais de R$ 68,7 bilhões de emendas e uma nova modalidade de emenda. \nCom isso, na prática, se o governo fizer o corte de 10% nas emendas, elas vão ficar num patamar acima do que o Congresso recebeu neste ano, na casa de R$ 60 bilhões.\nTraduzindo, em vez de cortar, os deputados e senadores aumentaram suas verbas. E isso para um ano que não tem eleição, quando os parlamentares bem que poderiam dar um bom exemplo e mostrar para os brasileiros que eles estão, de fato, contribuindo para combater o desequilíbrio das contas públicas. \nSem um ajuste fiscal que de fato segure o aumento da dívida pública, os juros não vão cair, a economia vai continuar desacelerando e quem pagará a conta é o brasileiro.\nEm relação ao veto do presidente Lula derrubado pelo Congresso, que vai garantir o aumento de salários do Judiciário e Legislativo, a conta extra será de R$ 3,7 bilhões. Sem que os parlamentares digam de onde sairá o dinheiro para bancar a conta. \nOs servidores merecem aumento salarial, com certeza, mas não deveriam obter reajuste real em tempo de crise nas contas públicas.\nOu seja, o Congresso vai terminando o ano prestando um desserviço ao país. Deveria ter ficado no ritmo da semana passada, quando, de fato, ajudou o país. \nAgora, quem vai ter mais trabalho será o futuro ministro da Fazenda, Luiz Carlos Trabuco, que terá de fazer correções de rumo ao longo do próximo ano, que será mais difícil do que este. \nUm sinal disso foi a revisão do crescimento econômico de 2027 feito pelo Banco Central: caiu de 1,4% para 0,7% do PIB.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Economia",
-        "G1 - Mundo"
-      ],
-      "score": 77,
-      "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
-    },
-    {
-      "id": "455d5e6cc03b",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Bolsonaro pede para receber Jair Renan e família de Michelle no Natal",
-      "link": "https://www.poder360.com.br/poder-gente/bolsonaro-pede-para-receber-jair-renan-e-familia-de-michelle-no-natal/",
-      "summary": "Pedido do ex-presidente inclui os pais e irmãos da ex-primeira-dama e senadora eleita",
-      "tags": [
-        "Bolsonaro",
-        "família"
-      ],
-      "crossOutlets": [
-        "Estadão",
         "G1 - Política"
       ],
-      "score": 76,
-      "publishedRaw": "Sat, 19 Dec 2026 13:47:41 +0000"
-    },
-    {
-      "id": "3926790c058a",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Ricardo Lísias compila série impressionante de artistas censurados",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ricardo-lisias-compila-serie-impressionante-de-artistas-censurados.shtml",
-      "summary": "De quem, de quê o artista criativo tem medo, hoje? Do aparato de Estado, da censura, da Justiça, da polícia? Do julgamento do público? Da extrema direita? Da correção política?\nLeia mais (12/19/2026 - 10h00)",
-      "tags": [
-        "censura"
-      ],
-      "crossOutlets": [
-        "Estadão"
-      ],
-      "score": 73,
-      "publishedRaw": "19 Dec 2026 10:00:00 -0300"
-    },
-    {
-      "id": "60ab03c83e98",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Moraes ‘não quer ser vítima’ de sátira após caso Master, diz escritor que teve obra censurada",
-      "link": "https://www.estadao.com.br/politica/moraes-nao-quer-ser-vitima-de-satira-apos-caso-master-diz-escritor-que-teve-obra-censurada/",
-      "summary": "",
-      "tags": [
-        "censura"
-      ],
-      "crossOutlets": [
-        "Folha de São Paulo"
-      ],
-      "score": 73,
-      "publishedRaw": "Sat, 19 Dec 2026 08:30:00 +0000"
+      "score": 74,
+      "publishedRaw": "Fri, 18 Dec 2026 15:50:59 +0000"
     },
     {
       "id": "7063b8bd9c95",
@@ -657,7 +642,7 @@
         "Congresso"
       ],
       "crossOutlets": [
-        "BBC Brasil",
+        "Folha de São Paulo",
         "G1 - Mundo",
         "G1 - Política"
       ],
@@ -676,7 +661,7 @@
         "Congresso"
       ],
       "crossOutlets": [
-        "BBC Brasil",
+        "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política"
       ],
@@ -684,38 +669,19 @@
       "publishedRaw": "Fri, 18 Dec 2026 12:01:22 -0000"
     },
     {
-      "id": "ed850bea2ef7",
-      "source": "BBC Brasil",
-      "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-      "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
-      "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "G1 - Economia",
-        "G1 - Mundo",
-        "G1 - Política"
-      ],
-      "score": 72,
-      "publishedRaw": "Fri, 18 Dec 2026 11:25:23 GMT"
-    },
-    {
-      "id": "decf333e8d62",
-      "source": "Folha de São Paulo",
+      "id": "60ab03c83e98",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Ataque mata família em Gaza; Israel diz ter 'atingido terrorista do Hamas'",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-mata-familia-em-gaza-israel-diz-ter-atingido-terrorista-do-hamas.shtml",
-      "summary": "Forças israelenses mataram um homem palestino, sua esposa e a sobrinha do casal neste sábado (19), na região central da Faixa de Gaza, segundo um hospital local. O Exército de Israel, por sua vez, afirmou ter \"atingido um terrorista do Hamas\".\nLeia mais (12/19/2026 - 10h47)",
+      "title": "Moraes ‘não quer ser vítima’ de sátira após caso Master, diz escritor que teve obra censurada",
+      "link": "https://www.estadao.com.br/politica/moraes-nao-quer-ser-vitima-de-satira-apos-caso-master-diz-escritor-que-teve-obra-censurada/",
+      "summary": "",
       "tags": [
-        "família"
+        "censura"
       ],
       "crossOutlets": [],
-      "score": 58,
-      "publishedRaw": "19 Dec 2026 10:47:00 -0300"
+      "score": 68,
+      "publishedRaw": "Sat, 19 Dec 2026 08:30:00 +0000"
     }
   ]
 }
