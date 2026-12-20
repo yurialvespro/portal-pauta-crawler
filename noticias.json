@@ -1,28 +1,26 @@
 {
-  "generated_at": "2026-12-20T00:38:37.300938+00:00",
+  "generated_at": "2026-12-20T05:59:47.411596+00:00",
   "items": [
     {
-      "id": "60630055164d",
-      "source": "CNN Brasil",
+      "id": "2a99c99d5741",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Governo Lula publica MP após acordo do BRB ser homologado por Fux no STF",
-      "link": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/",
-      "summary": "Medida prevê que o DF constitua uma empresa pública não financeira para assumir as obrigações da instituição",
+      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
+      "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+      "summary": "",
       "tags": [
         "STF",
-        "Lula"
+        "TSE"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
+        "CNN Brasil",
         "G1 - Política",
         "Poder360"
       ],
-      "score": 90,
-      "publishedRaw": "Sat, 19 Dec 2026 22:23:31 +0000"
+      "score": 88,
+      "publishedRaw": "Sat, 19 Dec 2026 15:49:06 +0000"
     },
     {
       "id": "458b0a08cfe9",
@@ -157,13 +155,13 @@
       "publishedRaw": "Fri, 18 Dec 2026 15:45:25 -0000"
     },
     {
-      "id": "d90c87f09037",
+      "id": "02c8d5cd49c8",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "'Duvido que todo o contingente do canal cumpra cegamente os comandos', diz leitora sobre grupo 'Exército do Lula'",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/duvido-que-todo-o-contingente-do-canal-cumpra-cegamente-os-comandos-diz-leitora-sobre-grupo-exercito-do-lula.shtml",
-      "summary": "'Exército do Lula'\nLeia mais (12/19/2026 - 19h40)",
+      "title": "Lula faz você achar que deve, mas entreguei além das expectativas, diz Haddad",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-faz-voce-achar-que-deve-mas-entreguei-alem-das-expectativas-diz-haddad.shtml",
+      "summary": "Fernando Haddad recebeu a Folha na semana passada em sua casa, em São Paulo, para uma entrevista -a primeira desde que, num encontro com Lula, ficou decidido que ele não participaria do quarto governo do petista.\nLeia mais (12/19/2026 - 23h00)",
       "tags": [
         "Lula"
       ],
@@ -176,16 +174,16 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "19 Dec 2026 19:40:00 -0300"
+      "publishedRaw": "19 Dec 2026 23:00:00 -0300"
     },
     {
-      "id": "91b976c3466d",
+      "id": "2d84f9fbb4b6",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
-      "summary": "A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista no centro do Rio de Janeiro no início da tarde deste sábado (19). Ela participava ao vivo do telejornal SBT Notícias, que chegou a exibir imagens do rosto do ladrão.\nLeia mais (12/19/2026 - 18h18)",
+      "title": "Lula, na onda azul, mudou de estilo para tratar com Trump",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml",
+      "summary": "Com a derrota republicana nas eleições americanas, Lula mostrou na reunião do G20 em Miami que mudou de estilo para tratar com Donald Trump. Rebarbou as presepadas do anfitrião e instruiu a delegação brasileira a não assinar o comunicado final do encontro.\nLeia mais (12/19/2026 - 23h00)",
       "tags": [
         "Lula"
       ],
@@ -198,29 +196,7 @@
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "19 Dec 2026 18:18:00 -0300"
-    },
-    {
-      "id": "f8c9ed52091e",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
-      "summary": "O governo de Luiz Inácio Lula da Silva (PT) publicou neste sábado (19) uma medida provisória instituindo o regime jurídico para executar o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de Brasília), após o rombo provocado por operações fraudulentas com o Banco Master, de Daniel Vorcaro.\nLeia mais (12/19/2026 - 18h06)",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Economia",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "19 Dec 2026 18:06:00 -0300"
+      "publishedRaw": "19 Dec 2026 23:00:00 -0300"
     },
     {
       "id": "e1b38749ae74",
@@ -355,6 +331,28 @@
       "publishedRaw": "Sat, 19 Dec 2026 00:30:01 +0000"
     },
     {
+      "id": "e30745be898e",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
+      "link": "https://www.poder360.com.br/poder-congresso/janones-rebate-roberto-freire-por-criticas-ao-exercito-do-lula/",
+      "summary": "Ex-ministro questionou estratégia de comunicação dos aliados do petista;  na resposta, deputado ironiza atuação da oposição e da imprensa",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 85,
+      "publishedRaw": "Sun, 20 Dec 2026 01:42:33 +0000"
+    },
+    {
       "id": "b2c5eb2736ae",
       "source": "Poder360",
       "tipo": "mainstream",
@@ -377,28 +375,6 @@
       "publishedRaw": "Sun, 20 Dec 2026 00:13:07 +0000"
     },
     {
-      "id": "a33a9953a2bc",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
-      "link": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/",
-      "summary": "Medida estabelece regras para transferência de depósitos judiciais e execução do acordo homologado por Luiz Fux no STF",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Sat, 19 Dec 2026 22:23:30 +0000"
-    },
-    {
       "id": "f94572594226",
       "source": "G1 - Política",
       "tipo": "mainstream",
@@ -411,8 +387,8 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão"
+        "Estadão",
+        "Poder360"
       ],
       "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 13:58:15 -0000"
@@ -430,31 +406,11 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
-        "Estadão"
+        "Estadão",
+        "Poder360"
       ],
       "score": 84,
       "publishedRaw": "Fri, 18 Dec 2026 13:25:49 -0000"
-    },
-    {
-      "id": "2a99c99d5741",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
-      "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-      "summary": "",
-      "tags": [
-        "STF",
-        "TSE"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "G1 - Política"
-      ],
-      "score": 84,
-      "publishedRaw": "Sat, 19 Dec 2026 15:49:06 +0000"
     },
     {
       "id": "4c004d6b03e3",
@@ -468,12 +424,51 @@
         "STF"
       ],
       "crossOutlets": [
-        "CNN Brasil",
+        "Estadão",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 18 Dec 2026 19:41:21 GMT"
+    },
+    {
+      "id": "3aa3a325b3ee",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Ex-candidato do PT pede que Fachin leve caso Dallagnol ao plenário do STF",
+      "link": "https://www.poder360.com.br/poder-justica/ex-candidato-do-pt-pede-que-fachin-leve-caso-dallagnol-ao-plenario-do-stf/",
+      "summary": "Defesa de ex-candidato do PT quer suspensão da liminar de Fux que garantiu a diplomação do senador eleito",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
         "Estadão",
         "G1 - Política"
       ],
       "score": 84,
-      "publishedRaw": "Fri, 18 Dec 2026 19:41:21 GMT"
+      "publishedRaw": "Sun, 20 Dec 2026 01:25:01 +0000"
+    },
+    {
+      "id": "470629bfe675",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
+      "link": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
+      "summary": "Campanha de Lula pede a inelegibilidade dos investigados; corregedor-geral da Justiça Eleitoral determinou a preservação de provas e deu cinco dias para apresentação das defesas",
+      "tags": [
+        "Bolsonaro",
+        "Flávio Bolsonaro",
+        "TSE"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 83,
+      "publishedRaw": "Sun, 20 Dec 2026 00:45:01 +0000"
     },
     {
       "id": "6b74db170398",
@@ -496,50 +491,6 @@
       ],
       "score": 82,
       "publishedRaw": "Sat, 19 Dec 2026 21:10:21 -0000"
-    },
-    {
-      "id": "a4222f8028f4",
-      "source": "G1 - Economia",
-      "tipo": "mainstream",
-      "category": "Economia",
-      "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que é necessário ajustar as contas e \"tomar cuidado\" com o Orçamento para que o Brasil possa voltar a crescer. Lula negou que esteja fazendo cortes, mas que está \"fazendo o que cada um tem que fazer\".  \n\"Nenhum de nós pode gastar mais do que ganha. É bonito gastar mais do que ganha, mas chega um dia que a gente tem que pagar a conta e quando vai pagar a conta a gente percebe que não tem dinheiro e, se errar no cáculo, quem paga não é o Lula, é o povo brasileiro\", disse o petista.\nO presidente deu a declaração durante cerimônia alusiva à ExpoCatadores 2026 e ao Natal dos Catadores e Catadoras, em São Paulo. O futuro ministro da Fazenda, Luiz Carlos Trabuco, também participou do evento.\nNa ocasião, o petista sancionou uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos.\nAgora no g1\nA medida busca incentivar a reciclagem e aumentar a renda de trabalhadores que vivem da coleta de resíduos.\nCom a nova regra, empresas que compram materiais recicláveis poderão ter mais vantagens na hora de pagar impostos. Já os catadores que trabalham por conta própria terão benefícios tributários nas atividades de coleta e venda dos materiais.\nA lei também prevê mudanças na cobrança de impostos sobre a compra e a venda de resíduos sólidos. A ideia é facilitar a negociação entre catadores, cooperativas e empresas, tornando a compra de materiais recicláveis mais atrativa para a indústria.\nAlém da sanção, o governo anunciou R$ 274 milhões em investimentos e novos programas para fortalecer a reciclagem no país, apoiar cooperativas e melhorar as condições de trabalho dos catadores.\nFuturo ministro\nLula usou parte do discurso para agradecer a presença de Trabuco, que estava sentado na primeira fileira da plateia. O presidente afirmou que ficou muito feliz ao ver o futuro ministro presente no evento social porque são os mais pobres que o governo precisa tratar \"com carinho\".\n\"É essa gente que a gente precisa tratar com carinho, que precisa comer três vezes por dia, essa gente que precisa ganhar um pouco mais, ter educação gratuita, que a gente precisa colocar dinheiro para os filhos serem doutores, sociólogo, porque nós temos que fazer esse país se transformar em país de padrão de classe média\", disse o presidente.\n\"Eu não vou fazer nada contra um banqueiro ou contra um empresário, mas eu tenho preferências. E minha preferencia são os trabalhadores, pedreiros, catadores de material, funcionário publico, pequeno advogado, profissional liberal\", destacou. \nCongresso aprovou Orçamento \nO Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, o primeiro ano do novo mandato do presidente Lula.\nNa semana passada, os parlamentares aprovaram um pacote de medidas para reequilibrar as contas públicas nos próximos anos e conter o avanço da dívida pública.\nCom as mudanças, o governo terá novos mecanismos para reduzir despesas, entre eles a possibilidade de limitar as emendas parlamentares.\nO orçamento aprovado trouxe um montante recorde de recursos que ficarão sob a influência de deputados e senadores: R$ 68,7 bilhões. Em 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões.\nO governo deverá arrecadar mais com a aprovação das duas etapas do ajuste fiscal, que, além de preverem a redução de gastos, incluem o corte de benefícios fiscais e o aumento de tributos.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 16:21:14 -0000"
-    },
-    {
-      "id": "68359610b260",
-      "source": "G1 - Economia",
-      "tipo": "mainstream",
-      "category": "Economia",
-      "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta sexta-feira (18) uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos. \nA medida busca incentivar a reciclagem e aumentar a renda de trabalhadores que vivem da coleta de resíduos.\nO presidente assinou a sanção durante o evento \"Natal dos Catadores\", que é organizado pela Associação Nacional dos Catadores em São Paulo. Lula mantém a tradição de se encontrar com a categoria desde 2003.\nO futuro ministro da Fazenda, Luiz Carlos Trabuco, também participa do evento.\n\"Essa manifestação de hoje aqui, não só de catadoras e catadores, mas companheiros de entidade, nao é só ato de entrega de lei, o que estamos fazendo aqui é dando para voces a possibilidade de virarem cidadãos e cidadãs de primeira classe nesse país\", disse o petista.\nAgora no g1\nCom a nova regra, empresas que compram materiais recicláveis poderão ter mais vantagens na hora de pagar impostos. Já os catadores que trabalham por conta própria terão benefícios tributários nas atividades de coleta e venda dos materiais.\nA lei também prevê mudanças na cobrança de impostos sobre a compra e a venda de resíduos sólidos. A ideia é facilitar a negociação entre catadores, cooperativas e empresas, tornando a compra de materiais recicláveis mais atrativa para a indústria.\nAlém da sanção, o governo anunciou R$ 274 milhões em investimentos e novos programas para fortalecer a reciclagem no país, apoiar cooperativas e melhorar as condições de trabalho dos catadores.\nLula e Janja durante \"Natal dos Catadores\" em 2026\nRicardo Stuckert / PR\nPopulação em situação de rua\nDurante o discurso no evento, Lula disse que é preciso discutir o que fazer para dar condições de moradia às pessoas em situação de rua. \n\"Eu acho que temos que discutir definitivamente o que fazer como acabar com os moradores de rua dando oportunidade para estudar, trabalhar, voltarem a ter vida muito normal com suas famílias ou constituir família. Não quero que o filho de voces seja catador de material reciclável. Quero que o filho de voces entre na universidade, seja doutor e ajude vocês\", afirmou. \n\"É esse passo gigante que temos que dar. Como transforma cooperativa em empresas para dar passo profissional. É esse passo, Boulos, que temos que pensar daqui pra frente\", prosseguiu.\nCorte de gastos\nAinda durante o pronunciamento, Lula afirmou que o governo precisa controlar os gastos e não pode gastar mais do que arrecada. \nAo comentar críticas a medidas de contenção de despesas, o presidente negou que esteja promovendo cortes e disse que a responsabilidade com as contas públicas é necessária para evitar que a população arque com os custos de eventuais erros na gestão do dinheiro público.\nSegundo ele, gastar mais do que se ganha pode parecer positivo em um primeiro momento, mas a conta chega depois. \"Se errar no cálculo, quem paga não é o Lula, é o povo brasileiro\", afirmou.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 82,
-      "publishedRaw": "Fri, 18 Dec 2026 15:45:25 -0000"
     },
     {
       "id": "2264d9a2890b",
@@ -598,9 +549,10 @@
         "Michelle Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 76,
+      "score": 80,
       "publishedRaw": "Sat, 19 Dec 2026 00:47:19 +0000"
     },
     {
@@ -615,9 +567,10 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "Estadão"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 16:58:31 -0000"
     },
     {
@@ -632,9 +585,10 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 18:38:34 +0000"
     },
     {
@@ -649,44 +603,11 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "G1 - Política"
       ],
-      "score": 74,
+      "score": 79,
       "publishedRaw": "Fri, 18 Dec 2026 15:50:59 +0000"
-    },
-    {
-      "id": "d3734ee664f3",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Herson Capri critica cancelamento de peça de Edwin Luisi: 'Uma censura artística'",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/herson-capri-critica-cancelamento-de-peca-de-edwin-luisi-uma-censura-artistica.shtml",
-      "summary": "Diretor do monólogo \"Eu Sou Minha Própria Mulher\", estrelado por Edwin Luisi, Herson Capri se pronunciou nesta sexta-feira (18) sobre a retirada do espetáculo da programação do festival de teatro Porto Verão Alegre. A decisão foi tomada após integrantes do movimento trans questionarem a escalação de um ator cisgênero para interpretar Charlotte von Mahlsdorf, uma travesti alemã.\nLeia mais (12/19/2026 - 19h28)",
-      "tags": [
-        "censura"
-      ],
-      "crossOutlets": [
-        "Estadão"
-      ],
-      "score": 73,
-      "publishedRaw": "19 Dec 2026 19:28:00 -0300"
-    },
-    {
-      "id": "60ab03c83e98",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Moraes ‘não quer ser vítima’ de sátira após caso Master, diz escritor que teve obra censurada",
-      "link": "https://www.estadao.com.br/politica/moraes-nao-quer-ser-vitima-de-satira-apos-caso-master-diz-escritor-que-teve-obra-censurada/",
-      "summary": "",
-      "tags": [
-        "censura"
-      ],
-      "crossOutlets": [
-        "Folha de São Paulo"
-      ],
-      "score": 73,
-      "publishedRaw": "Sat, 19 Dec 2026 08:30:00 +0000"
     },
     {
       "id": "ad3d606123b1",
@@ -706,6 +627,21 @@
       "publishedRaw": "Fri, 18 Dec 2026 13:02:50 -0000"
     },
     {
+      "id": "60ab03c83e98",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Moraes ‘não quer ser vítima’ de sátira após caso Master, diz escritor que teve obra censurada",
+      "link": "https://www.estadao.com.br/politica/moraes-nao-quer-ser-vitima-de-satira-apos-caso-master-diz-escritor-que-teve-obra-censurada/",
+      "summary": "",
+      "tags": [
+        "censura"
+      ],
+      "crossOutlets": [],
+      "score": 68,
+      "publishedRaw": "Sat, 19 Dec 2026 08:30:00 +0000"
+    },
+    {
       "id": "7063b8bd9c95",
       "source": "G1 - Economia",
       "tipo": "mainstream",
@@ -723,6 +659,36 @@
       "publishedRaw": "Sat, 19 Dec 2026 06:00:00 -0000"
     },
     {
+      "id": "bc7466d5c4d9",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "MC Guimê será pai pela segunda vez: 'Nossa família está crescendo'",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/mc-guime-sera-pai-pela-segunda-vez-nossa-familia-esta-crescendo.shtml",
+      "summary": "Poucos dias depois de comemorar o primeiro aniversário da filha, Yarin, MC Guimê anunciou, neste sábado (19), que será pai pela segunda vez. O cantor e a esposa, a empresária e influenciadora Fernanda Stroschein, compartilharam a novidade em um vídeo publicado no Instagram, no qual os três aparecem vestidos de branco.\nLeia mais (12/19/2026 - 22h57)",
+      "tags": [
+        "família"
+      ],
+      "crossOutlets": [],
+      "score": 58,
+      "publishedRaw": "19 Dec 2026 22:57:00 -0300"
+    },
+    {
+      "id": "9fecd83f526c",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+      "summary": "As principais entidades empresariais do país apoiaram a decisão do governo federal de aceitar adiar o início da reforma tributária. A avaliação é que a medida ajuda pequenas e médias empresas a se adaptar às novas regras.\nA reforma tributária está prevista para começar em 1º de janeiro, com a cobrança do novo tributo sobre consumo (Contribuição sobre Bens e Serviços, ou CBS), do Imposto sobre Bens e Serviços (IBS) e do imposto seletivo, conhecido como \"imposto do pecado\".\nO governo informou informou no sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. \n\"Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS [com alíquota marginal] e do Imposto Seletivo\", informou o Ministério da Fazenda. \nEm nota, a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação Nacional da Indústria (CNI), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) afirmaram que a decisão do governo federal \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário, especialmente para as pequenas e médias empresas\".\n\"Na avaliação das entidades, a prorrogação do prazo contribui para mitigar riscos e evitar prejuízos às atividades econômicas já nos primeiros dias de 2027. Diante dos desafios enfrentados pelas empresas neste fim de ano, parte da cadeia produtiva não dispôs de tempo suficiente para promover as adaptações necessárias ao cumprimento das novas obrigações fiscais\", diz trecho da nota.\nAs entidades disseram defender adiamento de seis meses, mas entendem que os 60 dias propostos pelo governo \"amplia as condições para que o setor produtivo se ajuste às novas exigências tributárias\". Por fim, defenderam a implantação da reforma de modo gradual, \"com segurança jurídica e previsibilidade para as empresas\" (leia a íntegra no final do texto).\nProposta do governo\n➡️O Ministério da Fazenda explicou que, caso o acordo seja aprovado e homologado pelo STF, os testes permanecerão nos meses de janeiro e fevereiro, com PIS, Cofins, IPI e IOF-Seguros permanecendo em vigor até 28 de fevereiro de 2027. \"Ou seja, o acordo não suspende a exigibilidade de tributos\", explicou o governo federal.\n➡️Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano.\n🔎 Criado pela reforma tributária sobre o consumo, o \"imposto do pecado\" começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. (Veja mais abaixo como vai funcionar a tributação.)\nSecretário da Receita fala sobre reforma tributária e combate a fraudes\nEntidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. \nElas citaram, entre outros fatores, regulamentação tardia e insegurança operacional. O pedido, porém, não foi aceito pelo STF, que determinou, nesta semana, o início da CBS logo em janeiro de 2027.\nAté então, o Ministério da Fazenda e a Receita Federal estavam relutantes em atender ao pedido das confederações para adiar o início dos novos tributos. A CBS estava prevista para janeiro e o imposto do pecado para fevereiro.\nO Ministério da Fazenda explicou que, até que o acordo seja eventualmente aprovado pelo Supremo, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027. \"As empresas portanto precisam continuar se preparando para essa data\", informou.\nApós o anúncio da proposta de prorrogação do prazo, as entidades que representam as empresas disseram que a medida \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário\". (Veja a nota na íntegra ao final do texto.)\n🔎A CBS substituirá o PIS, a Contribuição para Financiamento da Seguridade Social (Cofins) e, também, uma parte do Imposto Sobre Produtos Industrializados (IPI).\n🔎 Se o acordo for aceito, o PIS e a Cofins serão extintas em fevereiro 2026, enquanto o IPI permanecerá somente para itens produzidos na Zona Franca de Manaus (ZFM) — mas com tributação efetiva somente no resto do país.\n🔎Caso o acordo seja firmado, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano.\nSe confirmado o Acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, avaliou o Ministério da Fazenda.\n\"A União e o Comitê Gestor do IBS continuarão dando as bases para esta adaptação. Além disso, o Acordo reitera a posição já adotada pelo Fisco: em 2027 serão priorizadas a orientação e a regularização de inconsistências\", concluiu a pasta.\nImposto dos estados e municípios\nLula sanciona texto que regulamenta a reforma tributária\nRicardo Stuckert / PR\nAlém da CBS do governo federal, a reforma tributária também contempla a cobrança do IBS estadual e municipal, que terá uma alíquota marginal, de 0,1% em 2027 e em 2028.\nA partir de 2029, os estados e municípios começam a aumentar, gradualmente, a cobrança do IBS, até 2032. A cobrança integral começa em 2033.\nAssim que a alíquota cheia estiver sendo cobrada, estimativas apontam que o imposto sobre o consumo do governo federal, dos estados e dos municípios poderia ser maior do que 30% em 2033 — o primeiro ano com tributação cheia —, uma das maiores alíquotas do mundo.\n▶️Este cálculo, que considerou uma CBS de 11,3%, mostrava que a tributação sobre o consumo do Brasil ficaria acima do registrado nos países ricos.\n▶️Com a queda da alíquota para 10,5%, o valor total também recuaria, mas, ainda assim, o imposto brasileiro continuaria elevado.\nEsse será o nível necessário para manter a atual carga tributária sobre o consumo, ou seja, o peso dos impostos sobre essa base de tributação.\nTributos altos sobre o consumo, por sua vez, penalizam a população de baixa renda — uma vez que uma parte maior de sua renda é destinada aos impostos.\n➡️O governo federal, por sua vez, alega que, atualmente, os impostos cobrados sobre o consumo no país são ainda maiores, com tributação média de cerca de 34% – há dificuldade em calcular o peso dos impostos pois o sistema é muito complexo, há exceções, e os tributos incidem sobre si mesmos. Com a reforma tributária, eles passarão a ser cobrados por fora (aparecerão separados do valor do produto ou serviço).\nSistema não cumulativo\nCom a reforma tributária, os tributos sobre o consumo passarão a seguir o modelo de Imposto sobre Valor Agregado (IVA), adotado em grande parte do mundo, com cobrança não cumulativa.\nIsso significa que o imposto será recolhido em cada etapa da cadeia produtiva, mas as empresas poderão descontar os tributos pagos nas fases anteriores.\nPor exemplo: se o IVA for de 20%, um produto vendido ao consumidor final por R$ 100 terá imposto, que, ao fim da cadeia, totalizará R$ 20, após os mecanismos de crédito e compensação entre as diferentes empresas da produção e comercialização.\nEsse sistema não cumulativo será obrigatório nas empresas que realizam vendas de produtos e serviços para outras empresas (o business to business) do lucro real e presumido.\nO modelo não cumulativo, porém, não será obrigatório para as empresas do Simples Nacional, que poderão optar por permanecer no regime tradicional (\"Simples puro\") ou migrar para o modelo híbrido, aproveitando créditos dos tributos recolhidos nas etapas anteriores da cadeia.\nOs microempreendedores individuais (MEIs) e os nanoempreendedores, por sua vez, não terão essa opção. Eles permanecerão obrigatoriamente no Simples puro, pois atuam predominantemente em operações destinadas ao consumidor final.\nO que dizem as entidades empresariais\n\"A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação Nacional da Indústria (CNI), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) consideram que a decisão do governo federal de adiar por 60 dias a implementação das novas regras da Reforma Tributária representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário, especialmente para as pequenas e médias empresas.\nA decisão demonstra sensibilidade às reivindicações do setor produtivo e disposição do governo federal para o diálogo. Nesse sentido, as confederações reafirmam o compromisso de contribuir para o desenvolvimento econômico e social do País e se colocam à disposição para aprofundar a interlocução com o governo, inclusive com o novo ministro da Fazenda, Luiz Trabuco.\nNa avaliação das entidades, a prorrogação do prazo contribui para mitigar riscos e evitar prejuízos às atividades econômicas já nos primeiros dias de 2027. Diante dos desafios enfrentados pelas empresas neste fim de ano, parte da cadeia produtiva não dispôs de tempo suficiente para promover as adaptações necessárias ao cumprimento das novas obrigações fiscais.\nEmbora as confederações tenham defendido o adiamento por seis meses, por considerá-lo mais adequado à realidade das empresas, a prorrogação por 60 dias amplia as condições para que o setor produtivo se ajuste às novas exigências tributárias.\nAs entidades reiteram o apoio à Reforma Tributária, fundamental para a simplificação do sistema tributário nacional e o aumento da competitividade da economia brasileira, e reforçam a importância de que sua implementação ocorra de forma gradual, com segurança jurídica e previsibilidade para as empresas.\"\nO Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) também apoiaram a extensão do prazo.\nPara essas entidades, \"um período adicional de preparação é importante para permitir a adaptação e os testes necessários, garantindo maior segurança aos contribuintes, aos profissionais e à própria administração tributária\".\n\"A avaliação das entidades considera os desafios enfrentados por empresas, escritórios contábeis e desenvolvedores de sistemas diante da proximidade entre a publicação das normas, a disponibilização das integrações e o início da vigência das novas regras\", afirmaram, em nota.",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "Sun, 20 Dec 2026 03:00:00 -0000"
+    },
+    {
       "id": "06fb3438719e",
       "source": "G1 - Política",
       "tipo": "mainstream",
@@ -736,6 +702,21 @@
       "crossOutlets": [],
       "score": 53,
       "publishedRaw": "Sat, 19 Dec 2026 18:35:06 -0000"
+    },
+    {
+      "id": "d22c6f529e14",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+      "summary": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em relação a 2027.\nLeia mais (12/19/2026 - 23h27)",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "19 Dec 2026 23:27:00 -0300"
     },
     {
       "id": "da3dc821da9f",
