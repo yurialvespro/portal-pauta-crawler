@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:20:05.166624+00:00",
+  "generated_at": "2026-12-25T22:06:27.572858+00:00",
   "items": [
     {
       "id": "ddb5055d1909",
@@ -13,10 +13,88 @@
         "STF"
       ],
       "crossOutlets": [
-        "Estadão"
+        "CNN Brasil",
+        "Estadão",
+        "Folha de São Paulo"
       ],
-      "score": 75,
+      "score": 84,
       "publishedRaw": "Fri, 25 Dec 2026 15:29:44 -0000"
+    },
+    {
+      "id": "4d222811134f",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+      "summary": "O Procurador-Geral da República Paulo Gonet\nVictor Piemonte/STF\nO procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao Banco Master na Corte.\nCaso isso não ocorra, Gonet pede que seja feito um novo sorteio de relator, excluindo os ministros Nunes Marques, André Mendonça, Alexandre de Moraes e Dias Toffoli, que foram alvos de relatórios da Polícia Federal que apontam ligações deles com o banqueiro Daniel Vorcaro.\nO pedido da PGR foi apresentado em caráter cautelar, ou seja, com solicitação de decisão imediata, antes da conclusão do julgamento de uma questão de ordem que discute a condução dos processos relacionados ao caso.\nDesde 10 de dezembro, o caso voltou para a relatoria de André Mendonça. O pedido de Gonet é para que Mendonça deixe de ser relator dos processos, sob o argumento de que suas decisões podem causar alegações de nulidade no futuro.\nAgora no g1\n🔎Em 12 de setembro, Fachin havia assumido duas investigações que estavam sob a relatoria do ministro: o caso Master e a investigação de um esquema de fraudes em descontos do INSS. \n🔎Os casos foram para a Presidência do STF após a PF identificar citações a integrantes da própria Corte no celular de Vorcaro, e o ministro Alexandre de Moraes alegar supostas irregularidades na conduta de Mendonça como relator.\nArgumentos\nNa manifestação, a PGR argumenta que a medida é necessária para evitar riscos à investigação durante o período em que a discussão sobre a relatoria ainda estiver pendente no Supremo.\n\"Em conclusão, a Procuradoria-Geral da República pede, em caráter cautelar e imediato, que Vossa Excelência reassuma, ainda que ad referendum do Plenário, a supervisão de todos os feitos relacionados ao caso Master\", afirma Gonet.\nSegundo o procurador-geral, a medida permitiria preservar a regularidade da investigação e garantir o andamento da apuração criminal até que o plenário do STF conclua a análise da questão de ordem.\nSegundo Gonet, será \"detrimentoso\" (prejudicial) para a imagem da Justiça e para o Ministério Público se o processo for anulado por causa de suspeita de atuação de julgador com \"mira enviesada\".\n\"Sob essa chave de entendimento, o Ministério Público tem por certo que a deliberação em torno da questão de ordem em apreço não pode prescindir de uma definição sobre o destino da relatoria do caso Master. O tema é crucial e, por isso, a Procuradoria-Geral não pode deixar de a ele se referir\", diz a manifestação.",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "Folha de São Paulo"
+      ],
+      "score": 84,
+      "publishedRaw": "Thu, 24 Dec 2026 16:16:50 -0000"
+    },
+    {
+      "id": "084cc98b9e6d",
+      "source": "Folha de São Paulo",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Investigação dos ministros do STF tornou-se inevitável",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/investigacao-dos-ministros-do-stf-tornou-se-inevitavel.shtml",
+      "summary": "O procurador-geral da República, Paulo Gonet, tem na sua mesa pelas próximas semanas a missão mais espinhosa da história do Ministério Público: decidir se pede investigação contra autoridades que nunca foram investigadas no período democrático.\nLeia mais (12/25/2026 - 18h00)",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "25 Dec 2026 18:00:00 -0300"
+    },
+    {
+      "id": "cb7146d9ee3a",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
+      "link": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/",
+      "summary": "Pedido da Procuradoria-Geral da República para mudança na relatoria do caso Banco Master é considerado inédito e gera repercussão no Supremo; a apuração é de Larissa Rodrigues para o CNN 360º",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 25 Dec 2026 19:29:53 +0000"
+    },
+    {
+      "id": "e4be1aaa0d48",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "‘Querido Papai Noel, não se esqueça do STF neste Natal’",
+      "link": "https://www.estadao.com.br/politica/francisco-leali/querido-papai-noel-nao-se-esqueca-do-stf-neste-natal/",
+      "summary": "",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 25 Dec 2026 12:30:00 +0000"
     },
     {
       "id": "5551a6a72678",
@@ -35,23 +113,6 @@
       ],
       "score": 75,
       "publishedRaw": "Thu, 24 Dec 2026 23:30:56 -0000"
-    },
-    {
-      "id": "4d222811134f",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
-      "summary": "O Procurador-Geral da República Paulo Gonet\nVictor Piemonte/STF\nO procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao Banco Master na Corte.\nCaso isso não ocorra, Gonet pede que seja feito um novo sorteio de relator, excluindo os ministros Nunes Marques, André Mendonça, Alexandre de Moraes e Dias Toffoli, que foram alvos de relatórios da Polícia Federal que apontam ligações deles com o banqueiro Daniel Vorcaro.\nO pedido da PGR foi apresentado em caráter cautelar, ou seja, com solicitação de decisão imediata, antes da conclusão do julgamento de uma questão de ordem que discute a condução dos processos relacionados ao caso.\nDesde 10 de dezembro, o caso voltou para a relatoria de André Mendonça. O pedido de Gonet é para que Mendonça deixe de ser relator dos processos, sob o argumento de que suas decisões podem causar alegações de nulidade no futuro.\nAgora no g1\n🔎Em 12 de setembro, Fachin havia assumido duas investigações que estavam sob a relatoria do ministro: o caso Master e a investigação de um esquema de fraudes em descontos do INSS. \n🔎Os casos foram para a Presidência do STF após a PF identificar citações a integrantes da própria Corte no celular de Vorcaro, e o ministro Alexandre de Moraes alegar supostas irregularidades na conduta de Mendonça como relator.\nArgumentos\nNa manifestação, a PGR argumenta que a medida é necessária para evitar riscos à investigação durante o período em que a discussão sobre a relatoria ainda estiver pendente no Supremo.\n\"Em conclusão, a Procuradoria-Geral da República pede, em caráter cautelar e imediato, que Vossa Excelência reassuma, ainda que ad referendum do Plenário, a supervisão de todos os feitos relacionados ao caso Master\", afirma Gonet.\nSegundo o procurador-geral, a medida permitiria preservar a regularidade da investigação e garantir o andamento da apuração criminal até que o plenário do STF conclua a análise da questão de ordem.\nSegundo Gonet, será \"detrimentoso\" (prejudicial) para a imagem da Justiça e para o Ministério Público se o processo for anulado por causa de suspeita de atuação de julgador com \"mira enviesada\".\n\"Sob essa chave de entendimento, o Ministério Público tem por certo que a deliberação em torno da questão de ordem em apreço não pode prescindir de uma definição sobre o destino da relatoria do caso Master. O tema é crucial e, por isso, a Procuradoria-Geral não pode deixar de a ele se referir\", diz a manifestação.",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "Estadão"
-      ],
-      "score": 75,
-      "publishedRaw": "Thu, 24 Dec 2026 16:16:50 -0000"
     },
     {
       "id": "cf0e298d9ad3",
@@ -252,21 +313,22 @@
       "publishedRaw": "Wed, 23 Dec 2026 16:53:44 -0000"
     },
     {
-      "id": "e4be1aaa0d48",
+      "id": "63aa844be2b7",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "‘Querido Papai Noel, não se esqueça do STF neste Natal’",
-      "link": "https://www.estadao.com.br/politica/francisco-leali/querido-papai-noel-nao-se-esqueca-do-stf-neste-natal/",
+      "title": "Quem já foi escolhido e quais cargos ainda faltam para compor governo Lula 4? Veja os 18 anunciados",
+      "link": "https://www.estadao.com.br/politica/cotados-ministerios-estatais-governo-lula-4/",
       "summary": "",
       "tags": [
-        "STF"
+        "Lula"
       ],
       "crossOutlets": [
+        "BBC Brasil",
         "G1 - Política"
       ],
       "score": 75,
-      "publishedRaw": "Fri, 25 Dec 2026 12:30:00 +0000"
+      "publishedRaw": "Fri, 30 Oct 2026 21:00:24 +0000"
     },
     {
       "id": "bfd7bbb9c1f1",
@@ -305,76 +367,40 @@
       "publishedRaw": "Thu, 24 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "cafe7cbe7621",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Câmeras inteligentes vão reforçar segurança na posse de Lula e público passará por 3 revistas",
-      "link": "https://www.estadao.com.br/politica/cameras-inteligentes-vao-reforcar-seguranca-na-posse-e-publico-passara-por-3-linhas-de-revista/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Política"
-      ],
-      "score": 75,
-      "publishedRaw": "Thu, 24 Dec 2026 15:00:00 +0000"
-    },
-    {
       "id": "d382dcc36b3b",
       "source": "G1 - Política",
       "tipo": "mainstream",
       "category": "Política",
       "title": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
       "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
-      "summary": "Fachada do Congresso Nacional, a sede das duas Casas do Poder Legislativo brasileiro, durante o amanhecer.    As cúpulas abrigam os plenários da Câmara dos Deputados (côncava) e do Senado Federal (convexa), enquanto que nas duas torres - as mais altas de Brasília, com 100 metros - funcionam as áreas administrativas e técnicas que dão suporte ao trabalho legislativo diário das duas instituições. Obra do arquiteto Oscar Niemeyer.\nPedro França/Agência Senado\nQuase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação positiva (ótimo ou bom) soma 20% e regular, 40%. \nOs números indicam uma avaliação pior do que a de dezembro de 2022, ao final da legislatura anterior. Na época, ruim ou péssimo representavam 26%; ótimo ou bom, 20%; e regular, 48%.\nAvaliação do desempenho do Congresso ao final de cada legislatura, segundo o Datafolha\nArte/g1\n📆 Em janeiro termina a legislatura de deputados federais e de dois terços dos senadores. Em 1º de fevereiro tomam posse parlamentares eleitos nas eleições 2026.\nAgora no g1\nO Datafolha entrevistou 2.002 pessoas de 16 anos ou mais nos dias 16 e 17 de dezembro, em 117 cidades brasileiras. A margem de erro é de dois pontos percentuais, para mais ou para menos, e o nível de confiança, de 95%.\nExpectativa para o próximo Congresso\nO instituto perguntou quais as expectativas das pessoas sobre a próxima legislatura. 46% disseram esperar um trabalho ótimo ou bom; 31%, regular; e 15%, ruim ou péssimo.\nEntre quem votou no presidente Lula (PT), que foi reeleito, 43% esperam um Congresso ótimo ou bom e 21%, ruim ou péssimo. \nEntre quem votou em Flávio Bolsonaro (PL), 53% se disseram otimistas e 9%, pessimistas. \nNas eleições de 2026, na Câmara dos Deputados, o PL ampliou a bancada em 23 cadeiras e chegará a 121 deputados na próxima legislatura; no Senado Federal, passou a ter 28 senadores.\nJá o PT, na Câmara cresceu de 65 para 70 cadeiras e, no Senado, manteve as 9 vagas.",
+      "summary": "Fachada do Congresso Nacional, em Brasília\nPedro França/Agência Senado\nQuase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação positiva (ótimo ou bom) soma 20% e regular, 40%. \nOs números indicam uma avaliação pior do que a de dezembro de 2022, ao final da legislatura anterior. Na época, ruim ou péssimo representavam 26%; ótimo ou bom, 20%; e regular, 48%.\nAvaliação do desempenho do Congresso ao final de cada legislatura, segundo o Datafolha\nArte/g1\n📆 Em janeiro termina a legislatura de deputados federais e de dois terços dos senadores. Em 1º de fevereiro tomam posse parlamentares eleitos nas eleições 2026.\nAgora no g1\nO Datafolha entrevistou 2.002 pessoas de 16 anos ou mais nos dias 16 e 17 de dezembro, em 117 cidades brasileiras. A margem de erro é de dois pontos percentuais, para mais ou para menos, e o nível de confiança, de 95%.\nExpectativa para o próximo Congresso\nO instituto perguntou quais as expectativas das pessoas sobre a próxima legislatura. 46% disseram esperar um trabalho ótimo ou bom; 31%, regular; e 15%, ruim ou péssimo.\nEntre quem votou no presidente Lula (PT), que foi reeleito, 43% esperam um Congresso ótimo ou bom e 21%, ruim ou péssimo. \nEntre quem votou em Flávio Bolsonaro (PL), 53% se disseram otimistas e 9%, pessimistas. \nNas eleições de 2026, na Câmara dos Deputados, o PL ampliou a bancada em 23 cadeiras e chegará a 121 deputados na próxima legislatura; no Senado Federal, passou a ter 28 senadores.\nJá o PT, na Câmara cresceu de 65 para 70 cadeiras e, no Senado, manteve as 9 vagas.",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "CNN Brasil",
-        "Folha de São Paulo"
+        "Estadão",
+        "Poder360"
       ],
       "score": 73,
       "publishedRaw": "Fri, 25 Dec 2026 16:51:47 -0000"
     },
     {
-      "id": "826fb6a4f88c",
-      "source": "Folha de São Paulo",
+      "id": "c308c56dc903",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
-      "summary": "O Congresso Nacional se aproxima do fim da atual legislatura com uma avaliação vista como negativa por 32%, positiva por 20% e regular por 43% dos brasileiros, segundo pesquisa Datafolha.\nLeia mais (12/25/2026 - 12h00)",
+      "title": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+      "link": "https://www.estadao.com.br/politica/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha/",
+      "summary": "",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "CNN Brasil",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 73,
-      "publishedRaw": "25 Dec 2026 12:00:00 -0300"
-    },
-    {
-      "id": "a429809b0cb0",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Datafolha: avaliação negativa do Congresso é de 32%; positiva, 20%",
-      "link": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
-      "summary": "Pesquisa divulgada nesta sexta-feira (25) aponta alta de seis pontos percentuais na avaliação negativa do Congresso Nacional em relação a dezembro de 2022, próximo ao fim da legislatura anterior",
-      "tags": [
-        "Congresso"
-      ],
-      "crossOutlets": [
-        "Folha de São Paulo",
-        "G1 - Política"
-      ],
-      "score": 73,
-      "publishedRaw": "Fri, 25 Dec 2026 15:52:32 +0000"
+      "publishedRaw": "Fri, 25 Dec 2026 16:57:07 +0000"
     },
     {
       "id": "3508fa562b35",
@@ -391,6 +417,24 @@
       "crossOutlets": [],
       "score": 73,
       "publishedRaw": "Wed, 23 Dec 2026 00:12:54 GMT"
+    },
+    {
+      "id": "28ddbdeae89f",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "32% avaliam negativamente o Congresso, diz Datafolha",
+      "link": "https://www.poder360.com.br/poder-pesquisas/32-avaliam-negativamente-o-congresso-diz-datafolha/",
+      "summary": "Esta visão caiu 6 p.p. ante os 26% registrados em dezembro de 2022, quando estava para terminar a legislatura anterior",
+      "tags": [
+        "Congresso"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 73,
+      "publishedRaw": "Fri, 25 Dec 2026 21:11:24 +0000"
     },
     {
       "id": "cc015e7d52c6",
@@ -427,51 +471,6 @@
       ],
       "score": 72,
       "publishedRaw": "Wed, 23 Dec 2026 20:08:04 GMT"
-    },
-    {
-      "id": "9ba1c1379f6b",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Eleições no Senado: Marinho fará giro pelo país para ampliar apoio",
-      "link": "https://www.poder360.com.br/poder-congresso/eleicoes-no-senado-marinho-fara-giro-pelo-pais-para-ampliar-apoio/",
-      "summary": "Senador do PL planeja visitar as 5 regiões do Brasil para conquistar novos aliados e ampliar sua visibilidade; Efraim Filho, coordenador da campanha, diz já ter contabilizado os 41 votos necessários para vencer a disputa",
-      "tags": [
-        "eleições"
-      ],
-      "crossOutlets": [],
-      "score": 69,
-      "publishedRaw": "Fri, 25 Dec 2026 17:00:16 +0000"
-    },
-    {
-      "id": "09468cf8c53f",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Justiça condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-condena-openai-por-bloquear-advogado-apos-perguntas-sobre-fraude-as-urnas-eletronicas.shtml",
-      "summary": "A Justiça de Goiás condenou a OpenAI, dona do ChatGPT, a reativar a conta de um advogado banido da plataforma após perguntas, às vésperas das eleições de 2026, sobre como a inteligência artificial faria para fraudar as urnas eletrônicas e induzir pesquisas. A empresa também terá de pagar R$ 3.000 por danos morais.\nLeia mais (12/25/2026 - 12h32)",
-      "tags": [
-        "urnas"
-      ],
-      "crossOutlets": [],
-      "score": 65,
-      "publishedRaw": "25 Dec 2026 12:32:00 -0300"
-    },
-    {
-      "id": "d17a14f6112a",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Bolsa Família 2027: Calendário é reduzido para quatro dias a partir de março; veja datas",
-      "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-calendario-e-reduzido-para-quatro-dias-a-partir-de-marco-veja-datas/",
-      "summary": "Beneficiários serão organizados em quatro grupos com saques previstos a partir da terceira semana do mês",
-      "tags": [
-        "família"
-      ],
-      "crossOutlets": [],
-      "score": 58,
-      "publishedRaw": "Fri, 25 Dec 2026 14:50:03 +0000"
     },
     {
       "id": "6bd34aec0869",
