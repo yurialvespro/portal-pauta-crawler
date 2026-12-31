@@ -1,27 +1,52 @@
 {
-  "generated_at": "2026-12-31T03:31:28.640118+00:00",
+  "generated_at": "2026-12-31T12:03:03.108127+00:00",
   "items": [
     {
-      "id": "a94f140275c5",
-      "source": "Folha de São Paulo",
+      "id": "22f4efcdf2d6",
+      "source": "CNN Brasil",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
-      "summary": "Num sábado de 2017, Marco Aurélio de Carvalho entrou em campo com um time de advogados para enfrentar o Politheama, equipe de pelada de Chico Buarque. Entre os jogadores, Roberto Podval, Antonio Carlos de Almeida Castro, o Kakay, e Lenio Streck.\nLeia mais (12/30/2026 - 23h32)",
+      "title": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+      "link": "https://www.cnnbrasil.com.br/politica/lula-entrega-seis-ministerios-a-partidos-que-apoiaram-flavio-bolsonaro-no-2o-turno/",
+      "summary": "PP, União Brasil e Republicanos terão duas pastas cada no quarto mandato do petista; indicações incluem Indústria, Integração Regional e Portos e Aeroportos",
       "tags": [
-        "STF",
+        "Bolsonaro",
+        "Flávio Bolsonaro",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 94,
+      "publishedRaw": "Thu, 31 Dec 2026 07:00:38 +0000"
+    },
+    {
+      "id": "df7b1edff6eb",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Ministério ‘anti-impeachment’ de Lula mostra que presidente sabe que terá último mandato turbulento",
+      "link": "https://www.estadao.com.br/politica/ricardo-correa/ministerio-anti-impeachment-de-lula-mostra-que-presidente-sabe-que-tera-ultimo-mandato-turbulento/",
+      "summary": "",
+      "tags": [
+        "impeachment",
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
         "CNN Brasil",
-        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 90,
-      "publishedRaw": "30 Dec 2026 23:32:00 -0300"
+      "publishedRaw": "Thu, 31 Dec 2026 08:30:00 +0000"
     },
     {
       "id": "a627814883a9",
@@ -37,7 +62,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
+        "CNN Brasil",
         "G1 - Política"
       ],
       "score": 87,
@@ -59,33 +84,12 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 87,
       "publishedRaw": "Wed, 30 Dec 2026 19:07:01 +0000"
-    },
-    {
-      "id": "9c7959e848cb",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula amplia número de ministérios, mas reduz presença de mulheres no quarto mandato",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
-      "summary": "As mulheres ocuparão menos de um quarto dos cargos do primeiro escalão do quarto mandato do presidente Lula (PT). Na composição ministerial anunciada nesta quarta-feira (30), serão 10 mulheres e 31 homens no comando das 41 pastas.\nLeia mais (12/30/2026 - 22h04)",
-      "tags": [
-        "quarto mandato",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 86,
-      "publishedRaw": "30 Dec 2026 22:04:00 -0300"
     },
     {
       "id": "63aa844be2b7",
@@ -103,6 +107,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
@@ -125,6 +130,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -146,6 +152,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -167,6 +174,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -188,6 +196,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -209,6 +218,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -230,6 +240,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -251,6 +262,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -272,6 +284,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -293,6 +306,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -314,6 +328,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -335,6 +350,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -356,6 +372,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
@@ -377,19 +394,20 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:02:46 -0000"
     },
     {
-      "id": "994cc851d6e7",
-      "source": "G1 - Política",
+      "id": "84e5196b4273",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Trump decide enviar representante para posse de Lula",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, decidiu enviar um representante para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro. Trata-se de Juan Pablo Segura, secretário de Estado adjunto para Assuntos do Hemisfério Ocidental.\nA informação foi revelada pela \"Folha de S.Paulo\" e confirmada pela GloboNews e pela TV Globo com fontes do governo brasileiro. Ainda não há confirmação oficial do governo americano.\nEmbora ocupe um cargo de segundo escalão no governo americano, o envio de Juan Pablo Segura pode ser interpretado, na linguagem diplomática, como um sinal positivo para as relações entre Brasil e Estados Unidos.\nO governo brasileiro convidou Trump, assim como praticamente todos os chefes de Estado, com exceção de Javier Milei, presidente da Argentina, e Isaac Herzog, presidente de Israel. Atualmente, o Brasil mantém relações diplomáticas rebaixadas com esses dois países.\nAtaque à Cuba: Lula condena ação de Trump e diz que ofensiva compromete a paz no continente\nOs Estados Unidos também estarão representados na posse pelo novo embaixador americano no Brasil, Daniel Pérez, que tem chegada prevista a Brasília para o dia 2 de janeiro.\nNo dia 22 de dezembro, o governo brasileiro decidiu conceder o aval diplomático a Daniel Pérez, permitindo que ele assuma o cargo de embaixador dos Estados Unidos no Brasil. A autorização encerrou um impasse diplomático que se arrastava havia meses.\nO governo americano anunciou a escolha de Pérez para o cargo antes de comunicar oficialmente o Brasil, contrariando o procedimento diplomático previsto na Convenção de Viena.\nPor causa disso e da crise diplomática entre os dois países, o Ministério das Relações Exteriores (Itamaraty) e o Palácio do Planalto decidiram adiar a concessão do aval diplomático.\n🔎O aval diplomático, conhecido como agrément, é a autorização concedida por um país para que o diplomata indicado por outro governo possa assumir oficialmente o posto de embaixador.\nO impasse foi resolvido em 22 de dezembro, após uma conversa por telefone entre o ministro das Relações Exteriores, Mauro Vieira, e o secretário de Estado americano, Marco Rubio.\nO acordo prevê que os Estados Unidos restabeleçam o visto de múltiplas entradas da embaixadora do Brasil em Washington, Maria Luiza Viotti.\nJuan Pablo Segura, o novo secretário-assistente de Estado para Assuntos do Hemisfério Ocidental\nDepartamento de Estado",
+      "title": "Debate sobre a economia de Lula e Trabuco pode melhorar",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
+      "summary": "A vitória de Lula nas eleições presidenciais foi recebida com frustração e contrariedade por amplos setores do mercado financeiro, que haviam apostado no triunfo de Flávio Bolsonaro. As reações de decepção logo passaram a soar trombetas de exigências intempestivas e irascíveis.\nLeia mais (12/31/2026 - 04h02)",
       "tags": [
         "Lula"
       ],
@@ -397,74 +415,56 @@
         "BBC Brasil",
         "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política",
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 15:51:17 -0000"
+      "publishedRaw": "31 Dec 2026 04:02:00 -0300"
     },
     {
-      "id": "c98092f61e72",
-      "source": "CNN Brasil",
+      "id": "a07f5331329d",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
-      "link": "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/",
-      "summary": "\"Concordar com a ideia de que estou cansada de me dedicar a uma causa pela qual lutei e luto a minha vida inteira equivaleria a concordar com a ideia de que cansei de viver\", escreveu a ex-ministra",
+      "title": "Posse será ‘a toque de caixa’ no Planalto, mas Lula pretende  prestigiar Trabuco na Fazenda",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
+      "summary": "",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
+        "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 01:58:34 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 08:30:00 +0000"
     },
     {
-      "id": "6356bf3d6d22",
-      "source": "CNN Brasil",
+      "id": "de512b9991a2",
+      "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula oficializa ministérios ligados à agropecuária com nomes ligados ao setor produtivo e aliados",
-      "link": "https://www.cnnbrasil.com.br/agro/lula-oficializa-ministerios-ligados-a-agropecuaria-com-nomes-ligados-ao-setor-produtivo-e-aliados/",
-      "summary": "Domingos Neto e Murilo Galdino assumirão Agricultura e Pesca, respectivamente, enquanto Fernanda Machiaveli permanecerá no Desenvolvimento Agrário",
+      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+      "link": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
+      "summary": "",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
+        "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 00:27:10 +0000"
-    },
-    {
-      "id": "d1a6f8f2c13f",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-diz-que-chamara-marina-silva-para-conversar-e-quer-que-ela-faca-representacao-internacional/",
-      "summary": "Presidente disse que pretende discutir a possibilidade de criação de uma \"autoridade climática\" ou de encontrar uma função para a ex-ministra na agenda internacional; Lula escolheu ex-governador do Acre Jorge Viana para o Ministério do Meio Ambiente em 2027",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 23:17:23 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 05:19:46 +0000"
     },
     {
       "id": "50fcc87c3128",
@@ -481,6 +481,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
@@ -502,6 +503,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
@@ -523,6 +525,7 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
@@ -544,53 +547,12 @@
         "BBC Brasil",
         "CNN Brasil",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:00:33 +0000"
-    },
-    {
-      "id": "f44ff4813a08",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "O desembargador que vai decidir se suspende estrutura dos shows da posse de Lula",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/o-desembargador-que-vai-decidir-se-suspende-estrutura-dos-shows-da-posse-de-lula/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 18:08:45 +0000"
-    },
-    {
-      "id": "b363337cd5a9",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Mauro Vieira saiu de férias um dia depois de Lula anunciar nome de sucessor no Itamaraty",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/mauro-vieira-saiu-de-ferias-um-dia-depois-de-lula-anunciar-nome-de-sucessor-no-itamaraty/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 15:00:00 +0000"
     },
     {
       "id": "6e6ab1cdd71a",
@@ -605,12 +567,56 @@
         "Jair Bolsonaro"
       ],
       "crossOutlets": [
+        "CNN Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Política"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:07:56 GMT"
+    },
+    {
+      "id": "1e8d11f7b14b",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Preterida para o Meio Ambiente, Marina contesta Lula e nega estar cansada",
+      "link": "https://www.poder360.com.br/poder-governo/preterida-para-o-meio-ambiente-marina-contesta-lula-e-nega-estar-cansada/",
+      "summary": "Jorge Viana é indicado para o cargo; ex-ministra diz que aceitar justificativa do presidente equivaleria a admitir que “cansei de viver”",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 85,
+      "publishedRaw": "Thu, 31 Dec 2026 11:18:05 +0000"
+    },
+    {
+      "id": "b65069aa5bc0",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Veja fotos dos preparativos para posse de Lula em Brasília",
+      "link": "https://www.poder360.com.br/poder-governo/veja-fotos-dos-preparativos-para-posse-de-lula-em-brasilia/",
+      "summary": "Cerimônia será realizada em 5 de janeiro, em vez de 1º de janeiro, e terá shows gratuitos de Roger Waters e outros artistas",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "CNN Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política"
+      ],
+      "score": 85,
+      "publishedRaw": "Thu, 31 Dec 2026 10:11:16 +0000"
     },
     {
       "id": "f90a0c6b028d",
@@ -628,6 +634,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
@@ -649,52 +656,11 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 02:49:44 +0000"
-    },
-    {
-      "id": "0f2919486215",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Governo Lula terá ao menos 11 ministros negros em 2027",
-      "link": "https://www.poder360.com.br/poder-governo/governo-lula-tera-ao-menos-11-ministros-negros-em-2027/",
-      "summary": "Serão 3 pretos e 8 pardos no 1º escalão do governo; levantamento considerou as autodeclarações mais recentes encontradas sobre os novos ministros",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 02:42:44 +0000"
-    },
-    {
-      "id": "c0e89cd95f4d",
-      "source": "Poder360",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula amplia Esplanada, mas reduz número de ministras no 4º mandato",
-      "link": "https://www.poder360.com.br/poder-governo/lula-amplia-esplanada-mas-reduz-numero-de-ministras-no-4o-mandato/",
-      "summary": "Mulheres comandarão 10 dos 41 órgãos, ante 11 das 37 no início do 3º mandato do petista",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 00:56:55 +0000"
     },
     {
       "id": "cb4f6ac36e1d",
@@ -709,8 +675,8 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo"
+        "CNN Brasil",
+        "Estadão"
       ],
       "score": 83,
       "publishedRaw": "Wed, 30 Dec 2026 17:57:55 -0000"
@@ -728,30 +694,11 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo"
+        "CNN Brasil",
+        "Estadão"
       ],
       "score": 83,
       "publishedRaw": "Wed, 30 Dec 2026 17:44:35 -0000"
-    },
-    {
-      "id": "4350cc6ffaf2",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Decisão de Moraes sobre pena de Bolsonaro é coerente com posições anteriores, dizem especialistas",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-de-moraes-sobre-pena-de-bolsonaro-e-coerente-com-posicoes-anteriores-dizem-especialistas.shtml",
-      "summary": "A decisão do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, de manter nesta quarta-feira (30) a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por tentativa de golpe de Estado, é coerente com os posicionamentos anteriores do magistrado no caso, segundo especialistas ouvidos pela Folha.\nLeia mais (12/30/2026 - 22h08)",
-      "tags": [
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "G1 - Política"
-      ],
-      "score": 83,
-      "publishedRaw": "30 Dec 2026 22:08:00 -0300"
     },
     {
       "id": "270f5614d98a",
@@ -766,7 +713,7 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
+        "CNN Brasil",
         "G1 - Política"
       ],
       "score": 83,
@@ -785,24 +732,25 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "Folha de São Paulo",
+        "CNN Brasil",
         "G1 - Política"
       ],
       "score": 83,
       "publishedRaw": "Wed, 30 Dec 2026 18:17:26 +0000"
     },
     {
-      "id": "75ddbaf4f696",
-      "source": "BBC Brasil",
+      "id": "ae0bcad2864e",
+      "source": "G1 - Economia",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
-      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
+      "category": "Economia",
+      "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+      "summary": "g1 no É de Casa: Veja como proteger seus dados em caso de roubo ou perda de celular\n🍾 Vai curtir o Réveillon em algum show ou festa? Em meio à diversão, também surge a preocupação com a segurança dos pertences, especialmente do celular, que guarda uma série de informações pessoais.\nPor isso, o g1 reuniu dicas para proteger seu celular antes e durante a festa e explica o que fazer caso você seja vítima de furto ou roubo.\nO que fazer antes de ir ao show?\n📱 Devo ocultar os apps de banco? Especialistas recomendam apagar temporariamente os aplicativos de bancos e outros que permitem fazer pagamentos, como os de alimentação e transporte. Alguns celulares Android têm a chamada \"Pasta Segura\", que permite esconder aplicativos. No iPhone, também é possível ocultar e bloquear apps.\n🦹 Ative o \"modo ladrão\" (Android). O recurso bloqueia a tela do celular ao identificar que o aparelho foi arrancado bruscamente da mão do usuário (veja como ativar).\n🔒 Ative a Proteção de Dispositivo Roubado (iPhone). Com o recurso ativado, é necessário usar o reconhecimento facial (Face ID) ou a impressão digital (Touch ID) para acessar senhas e cartões de crédito salvos. Se a biometria falhar, não é possível digitar a senha do aparelho como alternativa (veja como ativar).\n📵 Ative o Celular Seguro. O serviço do governo federal foi criado para inibir roubos e furtos de celulares. Ele agiliza o bloqueio da linha telefônica e de aplicativos de bancos caso você perca o aparelho.\n☁️ Faça backup dos seus dados. Salve uma cópia dos dados do celular na nuvem para evitar a perda de contatos importantes, fotos e outros arquivos.\n🔐 Ative a autenticação de dois fatores (2FA). Habilite a função nos aplicativos que oferecem essa opção. Assim, mesmo que o criminoso descubra sua senha, ele ainda precisará de um código de verificação para acessar a conta. Prefira os códigos gerados por aplicativos de autenticação e evite recebê-los por SMS.\n🔑 Cuidado com suas senhas. Segundo a Federação Brasileira de Bancos (Febraban), muitas pessoas guardam senhas bancárias em blocos de notas, mensagens de WhatsApp ou e-mails. Com o celular desbloqueado, o criminoso pode acessar esses aplicativos e encontrar as informações. A recomendação é usar gerenciadores de senhas.\n📲 Tenha em mãos o IMEI do celular. A sigla em inglês significa \"Identidade Internacional de Equipamento Móvel\". É uma espécie de \"RG\" de cada aparelho. O código pode ajudar a bloquear o acesso do celular à rede das operadoras, impedindo que ele seja usado como telefone. Também pode ser importante para o rastreamento do aparelho.\nE durante os shows?\nRéveillon da praia de Copacabana terá show de luzes e palco com formato de pandeiro\nRichard Santos/Riotur\nA orientação dos especialistas é guardar o celular sempre no bolso da frente da calça. Se for levar bolsa ou mochila, mantenha o acessório à frente do corpo para ficar de olho nos seus pertences.\nOs especialistas também recomendam evitar ao máximo expor o celular para tirar fotos, fazer ligações ou enviar mensagens. Mas, se precisar usar o aparelho durante a festa, procure um local mais reservado, com poucas pessoas e policiamento por perto.\nE, se quiser registrar o momento, a dica é levar um celular de menor valor em vez do aparelho principal.\nDeu ruim... E agora?\nSe você teve o celular roubado ou furtado durante a festa de Réveillon, veja o que fazer:\n📞 Avise seu banco. Entre em contato imediatamente com a instituição para que ela tome medidas de segurança, como bloquear o acesso ao aplicativo e impedir que o criminoso movimente seu dinheiro.\n🔎 Tente localizar o celular. Tanto o iPhone quanto os celulares Android permitem localizar o aparelho a distância. Os recursos de localização já vêm instalados nos dispositivos.\n🧹 Apague os dados do celular. As funções \"Apagar Dispositivo\" (iPhone) e \"Limpar dispositivo\" (Android) permitem apagar a distância todos os dados armazenados no aparelho, como senhas e informações de acesso a aplicativos.\n📵 Bloqueie o chip. Após bloquear o acesso aos seus dados, entre em contato com a operadora e solicite o bloqueio do chip e da linha. Assim, o criminoso não poderá usar seu número.\n👮‍♂️ Registre um boletim de ocorrência. Acesse o site da delegacia eletrônica do seu estado para registrar o BO.\n🔴 Cuidado com golpes. Após o roubo ou furto, o criminoso pode entrar em contato com você ou seus familiares para tentar obter acesso à sua conta do Google ou ao seu ID Apple e desbloquear o celular. Ele também pode se passar por um funcionário do banco e pedir senhas ou códigos recebidos por SMS. Nunca forneça essas informações.\nComo evitar ligações de spam e chamadas suspeitas",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
+        "BBC Brasil",
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
@@ -810,7 +758,7 @@
         "Poder360"
       ],
       "score": 82,
-      "publishedRaw": "Wed, 30 Dec 2026 23:53:04 GMT"
+      "publishedRaw": "Thu, 31 Dec 2026 05:00:01 -0000"
     },
     {
       "id": "cc015e7d52c6",
@@ -827,6 +775,7 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
@@ -834,13 +783,13 @@
       "publishedRaw": "Thu, 31 Dec 2026 02:34:33 GMT"
     },
     {
-      "id": "cc015e7d52c6",
+      "id": "75ddbaf4f696",
       "source": "BBC Brasil",
       "tipo": "mainstream",
       "category": "Internacional",
-      "title": "Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
+      "title": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
       "tags": [
         "Lula"
       ],
@@ -848,11 +797,57 @@
         "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
+        "G1 - Economia",
         "G1 - Política",
         "Poder360"
       ],
       "score": 82,
-      "publishedRaw": "Thu, 31 Dec 2026 02:34:33 GMT"
+      "publishedRaw": "Thu, 31 Dec 2026 10:55:14 GMT"
+    },
+    {
+      "id": "be09a8c54c5c",
+      "source": "G1 - Mundo",
+      "tipo": "mainstream",
+      "category": "Internacional",
+      "title": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/31/eleicoes-copa-do-mundo-guerras-missao-lunar-e-mais-a-retrospectiva-de-2026-em-video.ghtml",
+      "summary": "Retrospectiva 2026\nO ano de 2026 foi marcado pela reeleição do presidente Lula, por conflitos internacionais, tragédias provocadas por fenômenos naturais e avanços na ciência e na tecnologia, como a missão Artemis II, que levou astronautas ao redor da Lua. \nA Copa do Mundo reuniu 48 seleções pela primeira vez, enquanto o cinema e a música brasileira conquistaram reconhecimento internacional.\nNo cenário político, as investigações sobre o Banco Master provocaram uma crise entre autoridades e ministros do Supremo Tribunal Federal (STF). No exterior, guerras, tensões diplomáticas e mudanças de governo movimentaram o noticiário.\nVeja acima a retrospectiva de 2026 e, abaixo, relembre alguns dos principais acontecimentos do ano:\nEleições presidenciais, Banco Master e crise do STF \nA disputa pela Presidência da República foi o maior acontecimento político do Brasil em 2026. Luiz Inácio Lula da Silva (PT) foi reeleito presidente em uma virada histórica no segundo turno, derrotando Flávio Bolsonaro (PL), em uma eleição marcada pela polarização e pela mobilização de eleitores nas ruas e nas redes sociais. Flávio liderou o primeiro turno, mas Lula venceu o segundo por 51,79% a 48,21% dos votos válidos.\nApós a derrota, Flávio Bolsonaro contestou o resultado e foi para os Estados Unidos. Em uma carta, voltou a levantar acusações de fraude eleitoral sem apresentar provas, provocando reações até mesmo entre aliados.\nLula e Flávio Bolsonaro\nREUTERS/Adriano Machado\nO ano também foi marcado pelas investigações sobre suspeitas de fraude envolvendo o Banco Master. As apurações provocaram uma crise no STF. O ministro Dias Toffoli deixou a relatoria do caso, que passou para André Mendonça. A divulgação de mensagens enviadas por Daniel Vorcaro, dono do Banco Master, ao ministro Alexandre de Moraes ampliou as tensões na Corte.\nCrise no STF\nJornal Nacional/ Reprodução\nTrump, Venezuela e tensões internacionais\nA política internacional foi marcada por decisões do presidente americano Donald Trump, conflitos diplomáticos e mudanças de governo.\nNa América Latina, uma operação militar dos Estados Unidos na Venezuela resultou na captura de Nicolás Maduro. Em 28 de dezembro, forças americanas realizaram um ataque aéreo contra Cuba, atingindo instalações no porto de Havana. O governo Trump afirmou que a ofensiva teve como alvo estruturas militares ligadas ao desenvolvimento de drones. Cuba condenou a ação e acusou os Estados Unidos de violar o direito internacional.\nNicolás Maduro foi preso pelos EUA e levado ao país para ser julgado.\nGetty Images via BBC\nNos Estados Unidos, as eleições parlamentares de meio de mandato representaram uma derrota para Trump, com o avanço dos democratas e a conquista da maioria no Congresso.\nNa Europa, partidos de direita e extrema direita avançaram em eleições, mas a Hungria registrou a derrota de um governo de extrema direita. Em Israel, Benjamin Netanyahu deixou o poder e foi substituído, em dezembro, por Gadi Eisenkot.\nBenjamin Netanyahu deixou o poder\nRonen Zvulun / Reuters\nGuerras e conflitos internacionais\nO Oriente Médio voltou a ser o centro das tensões internacionais em 2026. Estados Unidos e Israel lançaram uma ofensiva contra o Irã, que resultou na morte do líder supremo Ali Khamenei.\nO regime iraniano respondeu com ataques a Israel e a alvos americanos na região. Os confrontos se espalharam para o Líbano, com novos embates entre Israel e o Hezbollah.\nA tensão também atingiu o Estreito de Ormuz, uma das principais rotas do comércio mundial de petróleo, provocando impactos na economia global. Tentativas de cessar-fogo não conseguiram interromper completamente os ataques.\nFuneral do líder supremo do Irã, Ali Khamenei\nNurPhoto via Getty Images via BBC\nNa Europa, a guerra entre Rússia e Ucrânia continuou, com bombardeios, ataques de drones e ofensivas contra instalações de petróleo.\nUm homem está em meio aos escombros de um prédio de escritórios que pegou fogo após ser atingido durante ataques russos com mísseis e drones, em meio à ofensiva da Rússia contra a Ucrânia, em Kiev.\nREUTERS/Thomas Peter\nCopa do Mundo com 48 seleções e eliminação do Brasil\nA Copa do Mundo de 2026 entrou para a história como a primeira edição disputada por 48 seleções, com jogos realizados nos Estados Unidos, México e Canadá.\nA Seleção Brasileira chegou ao Mundial cercada de expectativas, com Vinícius Júnior, Neymar e jovens talentos como Endrick. Após uma estreia difícil e vitórias importantes, o Brasil acabou eliminado pela Noruega, de Haaland, na pior campanha da equipe desde 1990.\nNeymar, Raphinha, Vinicius Junior e Endrick, do Brasil, demonstram desânimo após a partida, com a eliminação da seleção brasileira da Copa do Mundo\nReuters/James Lang\nA Espanha conquistou o bicampeonato mundial ao vencer a Argentina por 1 a 0 na prorrogação, com gol de Ferran Torres. A decisão também marcou a última participação de Lionel Messi em uma Copa do Mundo, encerrando sua trajetória no torneio com o vice-campeonato.\nFora de campo, restrições à delegação iraniana e decisões envolvendo a arbitragem provocaram polêmicas.\nO presidente americano, Donald Trump, e o presidente da Fifa, Gianni Infantino, ao lado da Seleção da Espanha na Copa do Mundo de 2026.\nReuters/Mark J Rebilas\nCinema e música brasileira em destaque no mundo\nA cultura brasileira viveu um ano de reconhecimento internacional, com indicações ao Oscar, conquistas no Globo de Ouro e premiações musicais.\n\"O Agente Secreto\", de Kleber Mendonça Filho, recebeu quatro indicações ao Oscar, igualando o recorde brasileiro de \"Cidade de Deus\". O longa, protagonizado por Wagner Moura, terminou a cerimônia sem estatuetas, mas consolidou sua trajetória internacional.\nNo Globo de Ouro, o filme conquistou dois prêmios: Melhor Filme de Língua Não Inglesa e Melhor Ator, para Wagner Moura.\nIndicação de O Agente Secreto ao Oscar de Melhor Filme\nMario Anzuoni/Reuters\nNa música, Anitta conquistou o primeiro Grammy Latino da carreira, depois de 12 indicações ao longo de mais de uma década.\nCaetano Veloso e Maria Bethânia também foram premiados, levando o Grammy de Melhor Música Global por um registro da turnê que celebrou a parceria entre os irmãos.\nA música internacional também movimentou o Brasil. Shakira reuniu cerca de 2 milhões de pessoas na Praia de Copacabana, no Rio de Janeiro, na maior apresentação de sua carreira.\nA cantora Shakira durante o show na Praia de Copacabana, na Zona Sul do Rio de Janeiro, no dia 2 de maio de 2026\nPablo Porciúncula/AFP\nTemporais, tornados e eventos climáticos extremos\nEventos climáticos extremos provocaram mortes, destruição e prejuízos em diferentes regiões do Brasil e do mundo.\nNo Brasil, fortes chuvas deixaram mortos e desabrigados em Minas Gerais, São Paulo, Rio de Janeiro e Pernambuco. No Sul, tornados e vendavais destruíram casas e deixaram vítimas.\nTornado 'landspout' em Ponta Grossa, no Paraná\nReprodução\nEnquanto algumas cidades enfrentaram enchentes, outras sofreram com a seca e a falta de água. Na Região Norte, a estiagem agravou as queimadas, comprometeu o abastecimento e prejudicou comunidades.\nIncêndios também atingiram áreas do Centro-Oeste, causando danos ambientais e prejuízos à produção rural.\nSeca do Rio Negro em 2026 - Manaus\nSara Rangel\nNo exterior, ondas de calor e incêndios florestais atingiram a Europa e os Estados Unidos. Na Ásia, o derretimento de geleiras e avalanches provocaram destruição.\nOs fenômenos reforçaram os alertas de especialistas sobre os impactos das mudanças climáticas e a necessidade de medidas de prevenção e adaptação.\nCaminhão dos bombeiros destruído pelo fogo permanece em uma estrada após a passagem de um incêndio florestal em Porto Germeno, na Grécia.\nStelios Misinas/Reuters\nTerremotos deixam milhares de vítimas\nUma série de terremotos de grande magnitude provocou mortes e destruição e deixou milhares de feridos e desaparecidos em diferentes partes do mundo.\nNa Venezuela, dois terremotos registrados em menos de um minuto deixaram mais de 6,5 mil mortos, entre eles dois brasileiros. Os tremores também foram sentidos no Amazonas, em Roraima, no Amapá e no Pará.\nEquipes de resgate buscam vítimas em um prédio desabado após um terremoto em Caracas, em 24 de junho de 2026\nJuan Barreto/AFP\nMenos de dois meses depois, um terremoto de magnitude 7,4 atingiu a Colômbia, deixando centenas de mortos e cerca de 4,5 mil feridos. O tremor foi considerado o mais forte registrado no país neste século. Prédios, hospitais e estradas foram destruídos ou danificados, enquanto equipes de resgate trabalharam durante dias em busca de sobreviventes.\nEquipes de resgate e moradores buscam por sobreviventes em escombros de prédio que colapsou em Cáli, na Colômbia, após terremoto de magnitude 7,4 que atingiu o país em 10 de agosto de 2026.\nAP Photo/Santiago Saldarriaga\nInteligência artificial, avanços na saúde e violência\nO ano de 2026 foi marcado por avanços na ciência e na tecnologia, mas também por debates sobre os riscos das novas ferramentas digitais de inteligência artificial.\nA missão Artemis II levou quatro astronautas em uma viagem histórica ao redor da Lua, enquanto a China avançou na corrida espacial e tecnológica com os Estados Unidos.\nA tripulação da missão Artemis II posa para foto em grupo dentro da espaçonave Orion, a caminho de casa após sobrevoo do lado oculto da Lua em 6 de abril de 2026\nTPX IMAGES OF THE DAY\nNa saúde, pesquisas trouxeram novas perspectivas para o tratamento do câncer de pâncreas e da doença de Parkinson. O primeiro transplante de rim entre vivos totalmente robótico da América Latina também marcou o ano.\nNo Brasil, começou a aplicação da primeira vacina nacional contra a dengue. \nFantástico acompanha transplante inédito de rim entre vivos, usando robôs\nReprodução/TV Globo\nCrime organizado e desafios da segurança pública\nA atuação de facções criminosas e milícias continuou entre os principais desafios da segurança pública brasileira.\nEm dezembro, o Congresso promulgou a PEC da Segurança Pública, que amplia a atuação do governo federal no combate ao crime organizado.\nNa área da segurança pública, a decisão dos Estados Unidos de classificar o PCC e o Comando Vermelho como organizações terroristas provocou reação do governo brasileiro, que apontou riscos à soberania nacional.\nCongresso promulga PEC da Segurança; Geraldo Alckmin defende foco em inteligência\nJornal Nacional/ Reprodução\nA violência contra mulheres também esteve entre os assuntos de maior repercussão, com casos de feminicídio, agressões e violência sexual. No Rio de Janeiro, quatro homens foram condenados pelo estupro coletivo de uma adolescente. \nAcidentes, incêndios e resgates impressionantes\nAcidentes aéreos, incêndios, explosões e resgates marcaram 2026. Imagens registradas por câmeras de segurança e celulares mostraram momentos de tensão e tragédias em diferentes partes do mundo.\nNa Flórida, nos Estados Unidos, nove pessoas morreram na queda de um avião. No Rio de Janeiro, uma colisão entre dois helicópteros deixou seis mortos.\nOutro episódio chamou a atenção quando um copiloto tentou derrubar um avião da Flydubai, que ia de Dubai a Tel Aviv com mais de 170 pessoas, mas foi contido por passageiros e tripulantes.\nPassageiros ensanguentados após briga entre pilotos em voo da Flydubai rumo a Israel que foi desviado para a Arábia Saudita em 30 de setembro de 2026.\nReprodução/redes sociais\nIncêndios também provocaram mortes e destruição. Na Suíça, 41 pessoas morreram no incêndio de um bar em uma estação de esqui durante a festa de Ano Novo. \nEntre os registros de sobrevivência, cinco pessoas foram encontradas com vida após oito dias desaparecidas em uma caverna no Sudeste Asiático.\nEm Minas Gerais, um motociclista enfrentou um enxame de abelhas para salvar uma menina. \nHomem que socorreu menina atacada por abelhas relembra resgate\nReprodução/TV Globo\nEconomia brasileira: juros altos, endividamento e mercado de trabalho\nA economia brasileira enfrentou desafios em 2026, com juros elevados, aumento do endividamento das famílias e preocupações com as contas públicas.\nA guerra no Oriente Médio provocou uma disparada no preço do petróleo, pressionando a inflação e encarecendo combustíveis, transportes e alimentos.\nNo comércio internacional, o Brasil foi afetado por novas tarifas impostas pelos Estados Unidos a produtos do país. O governo anunciou medidas de apoio às empresas prejudicadas.\nAo mesmo tempo, o acordo comercial entre Mercosul e União Europeia passou a valer provisoriamente, abrindo oportunidades de negócios, mas também enfrentando barreiras comerciais.\nImagem da assinatura do acordo do Mercosul-UE\nReprodução/YouTube\nNo mercado de trabalho, o Congresso aprovou o fim da escala 6x1, que previa seis dias de trabalho para um de descanso. A nova regra garante duas folgas semanais remuneradas e reduz a jornada de 44 para 42 horas e, 14 meses após a promulgação, para 40 horas, sem corte nos salários.\nAprovação do fim da escala 6x1 na Câmara\nBruno Spada/Câmara dos Deputados/Reprodução",
+      "tags": [
+        "eleições"
+      ],
+      "crossOutlets": [],
+      "score": 68,
+      "publishedRaw": "Thu, 31 Dec 2026 04:30:49 -0000"
+    },
+    {
+      "id": "820cbd3451a6",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Presença recorde de idosos nas urnas reforça importância de eleitorado com histórico de mobilizações",
+      "link": "https://www.estadao.com.br/politica/presenca-recorde-de-idosos-nas-urnas-reforca-importancia-de-eleitorado-com-historico-de-mobilizacoes/",
+      "summary": "",
+      "tags": [
+        "urnas"
+      ],
+      "crossOutlets": [],
+      "score": 65,
+      "publishedRaw": "Thu, 31 Dec 2026 08:30:00 +0000"
+    },
+    {
+      "id": "5b1d155549a0",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Em meio à corrida global por armamentos, indústria de defesa do Brasil bate recorde de exportações em 2026",
+      "link": "https://www.cnnbrasil.com.br/economia/money/negocios/em-meio-a-corrida-global-por-armamentos-industria-de-defesa-do-brasil-bate-recorde-de-exportacoes-em-2026/",
+      "summary": "Em entrevista à CNN, secretário de Produtos de Defesa atribui resultado à competitividade da indústria nacional e ao aumento dos gastos militares no mundo",
+      "tags": [
+        "armamento"
+      ],
+      "crossOutlets": [],
+      "score": 58,
+      "publishedRaw": "Thu, 31 Dec 2026 06:56:04 +0000"
     }
   ]
 }
