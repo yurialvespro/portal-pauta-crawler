@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:06:09.506681+00:00",
+  "generated_at": "2027-01-01T01:33:03.410651+00:00",
   "items": [
     {
       "id": "df7b1edff6eb",
@@ -15,35 +15,13 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 90,
       "publishedRaw": "Thu, 31 Dec 2026 08:30:00 +0000"
-    },
-    {
-      "id": "9292e30cb43d",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula empodera centrão no quarto mandato e entrega comando de 11 ministérios",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-empodera-centrao-no-quarto-mandato-e-entrega-comando-de-11-ministerios/",
-      "summary": "MDB, PSD, PP, União Brasil e Republicanos ocuparão 26,8% dos cargos ministeriais; nenhum dos partidos apoiou oficialmente Lula no segundo turno",
-      "tags": [
-        "quarto mandato",
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia",
-        "G1 - Política"
-      ],
-      "score": 86,
-      "publishedRaw": "Thu, 31 Dec 2026 17:47:10 +0000"
     },
     {
       "id": "63aa844be2b7",
@@ -59,10 +37,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 86,
       "publishedRaw": "Fri, 30 Oct 2026 21:00:24 +0000"
@@ -80,10 +58,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 03:00:00 -0000"
@@ -101,10 +79,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 02:26:26 -0000"
@@ -122,10 +100,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 23:58:58 -0000"
@@ -143,10 +121,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 23:51:17 -0000"
@@ -164,10 +142,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:54:55 -0000"
@@ -185,10 +163,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:24:24 -0000"
@@ -206,10 +184,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:10:56 -0000"
@@ -227,10 +205,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:04:53 -0000"
@@ -248,10 +226,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:04:35 -0000"
@@ -269,118 +247,55 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Economia"
+        "G1 - Economia",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Wed, 30 Dec 2026 22:03:58 -0000"
     },
     {
-      "id": "0ae42c772084",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml",
-      "summary": "Presidente Lula e João Campos, prefeito de Recife\nReprodução/Redes Sociais\nO presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (30) o presidente do Partido Socialista Brasileiro (PSB) João Campos, como o futuro ministro da Ciência e Tecnologia.\nO anúncio foi feito durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG). Antes do anúncio desta quarta, Lula já havia anunciado 20 ministros do próximo mandato.\nEle vai ocupar a vaga da ministra Luciana Santos (PCdoB), que deve assumir o novo ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte.\nO ministério já foi chefiado pelo pai dele, Eduardo Campos, entre 2004 e 2005, no primeiro mandato de Lula. Ex-governador de Pernambuco, Eduardo morreu em um acidente aéreo em agosto de 2014, quando disputava a Presidência da República.\nPara 2027, a proposta de Orçamento enviada pelo governo ao Congresso prevê R$ 15,9 bilhões para a pasta e conta com a promessa do presidente Lula em criar uma inteligência artificial brasileira.\nAna Flor: número de ministérios pode bater recorde em novo governo Lula\nCampos foi o mais jovem prefeito eleito da história do Recife, aos 27 anos, e se candidatou ao governo de Pernambuco, mas foi derrotado pela atual governadora, Raquel Lyra (PSD).\nRecifense, João Henrique de Andrade Lima Campos, nasceu em 1993 e se formou em engenharia civil pela Universidade Federal de Pernambuco (UFPE), em 2016. \nDurante sua vida pública, assumiu o cargo de chefe de Gabinete do governo de Pernambuco, em 2016, durante o mandato do governador Paulo Câmara. \nEm 2018, se candidatou pela primeira vez e foi eleito deputado federal pelo PSB. Em 2024, foi reeleito como prefeito da cidade, no primeiro turno, com 78,11% dos votos.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "G1 - Economia"
-      ],
-      "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 22:03:34 -0000"
-    },
-    {
-      "id": "f573e687fbaf",
+      "id": "5afba2eb7a07",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml",
-      "summary": "Após reações negativas à decisão do presidente Luiz Inácio Lula da Silva (PT) de não reconduzir Marina Silva à chefia do Ministério do Meio Ambiente no próximo mandato, o futuro chefe da pasta, Jorge Viana (PT), disse que não irá retroceder políticas implementadas por ela.\nLeia mais (12/31/2026 - 16h37)",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Economia",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "31 Dec 2026 16:37:00 -0300"
-    },
-    {
-      "id": "42688c1d2b84",
-      "source": "Folha de São Paulo",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "'Alegar que Marina está cansada é injustificável', diz leitora sobre ministério de Lula",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/alegar-que-marina-esta-cansada-e-injustificavel-diz-leitora-sobre-ministerio-de-lula.shtml",
-      "summary": "Lula 4\nLeia mais (12/31/2026 - 15h11)",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Estadão",
-        "G1 - Economia",
-        "G1 - Política"
-      ],
-      "score": 85,
-      "publishedRaw": "31 Dec 2026 15:11:00 -0300"
-    },
-    {
-      "id": "8062e2f1ceb8",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula pretende indicar secretário da Secom para chefiar ANPD",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-pretende-indicar-secretario-da-secom-para-chefiar-anpd/",
-      "summary": "João Brant comanda braço de Políticas Digitais do Palácio do Planalto e esteve a frente de projetos de regulação do ambiente digital, como PL das big techs, PL dos streamings e PL da IA",
+      "title": "Expectativas modestas para Lula 4",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/expectativas-modestas-para-lula-4.shtml",
+      "summary": "Os brasileiros aguardam o novo governo, prestes a se iniciar, sem o entusiasmo de outros tempos. Segundo pesquisa Datafolha, 43% dos eleitores declaram esperar que Luiz Inácio Lula da Silva (PT) faça uma gestão boa ou ótima, não muito acima dos 35% de pessimistas.\nLeia mais (12/31/2026 - 22h00)",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
         "Estadão",
-        "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 18:07:14 +0000"
+      "publishedRaw": "31 Dec 2026 22:00:00 -0300"
     },
     {
-      "id": "c2a96c48ee13",
+      "id": "de512b9991a2",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Novo ministro do Meio Ambiente elogia Marina Silva após Lula ser criticado por escolha para a pasta",
-      "link": "https://www.estadao.com.br/politica/novo-ministro-do-meio-ambiente-elogia-marina-silva-apos-lula-ser-criticado-por-escolha-para-a-pasta-npr/",
+      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+      "link": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
       "summary": "",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 19:48:39 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 05:19:46 +0000"
     },
     {
       "id": "72d30f6e4d14",
@@ -395,13 +310,34 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 17:57:08 +0000"
+    },
+    {
+      "id": "c2a96c48ee13",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Novo ministro do Meio Ambiente elogia Marina Silva após Lula ser criticado por escolha para a pasta",
+      "link": "https://www.estadao.com.br/politica/novo-ministro-do-meio-ambiente-elogia-marina-silva-apos-lula-ser-criticado-por-escolha-para-a-pasta-npr/",
+      "summary": "",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Economia",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 85,
+      "publishedRaw": "Thu, 31 Dec 2026 19:48:39 +0000"
     },
     {
       "id": "b49161d3cf71",
@@ -416,10 +352,10 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 16:50:17 +0000"
@@ -437,118 +373,119 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 85,
       "publishedRaw": "Thu, 31 Dec 2026 08:30:00 +0000"
     },
     {
-      "id": "de512b9991a2",
-      "source": "Estadão",
+      "id": "32fda98f0af6",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-      "link": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
-      "summary": "",
+      "title": "DF terá transporte gratuito para posse de Lula",
+      "link": "https://www.poder360.com.br/poder-brasil/df-tera-transporte-gratuito-para-posse-de-lula/",
+      "summary": "Gratuidade vale para ônibus e metrô no DF; decreto assinado por Celina Leão estende programa Vai de Graça a 5 de janeiro",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
+        "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 05:19:46 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 22:58:48 +0000"
     },
     {
-      "id": "50fcc87c3128",
-      "source": "Estadão",
+      "id": "1292163f8160",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula completa Esplanada com recorde de 41 ministros e abre espaço para partidos de centro",
-      "link": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/",
-      "summary": "",
+      "title": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
+      "link": "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/",
+      "summary": "Ministro não será reconduzido à Previdência Social; ministério será assumido por Paulo Pimenta",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
+        "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 22:05:22 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 22:42:27 +0000"
     },
     {
-      "id": "19c7a0b128f0",
-      "source": "Estadão",
+      "id": "db678d8b6a72",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Lula sanciona lei do streaming com vetos e contribuição de até 3% sobre faturamento de plataformas",
-      "link": "https://www.estadao.com.br/politica/lula-sanciona-lei-streaming-vetos-contribuicao-faturamento-plataformas-nprp/",
-      "summary": "",
+      "title": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+      "link": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
+      "summary": "Ex-ministra contestou afirmação do presidente de que estaria cansada; Jorge Viana assumirá o Meio Ambiente no 4º mandato",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
+        "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Thu, 31 Dec 2026 00:36:09 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 21:30:26 +0000"
     },
     {
-      "id": "4e6a3513b4ab",
-      "source": "Estadão",
+      "id": "85cff3f36449",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Justiça Federal dá 48h para que União informe quem vai gravar show de Roger Waters na posse de Lula",
-      "link": "https://www.estadao.com.br/politica/justica-federal-48h-uniao-informe-quem-vai-gravar-show-roger-waters-posse-lula-nprp/",
-      "summary": "",
+      "title": "Fernanda Machiavelli comemora permanência no governo Lula",
+      "link": "https://www.poder360.com.br/poder-gente/fernanda-machiavelli-comemora-permanencia-no-governo-lula/",
+      "summary": "Reconduzida ao Desenvolvimento Agrário no governo Lula 4, ministra celebra ao som de “Anunciação” e agradece confiança do presidente",
       "tags": [
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
+        "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
         "G1 - Política"
       ],
       "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 22:59:35 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 21:11:46 +0000"
     },
     {
-      "id": "892d68bcf7ca",
+      "id": "3a33940fb767",
       "source": "Estadão",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "PF mobiliza agentes em todo o País para evitar ameaças e atos violentos na posse de Lula",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula/",
+      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
+      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
       "summary": "",
       "tags": [
+        "esquerda",
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
-      "score": 85,
-      "publishedRaw": "Wed, 30 Dec 2026 22:00:33 +0000"
+      "score": 84,
+      "publishedRaw": "Thu, 31 Dec 2026 22:00:00 +0000"
     },
     {
       "id": "ae0bcad2864e",
@@ -563,32 +500,13 @@
       ],
       "crossOutlets": [
         "BBC Brasil",
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Política"
-      ],
-      "score": 82,
-      "publishedRaw": "Thu, 31 Dec 2026 05:00:01 -0000"
-    },
-    {
-      "id": "a627814883a9",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano Novo",
-      "link": "https://www.estadao.com.br/politica/bolsonaro-pede-stf-receber-irmaos-michelle-ano-novo-nprp/",
-      "summary": "",
-      "tags": [
-        "STF",
-        "Bolsonaro"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
+        "G1 - Política",
         "Poder360"
       ],
       "score": 82,
-      "publishedRaw": "Wed, 30 Dec 2026 23:03:31 +0000"
+      "publishedRaw": "Thu, 31 Dec 2026 05:00:01 -0000"
     },
     {
       "id": "ecd69b578c9b",
@@ -602,11 +520,11 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 82,
       "publishedRaw": "Thu, 31 Dec 2026 15:49:07 GMT"
@@ -623,11 +541,11 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 82,
       "publishedRaw": "Thu, 31 Dec 2026 16:46:19 GMT"
@@ -644,11 +562,11 @@
         "Lula"
       ],
       "crossOutlets": [
-        "CNN Brasil",
         "Estadão",
         "Folha de São Paulo",
         "G1 - Economia",
-        "G1 - Política"
+        "G1 - Política",
+        "Poder360"
       ],
       "score": 82,
       "publishedRaw": "Thu, 31 Dec 2026 10:55:14 GMT"
@@ -666,10 +584,9 @@
         "Jair Bolsonaro"
       ],
       "crossOutlets": [
-        "Estadão",
-        "Poder360"
+        "Estadão"
       ],
-      "score": 81,
+      "score": 76,
       "publishedRaw": "Wed, 30 Dec 2026 22:07:56 GMT"
     },
     {
@@ -684,29 +601,25 @@
         "Bolsonaro"
       ],
       "crossOutlets": [
-        "BBC Brasil",
-        "Poder360"
+        "BBC Brasil"
       ],
-      "score": 79,
+      "score": 74,
       "publishedRaw": "Thu, 31 Dec 2026 01:43:37 +0000"
     },
     {
-      "id": "a3100f34fd3c",
-      "source": "Poder360",
+      "id": "d20e68472ae1",
+      "source": "G1 - Política",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Moraes libera irmãos de Michelle para Réveillon com Bolsonaro",
-      "link": "https://www.poder360.com.br/poder-gente/moraes-libera-irmaos-de-michelle-para-reveillon-com-bolsonaro/",
-      "summary": "Suyane, Geovanna e Yuri passarão a noite na residência onde ex-presidente cumpre prisão domiciliar",
+      "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+      "summary": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações.\nO texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo menos seis dos onze ministros. Para conceder medidas liminares, a exigência será maior: oito votos, com exceções previstas na legislação.\nA proposta foi encaminhada ao presidente do STF, Edson Fachin, para enviar aos demais integrantes da corte.\nA iniciativa de Fux ocorre após o presidente do Supremo apresentar uma proposta de alteração do Regimento Interno para impedir que ministros derrubem ou suspendam decisões de colegas.\nAgora no g1\nO texto de Fachin, encaminhado aos demais integrantes da Corte em 28 de dezembro, também prevê que decisões individuais sejam submetidas rapidamente ao colegiado e estabelece regras para pedidos de vista.\nLEIA TAMBÉM: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas.\nA proposta foi apresentada como uma tentativa de evitar novos conflitos entre decisões individuais e fortalecer a atuação coletiva do tribunal.\nFux, que preside a Comissão de Regimento do STF, afirma que sua proposta incorpora medidas defendidas pela Presidência e amplia o alcance das mudanças.\nSegundo Fux, o objetivo é fortalecer as decisões colegiadas e impedir que ministros ou partes envolvidas em processos possam influenciar a escolha de quem será responsável por julgá-los.\n\"A autoridade de uma Corte Suprema depende de que as suas decisões sejam as do Tribunal, a partir de relator definido de antemão, segundo regras que todos conheçam previamente e que valham para todos\", afirma o ministro.\nFux argumenta que as regras atuais permitem conflitos entre decisões individuais e controvérsias sobre a relatoria de processos.\nPara o ministro, \"a solução das dificuldades institucionais enfrentadas pelo Supremo Tribunal Federal não pode mais ser adiada\".\nMinistro Luiz Fux, do Supremo Tribunal Federal (STF)\nRosinei Coutinho/STF\nO que prevê a proposta?\nA reforma apresentada por Fux estabelece mudanças em sete pontos principais:\nFim das Turmas: todos os processos passariam a ser julgados pelo Plenário, em sessões presenciais ou virtuais, com a participação dos onze ministros.\nMínimo de seis votos: nenhuma decisão poderia ser tomada sem o apoio da maioria absoluta dos integrantes do STF.\nLimitação de decisões individuais: liminares concedidas por apenas um ministro passariam a ser excepcionais e precisariam ser submetidas rapidamente ao colegiado.\nProibição de decisões conflitantes: um ministro não poderia, individualmente, suspender ou modificar a decisão de outro integrante da Corte.\nNovas regras para distribuição: a definição dos relatores seguiria critérios previamente estabelecidos, com restrições ao direcionamento de processos sem sorteio.\nExecução de penas na primeira instância: condenações impostas pelo STF passariam a ser executadas por juízes de execução penal.\nFiscalização das regras: uma comissão de ética, formada por sorteio anualmente, ficaria responsável por apurar eventuais descumprimentos das normas.\nFim da guerra de liminares\nFux também propôs que nenhum ministro possa rever sozinho a decisão de outro integrante da Corte. \nO conflito entre decisões iria ao Plenário, em sessão convocada até 48h. Até lá, valeria a decisão mais antiga. \nO texto prevê ainda que o relator responsável por analisar o conflito seja sorteado entre os ministros que não estejam envolvidos na divergência.\nA discussão ocorre em meio a uma série de atritos internos no Supremo relacionados às chamadas \"guerras de liminares\".\nEm dezembro, decisões conflitantes dos ministros Flávio Dino e Luiz Fux sobre a diplomação de Deltan Dallagnol como senador pelo Paraná levaram o ministro Gilmar Mendes a propor restrições às decisões individuais.\nFux votou contra a proposta de Gilmar, por considerar inadequado o instrumento utilizado para estabelecer as novas regras. Na ocasião, defendeu que eventuais mudanças fossem feitas por meio de uma alteração formal do Regimento Interno.\nPrazo para análise de decisões monocráticas \nUm dos principais pontos da proposta é a restrição das decisões monocráticas, tomadas individualmente pelos ministros.\nPelo texto proposto por Fux, o relator de um processo que considerar necessária uma medida urgente deverá encaminhar o pedido ao colegiado, na primeira sessão ordinária, ou solicitar uma sessão extraordinária, que deverá começar em até 48 horas.\nO ministro só poderá conceder a liminar individualmente se justificar que não havia tempo para reunir o colegiado sem risco de dano grave.\nNessas situações, a decisão terá efeitos imediatos, mas deverá ser submetida ao Plenário. O julgamento para confirmá-la terá início em até cinco dias corridos.\nA regra também alcança decisões individuais que ampliem, prorroguem, estendam ou restabeleçam medidas de urgência.\nO referendo será incluído automaticamente na pauta pela Secretaria Judiciária, sem depender de autorização do relator.\nMedidas consideradas de maior repercussão institucional, como aquelas que suspendam atos de outros Poderes, interfiram em processos eleitorais ou determinem o afastamento de agentes públicos, deverão ser analisadas em sessões extraordinárias.\nA proposta estabelece ainda que, se o julgamento não for concluído em 60 dias, as demais deliberações do colegiado ficarão suspensas até a conclusão da análise, com exceção de habeas corpus e medidas urgentes.\nNos períodos de recesso e férias, os prazos ficam suspensos, ressalvadas as situações excepcionais.\nMínimo de seis votos\nFux propõe que as decisões do plenário do Supremo sejam tomadas, em regra, com pelo menos o apoio de seis ministros.\n\"A decisão do Supremo Tribunal Federal é a última palavra do Poder Judiciário, e a sua força decorre de ser a decisão do Tribunal. Seis votos em onze asseguram que o julgado exprime a posição da maioria de seus membros, qualquer que tenha sido a composição da sessão\".\nNo caso de medidas liminares, a reforma proposta por Fux pretende aumentar o número de votos para conceder ou manter as medidas. A concessão de uma medida urgente pelo Plenário, ou a confirmação de uma decisão individual, dependerá, em regra, do apoio de oito dos onze ministros.\nAtualmente, esse quórum não é exigido de maneira geral.\nFux argumenta que as medidas liminares produzem efeitos imediatos e podem ser concedidas antes da análise definitiva do processo.\nFim das Turmas\nA proposta de Fuz prevê a extinção das duas Turmas do Supremo, atualmente compostas por cinco ministros cada.\n🔎Além do plenário, o tribunal tem duas Turmas, cada uma formada por cinco ministros. Os julgamentos dos processos que chegam ao tribunal são divididos entre o plenário e os dois colegiados, em uma distribuição que segue as regras internas da Corte. Cabe às Turmas, por exemplo, analisar pedidos de liberdade de presos, além dos aspectos constitucionais em temas de diversos ramos do direito.\nCom a alteração, todos os processos seriam analisados pelo Plenário, que reúne os onze integrantes da Corte.\nA proposta prevê que os julgamentos possam ocorrer tanto presencialmente quanto no ambiente virtual.\nSegundo a justificativa apresentada por Fux, as Turmas foram criadas em 1931, quando os processos tramitavam em papel e os julgamentos eram exclusivamente presenciais. No entanto, afirma que os trechos que mencionam as turmas não impõem a sua existência.\n\"Três textos legais mencionam as Turmas, e nenhum impõe a sua existência. [...] A história confirma a conclusão. As duas Turmas foram organizadas por emenda regimental, em 1937; subsistiram, sob a Constituição de 1946, por deliberação do Plenário; e a ampliação de sua competência, nas últimas décadas, fez-se sempre por emenda regimental. O que o Regimento instituiu, pelo paralelismo das formas, o próprio Regimento pode também extinguir\", afirma.\nO ministro argumenta que o avanço dos julgamentos virtuais permite concentrar as decisões no Plenário.\nA extinção das Turmas, caso aprovada, passaria a valer no início do período judiciário seguinte à publicação da emenda, para permitir a adaptação dos sistemas do tribunal.",
       "tags": [
-        "Bolsonaro"
+        "STF"
       ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão"
-      ],
-      "score": 79,
-      "publishedRaw": "Thu, 31 Dec 2026 19:13:39 +0000"
+      "crossOutlets": [],
+      "score": 71,
+      "publishedRaw": "Fri, 01 Jan 2027 00:05:37 -0000"
     },
     {
       "id": "820cbd3451a6",
@@ -737,6 +650,21 @@
       "crossOutlets": [],
       "score": 60,
       "publishedRaw": "Thu, 31 Dec 2026 13:38:29 -0000"
+    },
+    {
+      "id": "b6f2bb78818d",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Tragédia em Búzios: piloto de lancha que levava família de goleiro é transferido para presídio e passa por audiência de custódia",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/tragedia-em-buzios-piloto-de-lancha-que-levava-familia-de-goleiro-e-transferido-para-presidio-e-passa-por-audiencia-de-custodia/",
+      "summary": "Elialdo Paes da Silva passará por audiência prevista para ocorrer a partir das 13h desta sexta-feira (1°); condutor poderá responder por homicídio doloso ou omissão de socorro",
+      "tags": [
+        "família"
+      ],
+      "crossOutlets": [],
+      "score": 58,
+      "publishedRaw": "Thu, 31 Dec 2026 21:04:15 +0000"
     }
   ]
 }
