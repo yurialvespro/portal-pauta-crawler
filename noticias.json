@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:22:58.368900+00:00",
+  "generated_at": "2027-01-02T19:02:33.260587+00:00",
   "items": [
     {
       "id": "78eeb0fa6be9",
@@ -39,11 +39,50 @@
         "BBC Brasil",
         "Estadão",
         "Folha de São Paulo",
-        "G1 - Mundo",
         "Poder360"
       ],
-      "score": 87,
+      "score": 86,
       "publishedRaw": "Fri, 01 Jan 2027 16:07:50 -0000"
+    },
+    {
+      "id": "7e57fa5b3a87",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Hidrovias: setor privado está cético com Lula 4 e vai tentar avanço junto ao Congresso em 2027",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/hidrovias-setor-privado-esta-cetico-com-lula-4-e-vai-tentar-avanco-junto-ao-congresso-em-2027/",
+      "summary": "",
+      "tags": [
+        "Congresso",
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Folha de São Paulo",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 86,
+      "publishedRaw": "Sat, 02 Jan 2027 15:00:00 +0000"
+    },
+    {
+      "id": "ff262aad200b",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
+      "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda não há uma data para o encontro.\n🔎A Comissão de Regimento é formada pelos ministros Luiz Fux (presidente), Alexandre de Moraes e Kassio Nunes Marques. O colegiado é responsável por emitir pareceres sobre as propostas de alteração nas regras internas. Após as manifestações, as sugestões deverão ser aprovadas pela maioria dos membros da Corte, em sessão administrativa.\nA reunião terá como objetivo examinar os textos em discussão, sistematizar os pontos de convergência, listar as divergências e tentar construir um consenso para que, posteriormente, uma eventual alteração seja submetida ao plenário do STF.\nPara um primeiro momento, Fachin indicou a necessidade de identificar os pontos comuns presentes nas diferentes sugestões, com destaque para:\ncompetências dos órgãos do STF, como as Turmas\ndelimitação de decisões monocráticas\nrevisão de liminares pelos demais ministros\nregras em caso de conflitos entre decisões judiciais\nPropostas em debate\nLuiz Fux apresenta proposta para reformar regimento interno do STF\nAté o momento, Fachin e Fux apresentaram propostas para reformar o funcionamento do STF:\nA sugestão de Fachin busca impedir que um integrante da Corte suspenda, casse, reforme, modifique ou neutralize, de forma individual, a decisão de outro colega ou das Turmas do STF. O texto determina que o julgamento de liminares comece em até cinco dias corridos e prevê que o pedido de vista seja único e coletivo.\nJá Fux sugeriu a extinção da Primeira e da Segunda Turmas, concentrando os julgamentos colegiados no Plenário. O texto exige, em regra, ao menos seis votos para decisões do Plenário e oito votos para conceder medidas liminares. Também prevê que nenhum ministro reveja sozinho a decisão de outro, levando conflitos ao Plenário em até 48 horas, valendo até lá a decisão mais antiga.\n'Guerra de liminares'\nFachin propõe mudanças nas regras do STF\nO debate sobre a revisão do regimento ganhou força após episódios recentes de \"guerra de liminares\" no tribunal. \nEm setembro de 2026, o ministro André Mendonça afastou diretores da Polícia Federal e o ministro Flávio Dino os reintegrou, o que exigiu a intervenção do presidente do STF para suspender ambas as decisões.\nJá em dezembro, nova disputa envolvendo a diplomação de Deltan Dallagnol levou o ministro Gilmar Mendes a propor a proibição de decisões individuais que derrubem atos de colegas. \nO caso chegou a ir ao plenário virtual, com votos de Gilmar e Cristiano Zanin a favor da proibição; e voto contrário de Luiz Fux, que defendeu tratar o tema por meio de reforma no regimento. Mas o julgamento foi interrompido por um pedido de vista de André Mendonça.\nO presidente do STF, Edson Fachin, em imagem de setembro de 2026\nRosinei Coutinho/STF",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 12:47:58 -0000"
     },
     {
       "id": "4b8ed1e67636",
@@ -86,6 +125,25 @@
       "publishedRaw": "Fri, 01 Jan 2027 20:52:15 -0000"
     },
     {
+      "id": "d20e68472ae1",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+      "summary": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações.\nO texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo menos seis dos onze ministros. Para conceder medidas liminares, a exigência será maior: oito votos, com exceções previstas na legislação.\nA proposta foi encaminhada ao presidente do STF, Edson Fachin, para enviar aos demais integrantes da corte.\nA iniciativa de Fux ocorre após o presidente do Supremo apresentar uma proposta de alteração do Regimento Interno para impedir que ministros derrubem ou suspendam decisões de colegas.\nAgora no g1\nO texto de Fachin, encaminhado aos demais integrantes da Corte em 28 de dezembro, também prevê que decisões individuais sejam submetidas rapidamente ao colegiado e estabelece regras para pedidos de vista.\nLEIA TAMBÉM: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas.\nA proposta foi apresentada como uma tentativa de evitar novos conflitos entre decisões individuais e fortalecer a atuação coletiva do tribunal.\nFux, que preside a Comissão de Regimento do STF, afirma que sua proposta incorpora medidas defendidas pela Presidência e amplia o alcance das mudanças.\nSegundo Fux, o objetivo é fortalecer as decisões colegiadas e impedir que ministros ou partes envolvidas em processos possam influenciar a escolha de quem será responsável por julgá-los.\n\"A autoridade de uma Corte Suprema depende de que as suas decisões sejam as do Tribunal, a partir de relator definido de antemão, segundo regras que todos conheçam previamente e que valham para todos\", afirma o ministro.\nFux argumenta que as regras atuais permitem conflitos entre decisões individuais e controvérsias sobre a relatoria de processos.\nPara o ministro, \"a solução das dificuldades institucionais enfrentadas pelo Supremo Tribunal Federal não pode mais ser adiada\".\nMinistro Luiz Fux, do Supremo Tribunal Federal (STF)\nRosinei Coutinho/STF\nO que prevê a proposta?\nA reforma apresentada por Fux estabelece mudanças em sete pontos principais:\nFim das Turmas: todos os processos passariam a ser julgados pelo Plenário, em sessões presenciais ou virtuais, com a participação dos onze ministros.\nMínimo de seis votos: nenhuma decisão poderia ser tomada sem o apoio da maioria absoluta dos integrantes do STF.\nLimitação de decisões individuais: liminares concedidas por apenas um ministro passariam a ser excepcionais e precisariam ser submetidas rapidamente ao colegiado.\nProibição de decisões conflitantes: um ministro não poderia, individualmente, suspender ou modificar a decisão de outro integrante da Corte.\nNovas regras para distribuição: a definição dos relatores seguiria critérios previamente estabelecidos, com restrições ao direcionamento de processos sem sorteio.\nExecução de penas na primeira instância: condenações impostas pelo STF passariam a ser executadas por juízes de execução penal.\nFiscalização das regras: uma comissão de ética, formada por sorteio anualmente, ficaria responsável por apurar eventuais descumprimentos das normas.\nFim da guerra de liminares\nFux também propôs que nenhum ministro possa rever sozinho a decisão de outro integrante da Corte. \nO conflito entre decisões iria ao Plenário, em sessão convocada até 48h. Até lá, valeria a decisão mais antiga. \nO texto prevê ainda que o relator responsável por analisar o conflito seja sorteado entre os ministros que não estejam envolvidos na divergência.\nA discussão ocorre em meio a uma série de atritos internos no Supremo relacionados às chamadas \"guerras de liminares\".\nEm dezembro, decisões conflitantes dos ministros Flávio Dino e Luiz Fux sobre a diplomação de Deltan Dallagnol como senador pelo Paraná levaram o ministro Gilmar Mendes a propor restrições às decisões individuais.\nFux votou contra a proposta de Gilmar, por considerar inadequado o instrumento utilizado para estabelecer as novas regras. Na ocasião, defendeu que eventuais mudanças fossem feitas por meio de uma alteração formal do Regimento Interno.\nPrazo para análise de decisões monocráticas \nUm dos principais pontos da proposta é a restrição das decisões monocráticas, tomadas individualmente pelos ministros.\nPelo texto proposto por Fux, o relator de um processo que considerar necessária uma medida urgente deverá encaminhar o pedido ao colegiado, na primeira sessão ordinária, ou solicitar uma sessão extraordinária, que deverá começar em até 48 horas.\nO ministro só poderá conceder a liminar individualmente se justificar que não havia tempo para reunir o colegiado sem risco de dano grave.\nNessas situações, a decisão terá efeitos imediatos, mas deverá ser submetida ao Plenário. O julgamento para confirmá-la terá início em até cinco dias corridos.\nA regra também alcança decisões individuais que ampliem, prorroguem, estendam ou restabeleçam medidas de urgência.\nO referendo será incluído automaticamente na pauta pela Secretaria Judiciária, sem depender de autorização do relator.\nMedidas consideradas de maior repercussão institucional, como aquelas que suspendam atos de outros Poderes, interfiram em processos eleitorais ou determinem o afastamento de agentes públicos, deverão ser analisadas em sessões extraordinárias.\nA proposta estabelece ainda que, se o julgamento não for concluído em 60 dias, as demais deliberações do colegiado ficarão suspensas até a conclusão da análise, com exceção de habeas corpus e medidas urgentes.\nNos períodos de recesso e férias, os prazos ficam suspensos, ressalvadas as situações excepcionais.\nMínimo de seis votos\nFux propõe que as decisões do plenário do Supremo sejam tomadas, em regra, com pelo menos o apoio de seis ministros.\n\"A decisão do Supremo Tribunal Federal é a última palavra do Poder Judiciário, e a sua força decorre de ser a decisão do Tribunal. Seis votos em onze asseguram que o julgado exprime a posição da maioria de seus membros, qualquer que tenha sido a composição da sessão\".\nNo caso de medidas liminares, a reforma proposta por Fux pretende aumentar o número de votos para conceder ou manter as medidas. A concessão de uma medida urgente pelo Plenário, ou a confirmação de uma decisão individual, dependerá, em regra, do apoio de oito dos onze ministros.\nAtualmente, esse quórum não é exigido de maneira geral.\nFux argumenta que as medidas liminares produzem efeitos imediatos e podem ser concedidas antes da análise definitiva do processo.\nFim das Turmas\nA proposta de Fuz prevê a extinção das duas Turmas do Supremo, atualmente compostas por cinco ministros cada.\n🔎Além do plenário, o tribunal tem duas Turmas, cada uma formada por cinco ministros. Os julgamentos dos processos que chegam ao tribunal são divididos entre o plenário e os dois colegiados, em uma distribuição que segue as regras internas da Corte. Cabe às Turmas, por exemplo, analisar pedidos de liberdade de presos, além dos aspectos constitucionais em temas de diversos ramos do direito.\nCom a alteração, todos os processos seriam analisados pelo Plenário, que reúne os onze integrantes da Corte.\nA proposta prevê que os julgamentos possam ocorrer tanto presencialmente quanto no ambiente virtual.\nSegundo a justificativa apresentada por Fux, as Turmas foram criadas em 1931, quando os processos tramitavam em papel e os julgamentos eram exclusivamente presenciais. No entanto, afirma que os trechos que mencionam as turmas não impõem a sua existência.\n\"Três textos legais mencionam as Turmas, e nenhum impõe a sua existência. [...] A história confirma a conclusão. As duas Turmas foram organizadas por emenda regimental, em 1937; subsistiram, sob a Constituição de 1946, por deliberação do Plenário; e a ampliação de sua competência, nas últimas décadas, fez-se sempre por emenda regimental. O que o Regimento instituiu, pelo paralelismo das formas, o próprio Regimento pode também extinguir\", afirma.\nO ministro argumenta que o avanço dos julgamentos virtuais permite concentrar as decisões no Plenário.\nA extinção das Turmas, caso aprovada, passaria a valer no início do período judiciário seguinte à publicação da emenda, para permitir a adaptação dos sistemas do tribunal.",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 01 Jan 2027 00:05:37 -0000"
+    },
+    {
       "id": "e9b5692862dd",
       "source": "G1 - Política",
       "tipo": "mainstream",
@@ -126,93 +184,13 @@
       "publishedRaw": "Thu, 31 Dec 2026 02:26:26 -0000"
     },
     {
-      "id": "123822bdd783",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
-      "summary": "Presidente da República, Luiz Inácio Lula da Silva \nRicardo Stuckert / PR\nO novo governo do presidente Luiz Inácio Lula da Silva (PT) terá menos mulheres no comando de ministérios do que em 2023, quando começou o terceiro mandato do petista.\nLula iniciou o terceiro mandato com 37 ministérios, dos quais 11 eram comandados por mulheres. Após o anúncio desta quarta-feira (30), o governo passará a contar com 41 ministérios. Desse total, 10 serão chefiados por mulheres. \nA queda de mulheres ministras também é proporcional, de 29,7% para 24,4%, uma redução de quase 18%.\nDepois do resultado das eleições, em discurso na Avenida Paulista, em São Paulo, Lula chegou a dedicar a virada nas urnas aos jovens, aos trabalhadores e às mulheres. \nA mulheres que estarão no ministério do quarto mandato de Lula são: \nMiriam Belchior, secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República\nMargareth Menezes, Ministério da Cultura\nFernanda Machiaveli, Ministério do Desenvolvimento Agrário e Agricultura Familiar\nGleisi Hoffmann, Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome\nBenedita da Silva, Ministério dos Direitos e Proteção à Pessoa Idosa\nLuciana Santos, Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte\nEsther Dweck, Ministério da Gestão e Inovação em Serviços Públicos\nJack Rocha, Ministério da Igualdade Racial\nFátima Bezerra, Ministério das Mulheres\nJoênia Wapichana, Ministério dos Povos Indígenas\nMarina Silva de fora \nMesmo após pressão de ambientalistas, artistas e parlamentares de esquerda, Lula escolheu Jorge Viana para o Ministério do Meio Ambiente.  \nPara integrantes de entidades ligadas ao meio ambiente, Marina reunia experiência e capacidade de articulação para preservar as políticas implementadas e avançar na agenda climática.\nEm conversas reservadas, Marina vinha dizendo que poderia aceitar um eventual convite de Lula para voltar ao ministério. \nA interlocutores, Marina afirmou que sua prioridade era fortalecer, manter e avançar nas políticas ambientais e climáticas.\nIndicação STF \nO presidente Lula tem sido pressionado a indicar uma mulher para o Supremo Tribunal Federal (STF) na vaga do ministro Luís Roberto Barroso. \nLula chegou a se reunir com o presidente do Senado, Davi Alcolumbre (União-AP), e com ministros do STF, para discutir possíveis nomes para a cadeira vaga. Sem consenso, a decisão foi adiada.\nNo atual mandato, o presidente teve três chances de indicar uma mulher para a Corte e não o fez. Escolheu Cristiano Zanin, Flávio Dino e Jorge Messias, que foi rejeitado pelo Senado.  \nEm ato no Palácio do Planalto pela igualdade racial, integrantes do movimento negro cobraram do presidente a indicação de uma mulher negra. \nAo discursar, a vice-presidente do Conselho Nacional de Promoção da Igualdade Racial, Marina Duarte, pediu que o presidente fizesse a indicação. \"Precisamos avançar na pauta, presidente, de uma ministra negra no STF\", disse.\nEm coro, parte da plateia começou a gritar \"ministra negra, ministra negra\".",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "Wed, 30 Dec 2026 23:58:58 -0000"
-    },
-    {
-      "id": "57d31c552b03",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) voltou a falar nesta quarta-feira (30) sobre a criação de uma autoridade climática para enfrentar os desafios relacionados ao aquecimento global e aos eventos extremos que têm afetado o Brasil e diz querer que a ex-ministra do Meio Ambiente, Marina Silva, represente o Brasil internacionalmente nas questões ambientais.\nLula finalizou nesta quarta-feira (30) a montagem dos ministérios do próximo governo, a partir do dia 5 de janeiro, e deixou Marina Silva de fora do primeiro escalão do governo. O petista escolheu o ex-governador do Acre, Jorge Viana, para assumir o Ministério do Meio Ambiente.\nLISTA: veja quem são os 41 ministros do 4º mandato de Lula\n\"Eu quero depois das eleições, depois da minha posse, eu quero discutir essa questão da autoridade climática, que é uma sugestão da companheira Marina [Silva]. Eu vou chamar ela para discutir e ver o que é possível a gente fazer\".\nA criação da Autoridade Climática foi promessa de campanha do presidente na eleição de 2022, mas não chegou a sair do papel.\nAgora no g1\nLula disse que ainda não conversou com a ex-ministra do Meio Ambiente e que quer \"uma coisa importante a nível internacional, para que a Marina possa representar o Brasil\".\n\"Toda vez que eu fui presidente, eu convidei a Marina para ser ministra. Eu acho que ela está cansada de ser ministra também porque ela apanha muito, apanha muito. E eu acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental. Então eu também quero carafunchar uma coisa importante a nível internacional, para que a Marina possa representar o Brasil\".\nAs declarações foram feitas durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG) nesta quarta-feira.\nNo início de dezembro, o Observatório do Clima lançou um manifesto pela recondução de Marina, apoiado pelas 172 organizações da rede e outras 94 entidades da sociedade civil.\nRELEMBRE: Entre avanços nos números e desafios ambientais, Lula é pressionado a reconduzir Marina Silva ao ministério\nPara integrantes do movimento ambientalista, Marina reúne experiência e capacidade de articulação para preservar as políticas implementadas e avançar na agenda climática.\nEm conversas reservadas, Marina disse a pessoas próximas que poderia aceitar um eventual convite de Lula para voltar ao ministério.\nEvitou, porém, declarações públicas para não constranger o presidente, a quem cabe a escolha. A interlocutores, afirma que sua prioridade é fortalecer, manter e avançar nas políticas ambientais e climáticas.\nMarina Silva e Lula, ao centro, na cerimônia de posse da ministro no Ministério do Meio Ambiente\nRicardo Stuckert/PR",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "Wed, 30 Dec 2026 23:51:17 -0000"
-    },
-    {
-      "id": "e41931a27f40",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
-      "summary": "Da esquerda para a direita, André Janones, Lula e Janja da Silva\nReprodução Internet\nA primeira-dama Janja da Silva anunciou nesta quarta-feira (30), em uma transmissão na internet ao lado do presidente Luiz Inácio Lula da Silva (PT), que 170 delegações estrangeiras estão confirmadas na posse, marcada para o dia 5 de janeiro. \n\"Nada mais do que 170 delegações confirmadas. Então é o mundo olhando, é o mundo olhando para o Brasil, para a quarta posse do presidente Lula\", disse a primeira-dama. \n🔎 Essa será a primeira posse presidencial que não ocorrerá no dia 1º de janeiro. A nova regra da Constituição Federal prevê a posse do presidente no dia 5 e a dos governadores no dia seguinte. A mudança foi proposta para evitar a coincidência com o feriado de Ano Novo.\nJanja citou alguns países que vão mandar representantes para a cerimônia: \nÁfrica do Sul \nAlemanha \nAustrália\nCanadá \nMéxico \nChina \nCoreia do Sul \nEgito \nEspanha\nFrança \nÍndia \nIndonésia \nEstados Unidos  \nSegundo informou o blog do Valdo Cruz, o presidente dos Estados Unidos, Donald Trump, decidiu enviar um representante para a posse do presidente Lula. Trata-se de Juan Pablo Segura, secretário de Estado adjunto para Assuntos do Hemisfério Ocidental.\nA expectativa do governo federal é reunir cerca de 1 milhão de pessoas em Brasília durante a cerimônia – número superior ao de 2023, quando aproximadamente 300 mil pessoas estiveram na capital para o evento.\nEm outra transmissão na internet, realizada no último dia 12, a primeira-dama anunciou artistas confirmados para os shows na Esplanada dos Ministérios. Entre eles estavam Zeca Pagodinho; Maria Rita; MC Cabelinho; A Cor do Som; e Roberta Sá. \nOs artistas, segundo a organização dos shows, não cobrarão cachê. O governo, entretanto, busca apoio da iniciativa privada e deve mobilizar recursos públicos para cobrir os custos.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "Wed, 30 Dec 2026 22:54:55 -0000"
-    },
-    {
-      "id": "4786b38fce4e",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
-      "summary": "O presidente brasileiro Luiz Inácio Lula da Silva discursa em coletiva de imprensa após a Cúpula de Líderes do G20 em Doral, no hotel Ritz-Carlton Coconut Grove em Miami, Flórida, EUA, em 15 de dezembro de 2026\nREUTERS/Raquel Cunha\nO presidente Luiz Inácio Lula da Silva (PT) disse nesta quarta-feira (30) em transmissão na internet os Estados Unidos inventam história em uma referência à justificativa apresentada pelo presidente norte-americano Donald Trump para atacar Cuba. \n\"É impressionante a capacidade de inventar história que os EUA tem para tentar enganar o mundo\", afirmou o presidente.  \nAo anunciar a ofensiva contra Havana, Trump afirmou que as Forças Armadas dos Estados Unidos e o Comando Sul haviam lançado um ataque de precisão para eliminar o programa cubano de drones e mísseis. \nO presidente de Cuba, Miguel Díaz-Canel, repudiou a operação dos EUA, que classificou como covarde. \n\"Cuba nunca pensou em invadir Miami. Cuba conhece seu tamanho, Cuba conhece seu poder bélico. Cuba sabe que não pode fazer uma briga com os EUA\", acrescentou Lula. \n\nNa terça-feira (29), o presidente Lula telefonou para o presidente de Cuba, Miguel Díaz-Canel para expressar \"solidariedade ao povo cubano pelo ataque recentemente perpetrado pelos Estados Unidos\".\nEm carta aos membros do Conselho de Segurança das Nações Unidas na segunda-feira (28), o presidente Lula criticou a ofensiva norte-americana contra Cuba, classificou as ações como \"inaceitáveis\" e afirmou que elas representavam uma ameaça à preservação da América Latina e do Caribe como uma zona de paz.",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Estadão",
-        "Folha de São Paulo",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "Wed, 30 Dec 2026 22:24:24 -0000"
-    },
-    {
-      "id": "19d5260ea39b",
+      "id": "e56f77973cf4",
       "source": "Folha de São Paulo",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Pouco lembrado, governo Itamar Franco aplainou o terreno para FHC e Lula",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/angela-alonso/2027/01/pouco-lembrado-governo-itamar-franco-aplainou-o-terreno-para-fhc-e-lula.shtml",
-      "summary": "Passou o susto-desespero-mobilização provocado pela possibilidade de retorno da claque autoritária à Presidência. Volta a rotina política. A esquerda em modo divisionista exibe facções lançando-se granadas. À direita, briga-se pelos restos: em casa em que falta pão, Tereza Cristina (PP-MS) e Rogério Marinho (PL-RN) disputam as migalhas.\nLeia mais (01/02/2027 - 10h00)",
+      "title": "Posse de Lula sofre baixas de convidados internacionais com guerra no Oriente Médio",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/posse-de-lula-sofre-baixas-de-convidados-internacionais-com-guerra-no-oriente-medio.shtml",
+      "summary": "A posse do presidente Luiz Inácio Lula da Silva (PT) deve sofrer baixas na presença de convidados internacionais com o reinício da guerra entre Estados Unidos, Israel e o Irã.\nLeia mais (01/02/2027 - 15h29)",
       "tags": [
         "Lula"
       ],
@@ -223,7 +201,45 @@
         "Poder360"
       ],
       "score": 84,
-      "publishedRaw": "02 Jan 2027 10:00:00 -0300"
+      "publishedRaw": "02 Jan 2027 15:29:00 -0300"
+    },
+    {
+      "id": "949071248943",
+      "source": "CNN Brasil",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fachin envia à Comissão de Regimento proposta de Fux para extinguir Turmas do STF e impor limites a decisões individuais",
+      "link": "https://www.cnnbrasil.com.br/politica/fachin-envia-a-comissao-de-regimento-proposta-de-fux-para-extinguir-turmas-do-stf-e-impor-limites-a-decisoes-individuais/",
+      "summary": "Presidente da Corte determinou que colegiado analise sugestão apresentada pelo ministro e elabore parecer",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "Estadão",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 16:40:55 +0000"
+    },
+    {
+      "id": "b88561d985a3",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fachin quer reunião da Comissão de Regimento do STF para discutir limites a decisões monocráticas",
+      "link": "https://www.estadao.com.br/politica/fachin-quer-reuniao-da-comissao-de-regimento-do-stf-para-discutir-limites-a-decisoes-monocraticas/",
+      "summary": "",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 14:53:40 +0000"
     },
     {
       "id": "54739ecc3e36",
@@ -266,6 +282,25 @@
       "publishedRaw": "Sat, 02 Jan 2027 00:45:11 +0000"
     },
     {
+      "id": "7d9ed275ece5",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+      "link": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
+      "summary": "",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 01 Jan 2027 21:00:00 +0000"
+    },
+    {
       "id": "91733f679b64",
       "source": "Estadão",
       "tipo": "mainstream",
@@ -284,6 +319,25 @@
       ],
       "score": 84,
       "publishedRaw": "Fri, 01 Jan 2027 17:43:06 +0000"
+    },
+    {
+      "id": "06dc08245f30",
+      "source": "Estadão",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+      "link": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
+      "summary": "",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "G1 - Política",
+        "Poder360"
+      ],
+      "score": 84,
+      "publishedRaw": "Fri, 01 Jan 2027 15:41:09 +0000"
     },
     {
       "id": "da49d1049b1d",
@@ -346,33 +400,32 @@
       "publishedRaw": "Thu, 31 Dec 2026 05:19:46 +0000"
     },
     {
-      "id": "72d30f6e4d14",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Lula recebe saraivada de críticas na internet após escantear Marina Silva e chamá-la de ‘cansada’",
-      "link": "https://www.estadao.com.br/politica/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-silva-e-chama-la-de-cansada/",
-      "summary": "",
-      "tags": [
-        "Lula"
-      ],
-      "crossOutlets": [
-        "BBC Brasil",
-        "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
-      ],
-      "score": 84,
-      "publishedRaw": "Thu, 31 Dec 2026 17:57:08 +0000"
-    },
-    {
-      "id": "0496b33f12a9",
+      "id": "68441f407ca5",
       "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
-      "link": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
-      "summary": "União gastou R$ 86 bilhões a mais que o esperado com benefícios de 2023 a 2025; governo agora estima economizar R$ 16 bi em 2027",
+      "title": "Fachin propõe reunião para discutir mudanças no regimento do STF",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-propoe-reuniao-para-discutir-mudancas-no-regimento-do-stf/",
+      "summary": "Presidente da Corte busca consenso entre ministros sobre regras para revisão e suspensão de decisões judiciais",
+      "tags": [
+        "STF"
+      ],
+      "crossOutlets": [
+        "CNN Brasil",
+        "Estadão",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 18:58:53 +0000"
+    },
+    {
+      "id": "3c6028d1c90b",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Novo embaixador dos EUA embarca ao Brasil antes da posse de Lula",
+      "link": "https://www.poder360.com.br/poder-internacional/novo-embaixador-dos-eua-embarca-ao-brasil-antes-da-posse-de-lula/",
+      "summary": "Daniel Perez e o secretário adjunto Juan Pablo Segura vão representar o governo Trump na cerimônia de 5 de janeiro",
       "tags": [
         "Lula"
       ],
@@ -383,28 +436,47 @@
         "G1 - Política"
       ],
       "score": 84,
-      "publishedRaw": "Sat, 02 Jan 2027 13:00:02 +0000"
+      "publishedRaw": "Sat, 02 Jan 2027 18:51:10 +0000"
     },
     {
-      "id": "3a33940fb767",
-      "source": "Estadão",
+      "id": "6ff2fee99216",
+      "source": "Poder360",
       "tipo": "mainstream",
       "category": "Política",
-      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
-      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
-      "summary": "",
+      "title": "Em mais um dia de guerra no Irã, Lula solta passarinhos no Torto",
+      "link": "https://www.poder360.com.br/poder-governo/em-mais-um-dia-de-guerra-no-ira-lula-solta-passarinhos-no-torto/",
+      "summary": "Presidente publicou vídeo na casa de campo oficial na manhã seguinte à ofensiva conjunta dos EUA e de Israel contra Teerã",
       "tags": [
-        "esquerda",
         "Lula"
       ],
       "crossOutlets": [
         "BBC Brasil",
+        "Estadão",
         "Folha de São Paulo",
-        "G1 - Política",
-        "Poder360"
+        "G1 - Política"
       ],
-      "score": 83,
-      "publishedRaw": "Thu, 31 Dec 2026 22:00:00 +0000"
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 18:44:33 +0000"
+    },
+    {
+      "id": "033f730e4215",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Itamaraty prioriza integração na América do Sul para Lula 4",
+      "link": "https://www.poder360.com.br/poder-internacional/itamaraty-prioriza-integracao-na-america-do-sul-para-lula-4/",
+      "summary": "Governo brasileiro acompanha eleições na Argentina, racha no Mercosul e reaproximação comercial com a Venezuela",
+      "tags": [
+        "Lula"
+      ],
+      "crossOutlets": [
+        "BBC Brasil",
+        "Estadão",
+        "Folha de São Paulo",
+        "G1 - Política"
+      ],
+      "score": 84,
+      "publishedRaw": "Sat, 02 Jan 2027 17:00:47 +0000"
     },
     {
       "id": "cc015e7d52c6",
@@ -447,96 +519,6 @@
       "publishedRaw": "Thu, 31 Dec 2026 10:55:14 GMT"
     },
     {
-      "id": "ff262aad200b",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
-      "link": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
-      "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda não há uma data para o encontro.\n🔎A Comissão de Regimento é formada pelos ministros Luiz Fux (presidente), Alexandre de Moraes e Kassio Nunes Marques. O colegiado é responsável por emitir pareceres sobre as propostas de alteração nas regras internas. Após as manifestações, as sugestões deverão ser aprovadas pela maioria dos membros da Corte, em sessão administrativa.\nA reunião terá como objetivo examinar os textos em discussão, sistematizar os pontos de convergência, listar as divergências e tentar construir um consenso para que, posteriormente, uma eventual alteração seja submetida ao plenário do STF.\nPara um primeiro momento, Fachin indicou a necessidade de identificar os pontos comuns presentes nas diferentes sugestões, com destaque para:\ncompetências dos órgãos do STF, como as Turmas\ndelimitação de decisões monocráticas\nrevisão de liminares pelos demais ministros\nregras em caso de conflitos entre decisões judiciais\nPropostas em debate\nLuiz Fux apresenta proposta para reformar regimento interno do STF\nAté o momento, Fachin e Fux apresentaram propostas para reformar o funcionamento do STF:\nA sugestão de Fachin busca impedir que um integrante da Corte suspenda, casse, reforme, modifique ou neutralize, de forma individual, a decisão de outro colega ou das Turmas do STF. O texto determina que o julgamento de liminares comece em até cinco dias corridos e prevê que o pedido de vista seja único e coletivo.\nJá Fux sugeriu a extinção da Primeira e da Segunda Turmas, concentrando os julgamentos colegiados no Plenário. O texto exige, em regra, ao menos seis votos para decisões do Plenário e oito votos para conceder medidas liminares. Também prevê que nenhum ministro reveja sozinho a decisão de outro, levando conflitos ao Plenário em até 48 horas, valendo até lá a decisão mais antiga.\n'Guerra de liminares'\nFachin propõe mudanças nas regras do STF\nO debate sobre a revisão do regimento ganhou força após episódios recentes de \"guerra de liminares\" no tribunal. \nEm setembro de 2026, o ministro André Mendonça afastou diretores da Polícia Federal e o ministro Flávio Dino os reintegrou, o que exigiu a intervenção do presidente do STF para suspender ambas as decisões.\nJá em dezembro, nova disputa envolvendo a diplomação de Deltan Dallagnol levou o ministro Gilmar Mendes a propor a proibição de decisões individuais que derrubem atos de colegas. \nO caso chegou a ir ao plenário virtual, com votos de Gilmar e Cristiano Zanin a favor da proibição; e voto contrário de Luiz Fux, que defendeu tratar o tema por meio de reforma no regimento. Mas o julgamento foi interrompido por um pedido de vista de André Mendonça.\nO presidente do STF, Edson Fachin, em imagem de setembro de 2026\nRosinei Coutinho/STF",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão"
-      ],
-      "score": 80,
-      "publishedRaw": "Sat, 02 Jan 2027 12:47:58 -0000"
-    },
-    {
-      "id": "d20e68472ae1",
-      "source": "G1 - Política",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
-      "summary": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações.\nO texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo menos seis dos onze ministros. Para conceder medidas liminares, a exigência será maior: oito votos, com exceções previstas na legislação.\nA proposta foi encaminhada ao presidente do STF, Edson Fachin, para enviar aos demais integrantes da corte.\nA iniciativa de Fux ocorre após o presidente do Supremo apresentar uma proposta de alteração do Regimento Interno para impedir que ministros derrubem ou suspendam decisões de colegas.\nAgora no g1\nO texto de Fachin, encaminhado aos demais integrantes da Corte em 28 de dezembro, também prevê que decisões individuais sejam submetidas rapidamente ao colegiado e estabelece regras para pedidos de vista.\nLEIA TAMBÉM: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas.\nA proposta foi apresentada como uma tentativa de evitar novos conflitos entre decisões individuais e fortalecer a atuação coletiva do tribunal.\nFux, que preside a Comissão de Regimento do STF, afirma que sua proposta incorpora medidas defendidas pela Presidência e amplia o alcance das mudanças.\nSegundo Fux, o objetivo é fortalecer as decisões colegiadas e impedir que ministros ou partes envolvidas em processos possam influenciar a escolha de quem será responsável por julgá-los.\n\"A autoridade de uma Corte Suprema depende de que as suas decisões sejam as do Tribunal, a partir de relator definido de antemão, segundo regras que todos conheçam previamente e que valham para todos\", afirma o ministro.\nFux argumenta que as regras atuais permitem conflitos entre decisões individuais e controvérsias sobre a relatoria de processos.\nPara o ministro, \"a solução das dificuldades institucionais enfrentadas pelo Supremo Tribunal Federal não pode mais ser adiada\".\nMinistro Luiz Fux, do Supremo Tribunal Federal (STF)\nRosinei Coutinho/STF\nO que prevê a proposta?\nA reforma apresentada por Fux estabelece mudanças em sete pontos principais:\nFim das Turmas: todos os processos passariam a ser julgados pelo Plenário, em sessões presenciais ou virtuais, com a participação dos onze ministros.\nMínimo de seis votos: nenhuma decisão poderia ser tomada sem o apoio da maioria absoluta dos integrantes do STF.\nLimitação de decisões individuais: liminares concedidas por apenas um ministro passariam a ser excepcionais e precisariam ser submetidas rapidamente ao colegiado.\nProibição de decisões conflitantes: um ministro não poderia, individualmente, suspender ou modificar a decisão de outro integrante da Corte.\nNovas regras para distribuição: a definição dos relatores seguiria critérios previamente estabelecidos, com restrições ao direcionamento de processos sem sorteio.\nExecução de penas na primeira instância: condenações impostas pelo STF passariam a ser executadas por juízes de execução penal.\nFiscalização das regras: uma comissão de ética, formada por sorteio anualmente, ficaria responsável por apurar eventuais descumprimentos das normas.\nFim da guerra de liminares\nFux também propôs que nenhum ministro possa rever sozinho a decisão de outro integrante da Corte. \nO conflito entre decisões iria ao Plenário, em sessão convocada até 48h. Até lá, valeria a decisão mais antiga. \nO texto prevê ainda que o relator responsável por analisar o conflito seja sorteado entre os ministros que não estejam envolvidos na divergência.\nA discussão ocorre em meio a uma série de atritos internos no Supremo relacionados às chamadas \"guerras de liminares\".\nEm dezembro, decisões conflitantes dos ministros Flávio Dino e Luiz Fux sobre a diplomação de Deltan Dallagnol como senador pelo Paraná levaram o ministro Gilmar Mendes a propor restrições às decisões individuais.\nFux votou contra a proposta de Gilmar, por considerar inadequado o instrumento utilizado para estabelecer as novas regras. Na ocasião, defendeu que eventuais mudanças fossem feitas por meio de uma alteração formal do Regimento Interno.\nPrazo para análise de decisões monocráticas \nUm dos principais pontos da proposta é a restrição das decisões monocráticas, tomadas individualmente pelos ministros.\nPelo texto proposto por Fux, o relator de um processo que considerar necessária uma medida urgente deverá encaminhar o pedido ao colegiado, na primeira sessão ordinária, ou solicitar uma sessão extraordinária, que deverá começar em até 48 horas.\nO ministro só poderá conceder a liminar individualmente se justificar que não havia tempo para reunir o colegiado sem risco de dano grave.\nNessas situações, a decisão terá efeitos imediatos, mas deverá ser submetida ao Plenário. O julgamento para confirmá-la terá início em até cinco dias corridos.\nA regra também alcança decisões individuais que ampliem, prorroguem, estendam ou restabeleçam medidas de urgência.\nO referendo será incluído automaticamente na pauta pela Secretaria Judiciária, sem depender de autorização do relator.\nMedidas consideradas de maior repercussão institucional, como aquelas que suspendam atos de outros Poderes, interfiram em processos eleitorais ou determinem o afastamento de agentes públicos, deverão ser analisadas em sessões extraordinárias.\nA proposta estabelece ainda que, se o julgamento não for concluído em 60 dias, as demais deliberações do colegiado ficarão suspensas até a conclusão da análise, com exceção de habeas corpus e medidas urgentes.\nNos períodos de recesso e férias, os prazos ficam suspensos, ressalvadas as situações excepcionais.\nMínimo de seis votos\nFux propõe que as decisões do plenário do Supremo sejam tomadas, em regra, com pelo menos o apoio de seis ministros.\n\"A decisão do Supremo Tribunal Federal é a última palavra do Poder Judiciário, e a sua força decorre de ser a decisão do Tribunal. Seis votos em onze asseguram que o julgado exprime a posição da maioria de seus membros, qualquer que tenha sido a composição da sessão\".\nNo caso de medidas liminares, a reforma proposta por Fux pretende aumentar o número de votos para conceder ou manter as medidas. A concessão de uma medida urgente pelo Plenário, ou a confirmação de uma decisão individual, dependerá, em regra, do apoio de oito dos onze ministros.\nAtualmente, esse quórum não é exigido de maneira geral.\nFux argumenta que as medidas liminares produzem efeitos imediatos e podem ser concedidas antes da análise definitiva do processo.\nFim das Turmas\nA proposta de Fuz prevê a extinção das duas Turmas do Supremo, atualmente compostas por cinco ministros cada.\n🔎Além do plenário, o tribunal tem duas Turmas, cada uma formada por cinco ministros. Os julgamentos dos processos que chegam ao tribunal são divididos entre o plenário e os dois colegiados, em uma distribuição que segue as regras internas da Corte. Cabe às Turmas, por exemplo, analisar pedidos de liberdade de presos, além dos aspectos constitucionais em temas de diversos ramos do direito.\nCom a alteração, todos os processos seriam analisados pelo Plenário, que reúne os onze integrantes da Corte.\nA proposta prevê que os julgamentos possam ocorrer tanto presencialmente quanto no ambiente virtual.\nSegundo a justificativa apresentada por Fux, as Turmas foram criadas em 1931, quando os processos tramitavam em papel e os julgamentos eram exclusivamente presenciais. No entanto, afirma que os trechos que mencionam as turmas não impõem a sua existência.\n\"Três textos legais mencionam as Turmas, e nenhum impõe a sua existência. [...] A história confirma a conclusão. As duas Turmas foram organizadas por emenda regimental, em 1937; subsistiram, sob a Constituição de 1946, por deliberação do Plenário; e a ampliação de sua competência, nas últimas décadas, fez-se sempre por emenda regimental. O que o Regimento instituiu, pelo paralelismo das formas, o próprio Regimento pode também extinguir\", afirma.\nO ministro argumenta que o avanço dos julgamentos virtuais permite concentrar as decisões no Plenário.\nA extinção das Turmas, caso aprovada, passaria a valer no início do período judiciário seguinte à publicação da emenda, para permitir a adaptação dos sistemas do tribunal.",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "Estadão"
-      ],
-      "score": 80,
-      "publishedRaw": "Fri, 01 Jan 2027 00:05:37 -0000"
-    },
-    {
-      "id": "e62801e4fe8b",
-      "source": "CNN Brasil",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Fachin quer reunir ministros da Comissão de Regimento para buscar consenso sobre mudanças nas regras do STF",
-      "link": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/",
-      "summary": "Presidente da Corte propôs que seja feita reunião entre Fux, Moraes e Kassio, que integram o colegiado; nas últimas semanas, foram apresentadas ao menos três iniciativas para evitar \"guerra de liminares\" e alterar competências do plenário e das turmas",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "Estadão",
-        "G1 - Política"
-      ],
-      "score": 80,
-      "publishedRaw": "Sat, 02 Jan 2027 12:46:47 +0000"
-    },
-    {
-      "id": "7d9ed275ece5",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-      "link": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
-      "summary": "",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "G1 - Política"
-      ],
-      "score": 80,
-      "publishedRaw": "Fri, 01 Jan 2027 21:00:00 +0000"
-    },
-    {
-      "id": "06dc08245f30",
-      "source": "Estadão",
-      "tipo": "mainstream",
-      "category": "Política",
-      "title": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
-      "link": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
-      "summary": "",
-      "tags": [
-        "STF"
-      ],
-      "crossOutlets": [
-        "CNN Brasil",
-        "G1 - Política"
-      ],
-      "score": 80,
-      "publishedRaw": "Fri, 01 Jan 2027 15:41:09 +0000"
-    },
-    {
       "id": "6e6ab1cdd71a",
       "source": "BBC Brasil",
       "tipo": "mainstream",
@@ -548,45 +530,61 @@
         "Bolsonaro",
         "Jair Bolsonaro"
       ],
-      "crossOutlets": [],
-      "score": 72,
+      "crossOutlets": [
+        "Folha de São Paulo"
+      ],
+      "score": 76,
       "publishedRaw": "Wed, 30 Dec 2026 22:07:56 GMT"
     },
     {
-      "id": "a016b0eeba2a",
-      "source": "G1 - Mundo",
+      "id": "1e9eb6f2d189",
+      "source": "Folha de São Paulo",
       "tipo": "mainstream",
-      "category": "Internacional",
-      "title": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
-      "summary": "Trump 'enfraquecido' tinha motivação interna para voltar a atacar o Irã, diz analista\nAs novas ofensivas dos Estados Unidos contra o Irã ocorrem em meio a um cenário de fragilidade política de Donald Trump dentro do próprio país.\nAO VIVO: Acompanhe a retomada da guerra no Irã\nEmbaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências\nNa avaliação de especialistas, a perda de força no Congresso e a crescente resistência de parlamentares republicanos ajudam a explicar a escalada militar no exterior, numa tentativa do presidente americano de recuperar capital político interno.\n\"Não adianta a gente olhar para a questão do Irã diferente do que aconteceu com Cuba. São quadros diferentes, mas a motivação é a mesma. Nós estamos lidando com um presidente Trump que está absolutamente enfraquecido [...] Isso significa basicamente que a Câmara terá poderes para avançar em situações de controle do governo Trump\", disse Leonardo Trevisan, professor de Relações Internacionais da ESPM, à GloboNews.\nO Partido Democrata conquistou a maioria nas duas Casas do Congresso dos Estados Unidos nas Midterms, como são conhecidas as eleições de meio de mandato no país. O resultado foi uma derrota histórica para o presidente republicano Donald Trump. \nO novo Congresso dos Estados Unidos, que toma posse neste domingo (3), exige que Trump interrompa as hostilidades contra o Irã.\nPara justificar os novos ataques, os Estados Unidos afirmaram que o governo iraniano \"dedicou recursos substanciais\" para preparação de ataques letais contra autoridades americanas, seus familiares e militares dos Estados Unidos.\nNa avaliação do comentarista político Demétrio Magnoli, a justificativa apresentada pelo governo americano também deve ser interpretada à luz da disputa de poder entre a Casa Branca e o Congresso.\n\"É uma tentativa de manter o monopólio da guerra nas mãos do Executivo\", afirmou o especialista.\n“É uma tentativa de manter o monopólio da guerra nas mãos do executivo”, diz Demétrio Magnoli sobre ataque dos EUA ao Irã\nO que se sabe sobre a nova ofensiva dos EUA contra o Irã\nEUA e Israel retomaram na sexta a guerra contra o Irã com ataques em larga escala contra o território iraniano. O bunker do líder supremo iraniano, Mojtaba Khamenei, foi atingido.\nIsrael também confirmou neste sábado que atacou Khamenei além de diversas outras autoridades de alto escalão do regime iraniano.\nEm resposta, o Irã anunciou retaliação contra Israel e países do Oriente Médio que abrigam bases dos EUA. Autoridades iranianas afirmaram que seu revide será \"esmagador\" e que fará seus inimigos \"implorar pelo fim da guerra\".\nO presidente dos Estados Unidos, Donald Trump, divulgou neste sábado (2) um mapa com locais que teriam sido atacados no Irã nessa retomada da guerra pelos EUA e por Israel.\nO mapa mostra 159 locais atingidos em 27 províncias iranianas, entre eles diversos alvos na região da capital Teerã e as cidades de Isfahan, Bushehr, Hamadan e Kermanshah.\nNão está claro, no entanto, se os locais informados por Trump dizem respeito a ataques apenas dos EUA ou se também incluem bombardeios israelenses.\nIsrael divulga primeiras imagens dos ataques ao Irã\nTrump afirmou que Cuba possuía armas que representavam \"uma ameaça direta\" aos Estados Unidos.\nJoe Raedle/Getty Images",
+      "category": "Política",
+      "title": "Dois senadores não eleitos e ex-ministra de Bolsonaro são mais bem avaliados em Observatório do Senado",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/dois-senadores-nao-eleitos-e-ex-ministra-de-bolsonaro-sao-mais-bem-avaliados-em-observatorio-do-senado.shtml",
+      "summary": "O levantamento do Observatório do Senado colocou no pódio dois senadores que não foram eleitos e a ex-ministra de Jair Bolsonaro (PL) Damares Alves (Republicanos-DF).\nLeia mais (01/02/2027 - 15h00)",
       "tags": [
-        "Congresso"
+        "Bolsonaro"
       ],
       "crossOutlets": [
-        "BBC Brasil",
-        "G1 - Política"
+        "BBC Brasil"
       ],
-      "score": 68,
-      "publishedRaw": "Sat, 02 Jan 2027 10:19:56 -0000"
+      "score": 74,
+      "publishedRaw": "02 Jan 2027 15:00:00 -0300"
+    },
+    {
+      "id": "8a2d602131b8",
+      "source": "Poder360",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Ao menos 47 países têm eleições previstas para 2027; leia a lista",
+      "link": "https://www.poder360.com.br/poder-internacional/40-paises-terao-eleicoes-em-2027/",
+      "summary": "Argentina e França escolherão presidentes; Itália terá eleições parlamentares e El Salvador terá Bukele na disputa por um 3º mandato",
+      "tags": [
+        "eleições"
+      ],
+      "crossOutlets": [],
+      "score": 69,
+      "publishedRaw": "Sat, 02 Jan 2027 17:00:47 +0000"
     },
     {
       "id": "46f0d353f2dc",
       "source": "BBC Brasil",
       "tipo": "mainstream",
       "category": "Internacional",
-      "title": "Análise: Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso",
+      "title": "Análise | Trump se prepara para confronto com o Congresso: 'Não estamos buscando um acordo'",
       "link": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o?at_medium=RSS&at_campaign=rss",
       "summary": "O presidente lançou grandes ações militares em Cuba e no Irã poucos dias antes de os democratas assumirem o controle do Congresso, escreve Anthony Zurcher.",
       "tags": [
         "Congresso"
       ],
       "crossOutlets": [
-        "G1 - Mundo",
+        "Estadão",
         "G1 - Política"
       ],
       "score": 68,
-      "publishedRaw": "Sat, 02 Jan 2027 12:21:26 GMT"
+      "publishedRaw": "Sat, 02 Jan 2027 15:20:48 GMT"
     },
     {
       "id": "131c679466be",
@@ -602,6 +600,36 @@
       "crossOutlets": [],
       "score": 60,
       "publishedRaw": "Thu, 31 Dec 2026 13:38:29 -0000"
+    },
+    {
+      "id": "855290863b20",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Após impasse diplomático, novo embaixador dos EUA embarca com a família para o Brasil",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/02/apos-impasse-diplomatico-novo-embaixador-dos-eua-embarca-com-a-familia-para-o-brasil.ghtml",
+      "summary": "O diplomata Daniel Perez, novo embaixador dos Estados Unidos em Brasília, embarcou com a família para o Brasil\nReprodução/X\nO novo embaixador dos Estados Unidos no Brasil, Daniel Perez, embarcou neste sábado (2) com a família para o país para assumir a representação americana em Brasília. \nA viagem ao Brasil marca a superação de um impasse diplomático de meses entre o governo brasileiro e a gestão de Donald Trump. \nA previsão é de que Perez compareça à cerimônia de posse do presidente Luiz Inácio Lula da Silva (PT) no quarto mandato à frente do Palácio do Planalto, marcada para a próxima terça-feira (5), em Brasília.\nO posto de embaixador dos Estados Unidos em Brasília estava vago desde janeiro de 2025, início do segundo mandato de Trump.\nA viagem de Perez só foi viabilizada depois de um acordo costurado em dezembro durante uma conversa entre o chanceler brasileiro, Mauro Vieira, e o secretário de Estado americano, Marco Rubio.\nPelo acerto, o Brasil concedeu o chamado agrément, que é a autorização formal dada pelo país anfitrião para aceitar um embaixador estrangeiro, e o visto necessário para que Perez assumisse o posto. \n🟩 O que é agrément? É a concordância formal de um governo para receber um embaixador estrangeiro indicado por outro país antes que ele possa assumir oficialmente o cargo.\nEm contrapartida, os Estados Unidos concordaram em restabelecer o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Ribeiro Viotti.\nEm uma rede social, a Embaixada dos EUA no Brasil divulgou uma imagem de Daniel Perez com a família em um aeroporto norte-americano (veja no início desta reportagem), com a seguinte declaração atribuída ao diplomata: \n\n\"Brasil, aqui vamos nós! Nossa família já está a caminho. Até breve!\".\nRetomada da agenda bilateral\nBrasil e EUA anunciam acordo sobre impasse diplomático\nLogo após o anúncio do entendimento em dezembro, o governo brasileiro confirmou que a chegada do novo representante americano abrirá caminho para a normalização de outras pendências consulares e o destravamento de pautas bilaterais.\nEm comunicado divulgado na ocasião, o Itamaraty informou que, com Perez no Brasil, \"serão iniciadas tratativas para regularizar a situação de vistos de outras autoridades brasileiras, bem como retomadas negociações em áreas de interesse mútuo, como comércio e cooperação para o combate ao crime organizado transnacional\".\nDo lado americano, o Departamento de Estado também destacou o compromisso conjunto de fortalecer os laços comerciais, cooperar no enfrentamento ao crime transnacional e tratar de outras questões diplomáticas relacionadas a vistos.\nDaniel Perez em imagem de arquivo.\nGetty Images via BBC",
+      "tags": [
+        "família"
+      ],
+      "crossOutlets": [],
+      "score": 58,
+      "publishedRaw": "Sat, 02 Jan 2027 13:56:14 -0000"
+    },
+    {
+      "id": "0ba032f92bdb",
+      "source": "G1 - Política",
+      "tipo": "mainstream",
+      "category": "Política",
+      "title": "Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/02/reforma-tributaria-veja-as-regras-para-nano-microempreendedores-empresas-do-simples-e-saiba-quem-precisa-de-cnpj-tecnico.ghtml",
+      "summary": "A reforma tributária sobre o consumo teve seu início adiado para março, quando começa efetivamente a cobrança da CBS do governo federal, com alíquota de 10,5%, e o IBS dos estados e municípios, com alíquota marginal neste ano. \nEntretanto, os empresários têm algumas obrigações, dependendo do regime em que estiverem enquadrados: \nnanoempreendedor;\nmicroempreendedor individual;\nprofissionais liberais (com uso do chamado CNPJ técnico);\nempresa do Simples Nacional;\ndemais empresas (lucro real e presumido).\ncategorias\nReceita Federal\nCom a reforma tributária, os tributos sobre o consumo passarão a seguir o modelo de Imposto sobre Valor Agregado (IVA), adotado em grande parte do mundo, com cobrança não cumulativa.\nIsso significa que o imposto será recolhido em cada etapa da cadeia produtiva, mas as empresas poderão descontar os tributos pagos nas fases anteriores.\nNanoempreendedor\nNanoempreendedor\nReceita Federal\nCriado na reforma tributária, o nanoempreendedor é aquele que terá faturamento de até R$ 55 mil neste ano. São pessoas físicas autônomas, como diaristas, manicures, entregadores ou motoristas. \nEstes últimos dois (entregadores e motoristas, inclusive de aplicativos) têm podem ter um limite maior de faturamento neste ano, de até R$ 220 mil, cerca de R$ 18,3 mil por mês.\nA partir de 2028, os limites sobem para R$ 70 mil, na regra geral, e R$ 280 mil, no transporte e nas entregas.\n➡️Pelas regras, os nanoempreendedores estão dispensados de emitir nota fiscal eletrônica e de se inscreverem no Cadastro Nacional da Pessoa Jurídica (CNPJ) sem prazo definido. \nNanoempreendedor\nReceita Federal\n➡️Porém, se o cliente quiser crédito, ou seja, se a venda for feita para uma empresa que quer se creditar do IBS e da CBS, a Receita Federal explicou que o nanoempreendedor pode optar pelo regime regular para gerar crédito, que é o valor que o cliente abate dos tributos dele. Nesse caso, o nanoempreendedor terá de se inscrever no CNPJ.\nNanoempreendedor\nReceita Federal\nSegundo a Receita Federal, advogados, contadores, médicos, dentistas e outras profissões regulamentadas, aquelas que não estão na lista de ocupações do microempreendedor individual, não podem ser nanoempreendedores. O caminho nestes casos, segundo o Fisco, é o CNPJ técnico.\nMicroempreendedor individual\nMEI\nReceita Federal\nOs microempreendedores individuais se caracterizam por ser uma modalidade simplificada de formalização de pequenos negócios, com CNPJ, tributação reduzida e menos obrigações burocráticas.\n➡️Pelas regras da reforma tributária, os MEIs não precisarão emitir a nota fiscal eletrônica para pessoas físicas (a não ser que o cliente peça), mas precisam emitir para outras empresas. \n➡️Com nova lei aprovada neste mês pelo Congresso Nacional, e sancionada pelo presidente Lula, o limite de faturamento foi ampliado para R$ 110 mil em 2027 e avançará para R$ 140 mil em 2028. Desde o início deste ano, os MEIs podem ter até dois funcionários. \nSegundo a Receita Federal, os microempreendedores individuais vão precisar pagar a CBS e o IBS a partir de março deste ano, quando começa a cobrança dos tributos, mas o valor será reduzido (R$ 1,00 por mês), que entra na guia mensal (DAS), que o MEI já paga.\nMEI\nReceita Federal\nCNPJ técnico\nCNPJ técnico\nReceita Federal\nDe acordo com a Receita Federal, os profissionais liberais, que não estão na lista de ocupações do microempreendedor individual, serão obrigados a emitir notas fiscais eletrônicas com a reforma tributária. Para isso, precisarão se inscrever no CNPJ técnico até 28 de fevereiro.\n➡️São, por exemplo, advogados, contadores, médicos, dentistas e psicólogos, entre outros. \n➡️Quem aluga quatro ou mais imóveis e recebe mais de R$ 261,2 mil por ano também precisa do CNPJ técnico, assim como produtor rural que fatura R$ 3,91 milhões ou mais por ano como pessoa física.\nSegundo a Receita Federal, ao ter CNPJ técnico, a pessoa física não constitui uma empresa. \"Apenas passa a ser contribuinte da CBS e do IBS. O CNPJ técnico unifica e simplifica, em nível nacional, a inscrição cadastral para o exercício de atividade econômica\", informou.\nSegundo o governo, o transportador autônomo de carga (TAC) não precisa de inscrição no CNPJ técnico. A dispensa vale até 31 de dezembro de 2028, para quem não optar pelo regime regular da CBS e do IBS.\nCNPJ técnico\nReceita Federal\nSimples Nacional\nSimples Nacional\nReceita Federal\nAs microempresas e empresas de pequeno porte optantes pelo Simples Nacional, regime simplificado de tributação, que não estão enquadradas nos limites dos nano e microempreendedores individuais, escolheram entre o sistema \"híbrido\" de recolhimento dos novos tributos sobre o consumo ou a permanência no modelo tradicional — conhecido como Simples \"puro\".\n➡️Dados da Receita Federal indicam que o Simples Nacional concentrava 7,35 milhões de empresas, sem contar MEIs e nanoempreendedores, no fim de 2025, o equivalente a 28,6% do total de empresas ativas no país.\n➡️Sistema híbrido: ao optar por esse modelo, a empresa permanece no Simples Nacional para os demais tributos, mas passa a recolher a CBS e o IBS, os novos tributos sobre o consumo criados pela reforma tributária.\nCom isso, pode aproveitar créditos desses tributos sobre suas compras e também transferir créditos para empresas que adquirirem seus produtos ou serviços.\nPor exemplo: se a alíquota do IVA for de 20%, um produto vendido ao consumidor final por R$ 100 terá R$ 20 de imposto. Ao longo da cadeia produtiva, as empresas poderão descontar créditos relativos aos tributos pagos nas etapas anteriores, de modo que a tributação recaia apenas sobre o valor agregado em cada fase.\n➡️Sistema puro: a empresa permanece no regime tradicional do Simples, em que, em regra, não aproveita créditos dos tributos incidentes nas etapas anteriores da cadeia produtiva nem transfere créditos tributários a seus clientes na venda de bens ou serviços.\n\"A empresa do Simples ele vai ter que ver qual é o modelo de negócio dela. É uma empresa que quase só vende direto para o consumidor final? Mantém o Simples puro que vai ser mil vezes mais fácil para ela. Ela é uma empresa do Simples meio de cadeia? Ou seja, ela compra de alguém e vende pra uma outra empresa que vai fazer para frente\" explicou Juliano Neves, da Receita Federal.\n\"Aí talvez ela faça sentido pra ela sair do Simples puro e ir para essa situação híbrida, porque aí ela consegue transferir crédito para quem quer estar comprando\", acrescentou.\nSimples Nacional\nReceita Federal\nLucro real e presumido\nLucro real e presumido\nReceita Federal\nAs empresas do lucro real e do lucro presumido já estão indicando nas notas fiscais eletrônicas o valor que deveria ser pago em CBS e IBS, e deverão continuar a fazê-lo até o fim de fevereiro. A partir de março, os impostos começam a ser pagos normalmente.\nLucro real e presumido\nReceita Federal",
+      "tags": [
+        "reforma tributária"
+      ],
+      "crossOutlets": [],
+      "score": 53,
+      "publishedRaw": "Sat, 02 Jan 2027 14:37:34 -0000"
     },
     {
       "id": "940489a60279",
